@@ -134,7 +134,7 @@ SPA VEC는 자동 타겟을 지원하지 않지만, 자동 타겟 A/B 활동은 
 | --- | --- |
 | [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md) | 예 |
 | [Experience Cloud 대상자](/help/main/c-integrating-target-with-mac/mmp.md) | 예 |
-| [고객 속성](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank} | 예 |
+| [고객 속성](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ko){target=_blank} | 예 |
 | [AEM 경험 구성요소](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) | 예 |
 
 ## 지원되는 기능 {#supported-features}

@@ -131,7 +131,7 @@ at.js 2.x에서는 Adobe Analytics 및 Experience Cloud 방문자 ID 서비스�
 
 ![페이지 전달 옵션 대화 상자](/help/main/c-experiences/assets/page-delivery.png)
 
-위에 표시된 **[!UICONTROL 페이지 배달]** 설정을 사용하면 방문자가 `https://www.adobe.com/products`을(를) 포함하는 URL의 `https://www.adobe.com` *또는*&#x200B;에 직접 도달하면 [!DNL Target] 활동이 정규화되고 실행됩니다. 이 구성은 모든 다중 페이지 애플리케이션에 대해 작동하며, 여기서 페이지와의 모든 상호 작용은 페이지 재로드를 호출합니다. 왜냐하면 at.js는 사용자가 탐색하는 URL에 적합한 활동을 검색하기 때문입니다.
+위에 표시된 **[!UICONTROL 페이지 배달]** 설정을 사용하면 방문자가 `https://www.adobe.com/kr/products`을(를) 포함하는 URL의 `https://www.adobe.com/kr` *또는*&#x200B;에 직접 도달하면 [!DNL Target] 활동이 정규화되고 실행됩니다. 이 구성은 모든 다중 페이지 애플리케이션에 대해 작동하며, 여기서 페이지와의 모든 상호 작용은 페이지 재로드를 호출합니다. 왜냐하면 at.js는 사용자가 탐색하는 URL에 적합한 활동을 검색하기 때문입니다.
 
 SPA는 다르게 작동하므로 SPA VEC 활동에 정의된 보기에 모든 작업을 적용할 수 있는 방식으로 **[!UICONTROL 페이지 배달]** 설정을 구성해야 합니다.
 
