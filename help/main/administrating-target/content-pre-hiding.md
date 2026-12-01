@@ -4,6 +4,7 @@ description: 계정 수준 설정, 간단한 페이지 라이브러리 및 활�
 title: 개인화된 경험을 위한 콘텐츠 사전 숨김
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
@@ -13,9 +14,9 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: a12dea5df94b20aecd8bf30da62646d01b0b07fe
+source-git-commit: 97bd22453250c6025600854059d3d948781c4c63
 workflow-type: tm+mt
-source-wordcount: '591'
+source-wordcount: '594'
 ht-degree: 1%
 ---
 # 개인화된 경험을 위한 콘텐츠 사전 숨김
@@ -32,7 +33,7 @@ ht-degree: 1%
 
 1. [!DNL Target]이(가) 라이브 [!UICONTROL 시각적 경험 작성기] 및 [!UICONTROL 향상된 경험 작성기] 활동에서 규칙 집합을 만듭니다. 규칙 집합은 게재가 변경될 수 있는 선택기 및 영역을 나열합니다.
 
-   [!UICONTROL 양식 기반 작성기] 활동은 지원되지 않습니다.
+   [!UICONTROL 양식 기반 작성기] 활동, 사용자 지정 코드 및 리디렉션 경험은 지원되지 않습니다.
 
 1. 라이브러리는 Adobe CDN에서 해당 규칙 세트를 가져오고 개인화된 콘텐츠가 로드되는 동안에만 일치하는 요소를 사전에 숨깁니다.
 
@@ -85,3 +86,5 @@ ht-degree: 1%
 활동을 저장하고 실행 또는 비활성화하면 규칙 세트가 업데이트되어 각 론치에 대한 페이지 코드를 편집하지 않고도 사전 숨김 상태가 실제로 전달되는 내용과 일치합니다.
 
 방문자 측에서 라이브러리는 각 페이지 로드 시 Adobe CDN에서 해당 규칙 세트를 검색하고 개인화된 콘텐츠가 준비될 때까지 필요한 경우에만 일치하는 요소를 사전에 숨깁니다.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-content-pre-hiding.md}}
