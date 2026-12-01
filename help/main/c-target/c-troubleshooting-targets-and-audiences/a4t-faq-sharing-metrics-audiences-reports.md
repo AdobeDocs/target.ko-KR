@@ -43,7 +43,7 @@ ht-degree: 8%
 
 테스트 보기는 사용자가 테스트 결과를 보다 쉽게 볼 수 있도록 여러 사용자 그룹에 대해 만들어지는 경우가 많습니다. [!DNL Analytics]에서 책갈피를 만들어 지표, 날짜 범위, 세그먼트 및 기타 데이터를 포함한 현재 보고서 보기를 저장할 수 있습니다.
 
-자세한 내용은 [책갈피 관리자](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html)를 참조하십시오.
+자세한 내용은 [책갈피 관리자](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=ko)를 참조하십시오.
 
 +++
 
@@ -51,6 +51,6 @@ ht-degree: 8%
 
 특수 지표 및 세그먼트를 테스트와 함께 사용할 경우 최적화 팀을 위한 사용자 그룹 생성을 고려해 보십시오. 개별 멤버 대신 해당 지표와 세그먼트를 그룹과 공유하여 모든 멤버가 세그먼트 및 지표에 액세스할 수 있도록 합니다. 관리자만 그룹과 공유할 수 있습니다.
 
-자세한 내용은 [세그먼트 공유](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html) 및 [계산된 지표 공유](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html)를 참조하십시오.
+자세한 내용은 [세그먼트 공유](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=ko) 및 [계산된 지표 공유](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=ko)를 참조하십시오.
 
 +++

@@ -42,7 +42,7 @@ ht-degree: 4%
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Analytics]을(를) [!DNL Adobe Target]의 보고 소스로 구현(A4T)하려면 몇 가지 단계가 필요합니다. 단계는 A4T가 [[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html) 또는 at.js로 구현되는지 여부에 따라 다릅니다.
+[!DNL Adobe Analytics]을(를) [!DNL Adobe Target]의 보고 소스로 구현(A4T)하려면 몇 가지 단계가 필요합니다. 단계는 A4T가 [[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/experience-platform/edge/home.html?lang=ko) 또는 at.js로 구현되는지 여부에 따라 다릅니다.
 
 ## Adobe Experience Platform Web SDK에 대한 ![Adobe Experience Platform Web SDK 배지](/help/main/assets/platform.png) 구현 단계 {#platform}
 
@@ -52,9 +52,9 @@ ht-degree: 4%
 
 1. 사용자 권한을 설정합니다. [!DNL Target]에서 [!DNL Analytics]을(를) 기반으로 하는 활동을 만들려면 먼저 사용자 계정 요구 사항을 충족해야 합니다. [사용자 권한 요구 사항](/help/main/c-integrating-target-with-mac/a4t/account-reqs.md)을 참조하세요.
 
-1. Edge 구성 도구를 사용하여 [!DNL Adobe Experience Platform]에서 Edge 구성을 만듭니다. 구성은 [데이터스트림 만들기 및 구성](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html)을 참조하십시오.
+1. Edge 구성 도구를 사용하여 [!DNL Adobe Experience Platform]에서 Edge 구성을 만듭니다. 구성은 [데이터스트림 만들기 및 구성](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=ko)을 참조하십시오.
 
-1. 사이트 페이지에서 Platform Web SDK을 [설치](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html) 및 [구성](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html)합니다. SDK은 [!DNL Target]개의 경험을 제공하고 추적 및 분석 목적으로 [!DNL Analytics]을(를) 적용합니다.
+1. 사이트 페이지에서 Platform Web SDK을 [설치](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/installing-the-sdk.html?lang=ko) 및 [구성](https://experienceleague.adobe.com/docs/experience-platform/edge/fundamentals/configuring-the-sdk.html?lang=ko)합니다. SDK은 [!DNL Target]개의 경험을 제공하고 추적 및 분석 목적으로 [!DNL Analytics]을(를) 적용합니다.
 
 1. 보고 옵션을 활성화합니다. [!DNL Target] UI에서 **[!UICONTROL 관리]** > **[!UICONTROL 보고]**&#x200B;를 클릭한 다음 **[!UICONTROL 활동당 선택]** 또는 **[!UICONTROL Adobe Analytics]**&#x200B;을 선택합니다.
 
@@ -71,11 +71,11 @@ ht-degree: 4%
 
 1. [!DNL Adobe Experience Cloud] 솔루션에서 사용자를 식별하는 Experience Cloud 방문자 ID 서비스를 구현합니다. 필요한 Experience Cloud 방문자 ID 버전을 구현하거나 이 버전으로 마이그레이션합니다.
 
-   설치 지침은 *Experience Cloud 방문자 ID 서비스* 설명서의 [Target용 Experience Cloud ID 서비스 구현](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html)을 참조하십시오.
+   설치 지침은 *Experience Cloud 방문자 ID 서비스* 설명서의 [Target용 Experience Cloud ID 서비스 구현](https://experienceleague.adobe.com/docs/id-service/using/implementation/setup-target.html?lang=ko)을 참조하십시오.
 
 1. AppMeasurement for JavaScript 또는 s_code의 AppMeasurement를 업데이트합니다. 필요한 appMeasurement.js 버전을 구현하거나 이 버전으로 마이그레이션합니다.
 
-   새 구현은 *Analytics 구현 안내서*&#x200B;에서 [JavaScript 구현 개요](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html)를 참조하십시오. 마이그레이션의 경우 동일한 안내서에서 [JavaScript용 AppMeasurement으로 마이그레이션](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html)을 참조하십시오.
+   새 구현은 *Analytics 구현 안내서*&#x200B;에서 [JavaScript 구현 개요](https://experienceleague.adobe.com/docs/analytics/implementation/js/overview.html?lang=ko)를 참조하십시오. 마이그레이션의 경우 동일한 안내서에서 [JavaScript용 AppMeasurement으로 마이그레이션](https://experienceleague.adobe.com/docs/analytics/implementation/js/migrate-from-hcode.html?lang=ko)을 참조하십시오.
 
 1. at.js를 다운로드하고 업데이트합니다. 프로덕션 계정을 사용하여 필요한 at.js 버전을 구현하거나 이 버전으로 마이그레이션합니다. 코드에서는 수정할 필요가 없습니다.
 
@@ -115,7 +115,7 @@ ht-degree: 4%
    }
    ```
 
-   [데이터 삽입 API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)를 통해 페이로드를 [!DNL Analytics]에 전달할 수 있습니다. 자동 할당 및 자동 타겟 활동의 경우 sessionId도 전달해야 합니다. 자세한 내용은 *Adobe Target SDK* 안내서의 [Analytics for Target(A4T) 보고](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}를 참조하십시오.
+   [데이터 삽입 API](https://helpx.adobe.com/kr/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)를 통해 페이로드를 [!DNL Analytics]에 전달할 수 있습니다. 자동 할당 및 자동 타겟 활동의 경우 sessionId도 전달해야 합니다. 자세한 내용은 *Adobe Target SDK* 안내서의 [Analytics for Target(A4T) 보고](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=ko){target=_blank}를 참조하십시오.
 
    +++
 
@@ -175,7 +175,7 @@ ht-degree: 4%
    }
    ```
 
-   [데이터 삽입 API](https://helpx.adobe.com/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)를 통해 페이로드를 [!DNL Analytics]에 전달할 수 있습니다.
+   [데이터 삽입 API](https://helpx.adobe.com/kr/analytics/kb/data-insertion-api-post-method-adobe-analytics.html)를 통해 페이로드를 [!DNL Analytics]에 전달할 수 있습니다.
 
    +++
 

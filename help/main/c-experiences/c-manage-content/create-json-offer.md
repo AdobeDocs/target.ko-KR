@@ -50,7 +50,7 @@ ht-degree: 3%
 
 * JSON 오퍼는 현재 [!UICONTROL A/B 테스트], [!UICONTROL Automated Personalization]&#x200B;(AP) 및 [!UICONTROL 경험 타깃팅]&#x200B;(XT) 활동에만 사용할 수 있습니다.
 * JSON 오퍼는 [양식 기반 활동](/help/main/c-experiences/form-experience-composer.md)에서만 사용할 수 있습니다.
-* JSON 오퍼는 [Server Side API 및 Mobile Node.js, Java, .NET 및 Python SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview){target=_blank}를 사용하여 직접 검색할 수 있습니다.
+* JSON 오퍼는 [Server Side API 및 Mobile Node.js, Java, .NET 및 Python SDK](https://experienceleague.adobe.com/ko/docs/target-dev/developer/server-side/server-side-overview){target=_blank}를 사용하여 직접 검색할 수 있습니다.
 * 브라우저에서 `setJson` 작업에 대한 작업을 필터링하여 [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}을(를) 통해 at.js 1.2.3 이상에서만 JSON 오퍼를 검색할 수 있습니다.
 * JSON 오퍼는 문자열이 아닌 기본 JSON 개체로 제공됩니다. 이러한 개체의 소비자는 더 이상 개체를 문자열로 처리하고 JSON 개체로 변환할 필요가 없습니다.
 * HTML 오퍼와 같은 다른 오퍼와 달리 JSON 오퍼는 시각적이지 않으므로 자동으로 적용되지 않습니다. 개발자는 [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}을(를) 사용하여 오퍼를 명시적으로 가져오는 코드를 작성해야 합니다.

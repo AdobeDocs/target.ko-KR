@@ -45,7 +45,7 @@ ht-degree: 3%
 
 [!DNL Adobe Journey Optimizer]에서 만든 오퍼 결정은 **[!UICONTROL 시각적 경험 작성기]**(VEC) 또는 **[!UICONTROL 양식 기반 작성기]**&#x200B;를 사용하여 [!DNL Target] 활동(수동 **[!UICONTROL A/B 테스트]** 또는 **[!UICONTROL 경험 타깃팅]**)에 추가하여 [!DNL Target]에서 제공하는 인바운드 채널의 방문자에게 개인화된 오퍼를 테스트하고 전달할 수 있습니다.
 
-[!DNL Adobe Journey Optimizer] 및 오퍼 결정에 대한 자세한 내용은 [Journey Optimizer 시작](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html) 및 [의사 결정 관리 정보](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=ko-KR)를 참조하십시오.
+[!DNL Adobe Journey Optimizer] 및 오퍼 결정에 대한 자세한 내용은 [Journey Optimizer 시작](https://experienceleague.adobe.com/docs/journey-optimizer/using/get-started/get-started.html?lang=ko) 및 [의사 결정 관리 정보](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/get-started-decision/starting-offer-decisioning.html?lang=ko-KR)를 참조하십시오.
 
 ## 요구 사항 {#requirements}
 
@@ -53,7 +53,7 @@ ht-degree: 3%
 
 | 요구 사항 | 세부 사항 |
 |---|---|
-| 구현 | [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}을(를) 사용하여 [!DNL Adobe Target Standard] 또는 [!DNL Adobe Target Premium]을(를) 구현했습니다. [!DNL Target]이(가) at.js 또는 다른 [!DNL Target] SDK로 구현된 경우에는 이 기능을 사용할 수 없습니다. |
+| 구현 | [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ko){target=_blank}을(를) 사용하여 [!DNL Adobe Target Standard] 또는 [!DNL Adobe Target Premium]을(를) 구현했습니다. [!DNL Target]이(가) at.js 또는 다른 [!DNL Target] SDK로 구현된 경우에는 이 기능을 사용할 수 없습니다. |
 | [!DNL Adobe Journey Optimizer] | [!DNL Adobe Journey Optimizer Ultimate]&#x200B;(AJO + Offer Decisioning) 또는 [!DNL Adobe Experience Platform] 및 **[!UICONTROL Offer Decisioning]** 응용 프로그램 서비스 추가 기능입니다. |
 | 활동 유형 | [!DNL Target]/[!DNL Adobe Journey Optimizer] 통합은 [수동 **[!UICONTROL A/B 테스트]**](/help/main/c-activities/t-test-ab/test-ab.md#types) 및 [**[!UICONTROL 경험 타깃팅]**](/help/main/c-activities/t-experience-target/experience-target.md)(XT) 활동만 지원합니다. 이 기능은 다른 활동 유형에는 사용할 수 없습니다. |
 
@@ -98,7 +98,7 @@ Sporting League의 마케터는 홈페이지(데스크탑 및 모바일 웹 사�
 
 1. VEC 오른쪽의 **[!UICONTROL 오퍼 결정 추가]** 레일에서 원하는 샌드박스를 선택한 다음 **[!UICONTROL 오퍼 결정 선택]**&#x200B;을 클릭합니다.
 
-   [!DNL Adobe Experience Platform]의 [sandbox](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html){target=_blank}이(가) 인스턴스를 가상 환경으로 분할합니다. 예를 들어 프로덕션 환경과 스테이징 환경이 존재할 수 있습니다. [!DNL Adobe Journey Optimizer]의 [placement](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html){target=_blank}을(를) 사용하면 올바른 오퍼 콘텐츠가 올바른 위치에 표시되는지 확인할 수 있습니다.
+   [!DNL Adobe Experience Platform]의 [sandbox](https://experienceleague.adobe.com/docs/experience-platform/sandbox/ui/overview.html?lang=ko){target=_blank}이(가) 인스턴스를 가상 환경으로 분할합니다. 예를 들어 프로덕션 환경과 스테이징 환경이 존재할 수 있습니다. [!DNL Adobe Journey Optimizer]의 [placement](https://experienceleague.adobe.com/docs/journey-optimizer/using/offer-decisioning/create-components/creating-placements.html?lang=ko){target=_blank}을(를) 사용하면 올바른 오퍼 콘텐츠가 올바른 위치에 표시되는지 확인할 수 있습니다.
 
    ![오퍼 결정 추가 대화 상자의 샌드박스 및 배치 드롭다운 목록](/help/main/c-integrating-target-with-mac/ajo/assets/sandbox-placement.png)
 

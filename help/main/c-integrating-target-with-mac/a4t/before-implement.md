@@ -56,7 +56,7 @@ ht-degree: 8%
 
 >[!NOTE]
 >
->이 페이지는 at.js 구현에만 적용됩니다. [!DNL Adobe Experience Platform Web SDK]을(를) 사용하여 [!UICONTROL Analytics for Target]&#x200B;(A4T)을 구현하는 방법에 대한 자세한 내용은 Experience Platform Web SDK에서 [Analytics for Target(A4T) 로깅](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}을 참조하십시오.
+>이 페이지는 at.js 구현에만 적용됩니다. [!DNL Adobe Experience Platform Web SDK]을(를) 사용하여 [!UICONTROL Analytics for Target]&#x200B;(A4T)을 구현하는 방법에 대한 자세한 내용은 Experience Platform Web SDK에서 [Analytics for Target(A4T) 로깅](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=ko){target=_blank}을 참조하십시오.
 
 ## 구현 요구 사항 {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -74,7 +74,7 @@ at.js 1.8.0+ 및 at.js 2.x+는 Adobe Audience Manager(AAM) 매개변수 전달�
 >
 >나열된 버전은 A4T를 구현하는 데 필요한 **최소** at.js 버전입니다. [!DNL Target] 팀은 [!DNL at.js]의 현재 버전과 바로 전 버전, 이렇게 두 버전만 유지 관리합니다. 지원되는 버전을 실행하려면 필요에 따라 [!DNL at.js]을(를) 업그레이드하세요. 각 버전에 대한 자세한 내용은 [at.js 버전 세부 사항](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}을 참조하십시오.
 
-라이브러리에 대한 다운로드 및 배포 지침은 [Analytics for Target 구현](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)에서 사용할 수 있습니다. [!DNL Platform Web SDK]을(를) 사용하여 A4T를 구현하는 방법에 대한 자세한 내용은 [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}을(를) 참조하십시오.
+라이브러리에 대한 다운로드 및 배포 지침은 [Analytics for Target 구현](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)에서 사용할 수 있습니다. [!DNL Platform Web SDK]을(를) 사용하여 A4T를 구현하는 방법에 대한 자세한 내용은 [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ko){target=_blank}을(를) 참조하십시오.
 
 ## 프로비저닝 {#provisioning}
 
@@ -123,7 +123,7 @@ at.js 1.8.0+ 및 at.js 2.x+는 Adobe Audience Manager(AAM) 매개변수 전달�
 
 A4T가 제대로 작동하려면 A4T 활동이 콘텐츠를 전달하거나 목표 지표를 기록하는 데 사용하는 모든 [!DNL Target] 호출에 보조 ID를 공유하는 해당 [!DNL Analytics] 히트가 있어야 합니다.
 
-[!DNL Analytics]과(와) [!DNL Target]의 데이터가 모두 포함된 히트에는 보조 데이터 ID가 있습니다. 이 ID는 [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html)에 `sdid` 매개 변수로 표시됩니다(예: `sdid=2F3C18E511F618CC-45F83E994AEE93A0`). 이 ID는 다음 기준이 충족될 때마다 생성됩니다.
+[!DNL Analytics]과(와) [!DNL Target]의 데이터가 모두 포함된 히트에는 보조 데이터 ID가 있습니다. 이 ID는 [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=ko)에 `sdid` 매개 변수로 표시됩니다(예: `sdid=2F3C18E511F618CC-45F83E994AEE93A0`). 이 ID는 다음 기준이 충족될 때마다 생성됩니다.
 
 * 방문자 ID 서비스가 구현되었습니다.
 

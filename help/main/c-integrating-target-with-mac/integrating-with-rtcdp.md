@@ -50,11 +50,11 @@ ht-degree: 40%
 
 [!DNL Adobe Experience Platform] 플랫폼을 기반으로 구축된 [!DNL Real-Time Customer Data Platform] (RTCDP)은 기업이 여러 엔터프라이즈 소스의 알려진 데이터와 익명 데이터를 통합할 수 있도록 지원합니다. RTCDP을 사용하면 모든 채널 및 디바이스에서 실시간으로 개인화된 고객 경험을 제공하는 데 사용할 수 있는 고객 프로필을 만들 수 있습니다.
 
-RTCDP에 대한 자세한 내용은 [Real-Time Customer Data Platform 개요](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html){target=_blank}를 참조하십시오.
+RTCDP에 대한 자세한 내용은 [Real-Time Customer Data Platform 개요](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html?lang=ko){target=_blank}를 참조하십시오.
 
 >[!NOTE]
 >
->이 페이지에서는 [!DNL Target]/RTCDP 통합에 중점을 둡니다. 2026년 8월부터 Experience Platform 대상 카탈로그의 기본 **[!UICONTROL Adobe Target]** 대상은 Real-Time CDP이 없는 [!DNL Adobe Journey Optimizer]을(를) 가진 조직에서도 사용할 수 있습니다. 각 권한 유형에 사용할 수 있는 기능에 대한 자세한 내용은 [권한](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}을 참조하세요.
+>이 페이지에서는 [!DNL Target]/RTCDP 통합에 중점을 둡니다. 2026년 8월부터 Experience Platform 대상 카탈로그의 기본 **[!UICONTROL Adobe Target]** 대상은 Real-Time CDP이 없는 [!DNL Adobe Journey Optimizer]을(를) 가진 조직에서도 사용할 수 있습니다. 각 권한 유형에 사용할 수 있는 기능에 대한 자세한 내용은 [권한](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=ko#entitlement){target=_blank}을 참조하세요.
 
 주요 기능은 다음과 같습니다.
 
@@ -131,11 +131,11 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 자세한 내용은 다음 주제를 참조하십시오.
 
 * [대상 릴리스 노트](https://experienceleague.adobe.com/docs/experience-platform/release-notes/latest.html?lang=ko#destinations){target=_blank}
-* [동일 페이지 및 다음 페이지 개인화를 위한 개인화 대상 구성](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/configure-personalization-destinations.html){target=_blank}
-* [Adobe Target 연결](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html){target=_blank}
+* [동일 페이지 및 다음 페이지 개인화를 위한 개인화 대상 구성](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/configure-personalization-destinations.html?lang=ko){target=_blank}
+* [Adobe Target 연결](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=ko){target=_blank}
 * [속성 매핑](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=ko#map-attributes){target=_blank}
-* [Edge 개인화 대상에 대한 대상자 활성화](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html){target=_blank}
-* [&#x200B; [!DNL Adobe Target]  및 사용자 지정 Personalization 대상을 통한 동일 페이지 및 다음 페이지 개인화](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=en#same-next-page-personalization){target=_blank}
+* [Edge 개인화 대상에 대한 대상자 활성화](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html?lang=ko){target=_blank}
+* [&#x200B; [!DNL Adobe Target]  및 사용자 지정 Personalization 대상을 통한 동일 페이지 및 다음 페이지 개인화](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=ko#same-next-page-personalization){target=_blank}
 
 ## 비디오 및 블로그 게시물 {#videos-blogs}
 
@@ -145,7 +145,7 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 
 이 비디오는 [!DNL Real-Time Customer Data Platform] 및 [!DNL Adobe Target]을(를) 사용하여 다음 히트를 개인화하는 방법을 보여 줍니다. [!DNL Real-Time CDP]의 [!DNL Adobe Target] 대상을 사용하면 거버넌스 및 개인 정보 보호 지원을 통해 동일한 페이지 개인화 및 다음 페이지 개인화에 [!DNL Adobe Target]의 [!DNL Experience Platform] 세그먼트를 사용할 수 있습니다.
 
-자세한 내용은 [Real-Time CDP 및 Adobe Target을 사용한 다음 히트 개인화](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html){target=_blank}를 참조하십시오.
+자세한 내용은 [Real-Time CDP 및 Adobe Target을 사용한 다음 히트 개인화](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=ko){target=_blank}를 참조하십시오.
 
 >[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
 

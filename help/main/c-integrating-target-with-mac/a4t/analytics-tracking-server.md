@@ -64,7 +64,7 @@ ht-degree: 8%
 
 1. 활동을 만든 페이지에서 [!DNL Adobe Experience Platform Debugger]을(를) 엽니다.
 
-   디버거가 설치되지 않은 경우 [Adobe Experience Platform Debugger 개요](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html)를 참조하십시오.
+   디버거가 설치되지 않은 경우 [Adobe Experience Platform Debugger 개요](https://experienceleague.adobe.com/docs/platform-learn/data-collection/debugger/overview.html?lang=ko)를 참조하십시오.
 
 1. 왼쪽 탐색 메뉴에서 **[!UICONTROL 분석]**&#x200B;을 클릭합니다. 디버거의 **[!UICONTROL 호스트 이름]** 섹션에 [!DNL Analytics] 추적 서버가 있습니다.
 

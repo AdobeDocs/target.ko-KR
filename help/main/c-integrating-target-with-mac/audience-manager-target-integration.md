@@ -37,7 +37,7 @@ ht-degree: 0%
 
 [!DNL Target]/[!DNL Audience Manager] 통합을 사용하면 [!DNL Audience Manager] 세그먼트를 [!DNL Target]에 보낼 수 있습니다.
 
-자세한 내용은 [통합 [!DNL Audience Manager] 와 [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html)을 참조하세요.
+자세한 내용은 [통합 [!DNL Audience Manager] 와 [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=ko)을 참조하세요.
 
 ## 비디오: [!DNL Target]과(와) [!DNL Adobe Audience Manager] 통합(3:06) {#video}
 
