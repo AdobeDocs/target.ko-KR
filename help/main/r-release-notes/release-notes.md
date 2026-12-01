@@ -72,7 +72,7 @@ ht-degree: 24%
 <tr>
 <td>
 <!-- Image placeholder: add a screenshot or GIF of the Safari overlay in the VEC here, for example <p><img src="assets/do-not-localize/safari-support.gif"></p> -->
-<p>[!DNL Target] 은(는) 이제 [!DNL Safari] 브라우저에서 지원됩니다. 시각적 경험 작성기 및 [!DNL Enhanced Experience Composer]은(는) [!DNL Safari]에서 지원되지 않습니다. 따라서 이제 [!DNL VEC]에 오버레이가 표시되어 사용자에게 편집기를 사용하려면 [!DNL Chrome](으)로 전환해야 함을 알립니다.</p>
+<p>[!DNL Target] 은(는) 이제 [!DNL Safari] 브라우저에서 지원됩니다. 시각적 경험 작성기 및 [!DNL Enhanced Experience Composer]은(는) [!DNL Safari]에서 지원되지 않습니다. 따라서 이제 [!DNL VEC]에 오버레이가 표시되어 사용자에게 편집기를 사용하려면 [!DNL Chrome] (으)로 전환해야 함을 알립니다.</p>
 <p>자세한 내용은 <a href="../c-experiences/c-visual-experience-composer/visual-experience-composer.md#browser-requirements">브라우저 요구 사항</a>을 참조하세요.</p>
 <p>문제 참조: TGT-55853</p>
 </td>
