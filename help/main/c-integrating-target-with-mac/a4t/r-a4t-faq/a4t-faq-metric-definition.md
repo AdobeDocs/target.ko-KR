@@ -1,6 +1,6 @@
 ---
 keywords: faq;자주 묻는 질문;analytics for target;a4T;지표;지표 정의
-description: 지표 정의 및 Analytics for [!DNL Target](A4T) 사용에 대한 질문에 대한 답변을 찾아보십시오. A4T를 통해 [!DNL Target]개 활동에 대한 Analytics 보고를 사용할 수 있습니다.
+description: 지표 정의 및 Analytics for [!DNL Target] (A4T) 사용에 대한 질문에 대한 답변을 찾아보십시오. A4T를 통해 [!DNL Target]개 활동에 대한 Analytics 보고를 사용할 수 있습니다.
 title: 지표 정의 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User

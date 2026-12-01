@@ -1,6 +1,6 @@
 ---
 keywords: faq;자주 묻는 질문;analytics for target;a4T;sitecatalyst;캠페인>레서피;test&target;통합
-description: Test&Target에 대한 이전 SiteCatalyst 통합과 Analytics for [!DNL Target](A4T) 사용에 대해 자주 묻는 질문에 대한 답변을 찾아보십시오.
+description: Test&Target에 대한 이전 SiteCatalyst 통합과 Analytics for [!DNL Target] (A4T) 사용에 대해 자주 묻는 질문에 대한 답변을 찾아보십시오.
 title: 기존 SiteCatalyst-Test&Target 통합 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User

@@ -165,7 +165,7 @@ A4T는 A/B 테스트 및 경험 타깃팅 활동과 함께 사용할 수 있도�
 
 +++ 신뢰도
 
-[!UICONTROL 자동 할당] 활동에서 사용하는 신뢰 수식이 [!DNL Adobe Analytics] [!UICONTROL A4T] 패널에 기본적으로 표시되는 수식과 다릅니다. [여기에 설명된 대로](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)[!UICONTROL 자동 할당]은(는) 일반 [!UICONTROL A/B 테스트] 활동보다 더 보수적인 신뢰 구간을 사용합니다. 이러한 보수적 신뢰 수준은 자료에서의 반복된 평가(peeks)를 보완한다. 따라서 [!DNL Adobe Analytics]의 기본 보고서에 [!UICONTROL 자동 할당] 알고리즘이 사용하는 간격보다 좁은 신뢰 구간이 표시됩니다. 알고리즘이 선호하는 경험은 더 고유한 방문자를 수신하는 경험에서 결정할 수 있습니다.
+[!UICONTROL 자동 할당] 활동에서 사용하는 신뢰 수식이 [!DNL Adobe Analytics] [!UICONTROL A4T] 패널에 기본적으로 표시되는 수식과 다릅니다. [여기에 설명된 대로](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) [!UICONTROL 자동 할당]은(는) 일반 [!UICONTROL A/B 테스트] 활동보다 더 보수적인 신뢰 구간을 사용합니다. 이러한 보수적 신뢰 수준은 자료에서의 반복된 평가(peeks)를 보완한다. 따라서 [!DNL Adobe Analytics]의 기본 보고서에 [!UICONTROL 자동 할당] 알고리즘이 사용하는 간격보다 좁은 신뢰 구간이 표시됩니다. 알고리즘이 선호하는 경험은 더 고유한 방문자를 수신하는 경험에서 결정할 수 있습니다.
 
 +++
 

@@ -72,7 +72,7 @@ ht-degree: 11%
 
    **[!UICONTROL 자동 할당]** 또는 **[!UICONTROL 자동 타겟]** 활동을 만들려면 자동 할당 및 자동 타겟 활동에 대한 [A4T 지원](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)을 참조하세요.
 
-1. 활동 만들기 흐름의 **[!UICONTROL 설정]** 단계에서 **[!UICONTROL Adobe Analytics]**을(를) 선택하고 회사를 지정하십시오.
+1. 활동 만들기 흐름의 **[!UICONTROL 설정]** 단계에서 **[!UICONTROL Adobe Analytics]**&#x200B;을(를) 선택하고 회사를 지정하십시오.
    ![](assets/campaign_creation_1.png)
 
 1. 보고서 세트를 선택합니다.

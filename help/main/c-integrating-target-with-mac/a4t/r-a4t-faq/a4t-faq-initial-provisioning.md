@@ -1,6 +1,6 @@
 ---
 keywords: faq;자주 묻는 질문;analytics for target;a4t;사용 권한 제공;사용 권한 제공;adobe Experience Cloud
-description: '[!DNL Target] 활동에 대해 Analytics 보고를 활성화하는 Analytics for [!DNL Target](A4T)을(를) 프로비저닝하는 것과 관련하여 자주 묻는 질문에 대한 답변을 찾아보십시오.'
+description: '[!DNL Target] 활동에 대해 Analytics 보고를 활성화하는 Analytics for [!DNL Target] (A4T)을(를) 프로비저닝하는 것과 관련하여 자주 묻는 질문에 대한 답변을 찾아보십시오.'
 title: 초기 사용 권한 제공 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: Admin, Developer
