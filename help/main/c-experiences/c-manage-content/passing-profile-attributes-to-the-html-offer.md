@@ -3,6 +3,8 @@ keywords: 동적 데이터;자산;데이터;오퍼;개인화된 오퍼;개인 �
 description: '[!DNL Adobe Target]의 오퍼에 동적 데이터를 전달하는 방법을 알아봅니다.'
 title: 다이내믹 데이터를 오퍼에 전달하려면 어떻게 합니까?
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: b8f9c6eb-1000-41a2-aa3f-bc42c1ef5669
 TQID: 'https://experienceleague.adobe.com/SzzxgYAYlWviRCrG-LhAixFJbgHEN73shrt7jZOmp4Y'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '548'
 ht-degree: 55%
@@ -97,3 +99,5 @@ mbox로 전달된 프로필 매개 변수의 경우 다음 구문을 사용합�
 오퍼 콘텐츠에 사용되는 오퍼 매개 변수(offer.name, offer.id)의 경우:
 
 해당 오퍼가 경험에 설정된 여러 오퍼 중 하나이면 마지막으로 추가된 오퍼의 값이 매개 변수의 값을 채웁니다. 즉, 이러한 매개 변수는 경험 수준에서 평가됩니다.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

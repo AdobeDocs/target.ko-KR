@@ -4,6 +4,7 @@ description: '[!DNL Target], [!DNL Adobe Analytics] 또는 [!DNL Adobe Customer 
 title: '[!DNL Target]에서 보고를 구성하는 방법'
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: fd83e60e-64a6-4d0e-909f-480d13bac32b
 TQID: 'https://experienceleague.adobe.com/Vdi1o6bvCbgrhWUrJfCOyxqN3JkhEe3Rd9J-3NmLVyY'
 product_v2:
@@ -24,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 21%
@@ -110,3 +111,5 @@ ht-degree: 21%
 설정에 따라 우선순위의 UI 및 옵션이 달라집니다. 낮음, 중간 또는 높음의 레거시 설정을 사용하거나 0에서 999까지 세분화된 우선순위를 사용할 수 있습니다.
 
 대상자가 같은 동일한 위치에 여러 개의 활동이 지정되는 경우 우선순위가 사용됩니다. 위치에 둘 이상의 활동이 지정되는 경우 우선순위가 가장 높은 활동이 표시됩니다.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-reporting.md}}

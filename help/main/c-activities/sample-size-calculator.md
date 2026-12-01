@@ -3,8 +3,10 @@ keywords: 샘플 크기 계산기;A/B;자동 할당;통계적 중요도;트래�
 description: Adobe Target 샘플 크기 계산기 를 사용하여 실험 기간, 트래픽 볼륨 또는 최소 감지 가능한 효과를 추정하십시오.
 title: 샘플 크기 계산기
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 39876928cad809220f39c0ffe104edf9422e2773
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 34%
@@ -163,7 +165,7 @@ Adobe Analytics 또는 Customer Journey Analytics 데이터에 의존하는 A/B 
 
    * **[!UICONTROL 분산]**: 지표 값의 분산 정도. 클릭스루 비율은 일반적으로 변량이 적으므로 사용자당 매출이 훨씬 높을 수 있습니다. 확실하지 않은 경우 기본값인 1을 그대로 두십시오.
 
-     [Analytics 설명서](https://experienceleague.adobe.com/ko/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)에서 **[!UICONTROL 분산]**&#x200B;을 계산하는 방법을 알아봅니다.
+     [Analytics 설명서](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)에서 **[!UICONTROL 분산]**&#x200B;을 계산하는 방법을 알아봅니다.
 
      ![](assets/calculator-cja-analytics-2.png)
 
@@ -180,3 +182,5 @@ Adobe Analytics 또는 Customer Journey Analytics 데이터에 의존하는 A/B 
 ![](assets/calculator-cja-analytics-4.png)
 
 계산기는 실험을 계획하기 위한 추정치를 제공한다. 활동 실행 시간을 결정할 때 실험 설계, 예상 트래픽, 기준 성능 및 통계 요구 사항과 함께 결과를 사용합니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

@@ -2,8 +2,10 @@
 keywords: 권장 사항, 권장 사항 알고리즘, 권장 사항 활동, recommendations classic
 description: 정보를 검토하면 [!DNL Target] Premium의 기존 Recommendations Classic과 Recommendations 활동의 차이점을 이해하는 데 도움이 됩니다.
 title: '[!DNL Target] Premium에서 Recommendations Classic과 Recommendations 간의 차이점은 무엇입니까?'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 07548155-9548-4870-b886-6cb4ff37a0bd
 TQID: 'https://experienceleague.adobe.com/EoTkyY0kOwRKT52WIwOuTCoUziIJOnNtTo6llsTNpsM'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '629'
 ht-degree: 19%
@@ -89,3 +91,4 @@ ht-degree: 19%
 
 [!DNL Target]에서 [!DNL Recommendations]은(는) [!DNL Target] 및 [!DNL Experience Cloud]의 기능을 활용하는 향상된 보고 기능을 제공합니다. [!DNL Recommendations]이(가) 제공하지 않은 결과와 비교하여 제공하는 상승도만 표시하는 대신 보고서에는 [!DNL Recommendations] 활동에 대한 전체 정보가 표시됩니다.
 
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-classic-versus-recommendations-activities-target-premium.md}}

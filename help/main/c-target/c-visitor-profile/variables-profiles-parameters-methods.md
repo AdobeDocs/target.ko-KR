@@ -1,8 +1,10 @@
 ---
 keywords: 변수;프로필;매개 변수;내장 프로필;메서드;URL 변수;지역 프로필;타사 프로필;mbox 변수;캠페인 변수;고객 속성
 description: Adobe Target의 프로필 스크립트에 유용한 다양한 프로필, 변수 및 매개 변수 목록을 봅니다.
-title: ' [!DNL Target]에 사용되는 프로필, 변수 및 매개 변수는 무엇입니까?'
+title: '[!DNL Target]에서 사용할 프로필, 변수 및 매개 변수는 무엇입니까?'
 feature: Audiences
+role: User, Developer
+level: Experienced
 exl-id: 96ef9a56-fe76-428e-a164-c01829fdf45d
 TQID: https://experienceleague.adobe.com/YMF4eXnu758kloK--c2mBzP-rwLBNRO2jLoV6s-P5JM
 product_v2:
@@ -25,13 +27,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 699
+source-wordcount: '699'
 ht-degree: 59%
-
 ---
-
 # 프로필 및 변수 용어집
 
 이 페이지에는 프로필 스크립트에 유용한 프로필, 변수 및 매개 변수가 나열됩니다.
@@ -106,7 +106,7 @@ ht-degree: 59%
 | mbox.param(&#39;param_name&#39;) |  |
 | 모든 요청을 통해 자동 전달된 매개 변수:<ul><li>mbox.param(&#39;browserHeight&#39;)</li><li>mbox.param(&#39;browserTimeOffset&#39;)</li><li>mbox.param(&#39;browserWidth&#39;)</li><li>mbox.param(&#39;colorDepth&#39;)</li><li>mbox.param(&#39;mboxXDomain&#39;)</li><li>mbox.param(&#39;mboxTime&#39;)</li><li>mbox.param(&#39;screenHeight&#39;)</li><li>mbox.param(&#39;screenWidth&#39;)</li></ul> |  |
 | 주문 mbox를 통해 전달된 매개 변수:<ul><li>mbox.param(&#39;orderId&#39;)</li><li>mbox.param(&#39;orderTotal&#39;)</li><li>mbox.param(&#39;productPurchasedId&#39;)</li></ul> |  |
-| mbox3rdPartyId | 고객 ID를 Target의 mboxPCID와 동기화하는 mbox 매개 변수입니다. 고객 ID는 회사에서 방문자를 추적하는 데 사용하는 CRM ID, 멤버십 ID 또는 유사한 ID입니다. 그런 다음 이 ID를 사용하여 프로필 API 및 [고객 특성](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ko){target=_blank}을 통해 정보를 추가할 수 있습니다. |
+| mbox3rdPartyId | 고객 ID를 Target의 mboxPCID와 동기화하는 mbox 매개 변수입니다. 고객 ID는 회사에서 방문자를 추적하는 데 사용하는 CRM ID, 멤버십 ID 또는 유사한 ID입니다. 그런 다음 이 ID를 사용하여 프로필 API 및 [고객 특성](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html){target=_blank}을 통해 정보를 추가할 수 있습니다. |
 | mboxPageValue | 각 mbox 호출에서 페이지는 값을 지정받습니다. |
 | mboxDebug | 디버그 정보로만 사용됩니다. at.js가 이 정보를 찾는 페이지 URL에 추가됩니다. |
 | mboxOverride.browserIp | 다른 위치에서 어떻게 보이는지 테스트할 수 있도록 실제 위치가 아닌 다른 지역을 설정합니다.<br>**참고:** mboxOverride 매개 변수를 사용하는 것은 프로덕션 환경이 아닌, 활동을 테스트할 때만 사용해야 합니다. mboxOverride 매개 변수를 사용하면 [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md) (A4T)을 사용할 때 불일치가 보고될 수 있습니다. 활동을 라이브 환경에 푸시하기 전에 활동이 예상대로 작동하는지 확인하려면 테스트할 때 [활동 QA 모드](/help/main/c-activities/c-activity-qa/activity-qa.md)를 사용해야 합니다. |
@@ -116,3 +116,5 @@ ht-degree: 59%
 고객 속성이 `crs.get('<Datasource Name>.<Attribute name>')`.
 
 이러한 속성이 프로필 스크립트에서 토큰으로 사용되거나 프로필 스크립트가 없어도 오퍼에서 직접 토큰으로 사용될 수도 있습니다. 토큰은 `${crs.datasourceName.attributeName}` 형식이어야 합니다. `datasourceName`의 공백은 API 호출에서 제거됩니다.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-variables-profiles-parameters-methods.md}}

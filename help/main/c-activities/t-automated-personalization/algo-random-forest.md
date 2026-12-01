@@ -1,9 +1,11 @@
 ---
 keywords: random forest;의사 결정 트리;ap;Automated Personalization
-description: '[!DNL Adobe Target]이(가) [!UICONTROL Automated Personalization] (AP) 및 [!UICONTROL 자동 타겟] 활동 모두에서 Random Forest 알고리즘을 사용하는 방법에 대해 알아봅니다.'
+description: '[!DNL Adobe Target]이(가) [!UICONTROL Automated Personalization](AP) 및 [!UICONTROL 자동 타겟] 활동 모두에서 Random Forest 알고리즘을 사용하는 방법에 대해 알아봅니다.'
 title: '[!DNL Target]에서 Random Forest 알고리즘을 사용하는 방법은 무엇입니까?'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Automated Personalization
+role: User
+level: Experienced
 exl-id: 07a89525-4071-4434-ac96-c59a4f4422ad
 TQID: 'https://experienceleague.adobe.com/Ui8E8CkiiJSdqim9fzIgPDdsKG1MMtuu3EUuAqgmm0M'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1312'
 ht-degree: 6%
@@ -98,3 +100,5 @@ Random Forest는 앙상블 방법입니다. 통계를 생각하는 경우 결과
 [!DNL Target]이(가) 개인화 모델을 구축한 후에는 향후 활동 방문자가 트레이드오프에 직면하게 됩니다. 현재 모델을 기반으로 모든 트래픽을 개인화할 수 있으며, 무작위로 오퍼를 제공하여 새 방문자로부터 계속 배울 수 있습니다. 개인화 알고리즘은 대부분의 트래픽을 개인화하는 동안 항상 방문자의 새로운 트렌드에 대해 학습해야 합니다. Multi-armed bandit은 [!DNL Target]이(가) 이 목표를 충족하는 방법입니다. 모델이 항상 적은 양의 트래픽을 사용하여 활동 기간 동안 계속 학습하고 이전에 학습한 트렌드의 과도한 사용을 방지합니다.
 
 데이터과학계에서 멀티암드 밴딧 문제는 탐구 대 착취 딜레마의 전형적인 사례로, 각각 보상확률 미상의 1인 암적 도적떼의 모음이 주어진다. 성공 확률이 가장 높은 팔을 플레이하는 전략을 개발해 획득한 총 보상을 극대화하는 게 핵심이다. Multi-armed bandit 는 온라인 모델이 구축된 후 온라인 점수를 얻기 위해 시스템에서 사용됩니다. 이 과정은 탐색 중 온라인 학습에 도움이 된다. 현재의 다중 무장 알고리즘은 엡실론(ε) 그리디 알고리즘이다. 이 알고리즘에서는 확률 1 - ε를 사용하여 가장 좋은 팔이 선택됩니다. 확률 ε를 사용하면 다른 모든 팔이 임의로 선택됩니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-algo-random-forest.md}}

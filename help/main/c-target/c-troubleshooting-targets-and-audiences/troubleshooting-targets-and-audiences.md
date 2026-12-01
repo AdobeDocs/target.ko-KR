@@ -3,6 +3,8 @@ keywords: 문제 해결;자주 묻는 질문;FAQ;FAQ;타깃;대상자
 description: Adobe [!DNL Target] 활동에 사용된 경험 타기팅 및 대상에 대한 FAQ를 봅니다.
 title: 타겟 및 대상에 대한 질문과 대답은 어디에서 찾을 수 있습니까?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f829bd4a-852a-4eb1-85d1-89e74c14b37e
 TQID: https://experienceleague.adobe.com/WI8A9wqYpjiCCUABg5cBxJ92WwFLYN7qM-0DeYkrxOk
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -137,3 +139,5 @@ URL 문자열에서 동일한 매개 변수 이름을 두 번 이상 사용하�
 예:
 
 &quot;4e-2&quot;는 &quot;4e-2&quot;와만 같습니다. &quot;0.04&quot;와는 같지 *않습니다*.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-troubleshooting-targets-and-audiences-troubleshooting-targets-and-audiences.md}}

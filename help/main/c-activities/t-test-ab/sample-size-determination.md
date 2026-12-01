@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;샘플 크기;샘플 크기 계산기;자동 할당;자�
 description: A/B 테스트를 실행하는 데 걸리는 시간을 알아봅니다. [!DNL Adobe Target]에서 A/B 테스트를 성공적으로 수행하려면 전환율을 향상할 수 있는 충분한 방문자(샘플 크기)가 필요합니다.
 title: A/B 테스트를 얼마 동안 실행해야 합니까?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 4f4ce387-bbbe-44af-965b-affc3ee09d74
 TQID: 'https://experienceleague.adobe.com/KZ0Egi-KsoAgR7NBXsTXFXhanum8OgFEZz94lGaIQjs'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Customer experience
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3140'
 ht-degree: 42%
@@ -192,3 +194,5 @@ RPV(방문당 수입)를 지표로 사용하는 경우 RPV는 주문당 수입�
 ## 여러 오퍼를 비교하기 위한 보정 {#section_1474113764224D0B85472D8B023CCA15}
 
 두 오퍼를 비교할 때마다 긍정 오류(false positive)를 얻을 확률(전환율에 차이가 없는 경우에도 통계적으로 유의미한 차이를 관찰하여)은 유의 수준과 동일합니다. 예를 들어, 5개의 오퍼 A/B/C/D/E가 있고 A가 통제 오퍼라면, 4개의 비교가 수행되고(통제와 B, 통제와 C, 통제와 D, 통제와 E), 신뢰 수준이 95%일 때에도 긍정 오류(false positive)의 확률은 18.5%입니다. Pr(긍정 오류가 하나 이상) = 1 - Pr(긍정 오류가 없음) = 1 - 0.95<sup>4</sup> = 18.5%이기 때문입니다. 긍정 오류(false positive)는 대안과 통제 간에 사실상 차이가 없을 때 통제가 대안보다 낫다고 보고되거나 대안이 통제보다 낫다고 보고되는 것 중 하나로 정의되는 컨텍스트에서 발생합니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-sample-size-determination.md}}

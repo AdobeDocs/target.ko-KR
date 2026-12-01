@@ -2,8 +2,10 @@
 keywords: 타깃팅;AP 보고서;자동화된 개인화 보고서;활동 수준 보고서;오퍼 수준 보고서;오퍼 세부 사항 보고서;faq
 description: Adobe Target에서 Automated Personalization 요약 보고서를 해석하는 방법에 대해 알아봅니다. 이 보고서에서 자동화된 세그먼트 및 중요 속성 보고서로 전환할 수 있습니다.
 title: Automated Personalization 요약 보고서는 어떻게 사용합니까?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 2708eba4-72d5-4e6b-b01b-d27de03463b2
 TQID: 'https://experienceleague.adobe.com/Gj9Jo0NHnSxGE4BpvFbd0SudYjbkP4yrV3GFHWHNPjw'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '702'
 ht-degree: 20%
@@ -88,3 +90,5 @@ ht-degree: 20%
 >[!NOTE]
 >
 >[!UICONTROL 오퍼 수준] 보고서에 기록된 노출 횟수는 [!UICONTROL 활동 수준] 보고서에 기록된 방문 횟수의 정수가 아닐 수 있습니다. 이는 인터넷의 보고 데이터 트래픽 캡처에서 발생하는 사소한 불일치(일반적인 불일치율은 5% 미만)에 기인합니다. 따라서 활동이 활성화된 후 활동에서 사용 가능한 위치 수가 변경될 때 노출 수가 정확한 배수가 되지 않습니다.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-personalization-reports-reports-ap.md}}

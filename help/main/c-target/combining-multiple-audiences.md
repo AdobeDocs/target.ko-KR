@@ -3,6 +3,8 @@ keywords: 대상자;대상자 규칙;대상자 결합;제외;제외 추가;제�
 description: 즉석으로 여러 대상(Adobe Experience Cloud 대상 및 [!DNL Target]개 대상)을 결합하여 임시 대상을 만드는 방법을 알아봅니다.
 title: 여러 대상을 결합하여 새 대상을 만들 수 있습니까?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 1d9bff9c-f63b-4e15-9809-71b046158b71
 TQID: https://experienceleague.adobe.com/Y46Mlx-YgD1-N5U9tC4stYJeS0SfOpTJ87TAhTrSPQc
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '965'
 ht-degree: 55%
@@ -27,7 +29,7 @@ ht-degree: 55%
 
 >[!NOTE]
 >
->[!DNL Adobe Experience Platform] 소스는 [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ko){target=_blank}를 사용하는 모든 [!DNL Target] 고객이 사용할 수 있습니다. [!DNL Adobe Experience Platform]에서 사용할 수 있는 대상은 이 항목에서 설명한 대로 그대로 사용하거나 기존 대상과 결합할 수 있습니다.
+>[!DNL Adobe Experience Platform] 소스는 [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=en){target=_blank}를 사용하는 모든 [!DNL Target] 고객이 사용할 수 있습니다. [!DNL Adobe Experience Platform]에서 사용할 수 있는 대상은 이 항목에서 설명한 대로 그대로 사용하거나 기존 대상과 결합할 수 있습니다.
 >
 >자세한 내용은 [Adobe Experience Platform의 대상 사용](/help/main/c-target/c-audiences/audiences.md#aep)을 참조하세요.
 
@@ -134,3 +136,5 @@ AND와 OR 연산자를 사용하여 최대 20개의 대상을 결합할 수 있�
    ![대상자 변경](assets/combine_multiple_audiences8.png)
 
 1. &quot;활동을 만들 때 결합된 대상자 만들기&quot;의 [2단계](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77)로 진행하여 결합된 대상자를 만듭니다.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-combining-multiple-audiences.md}}

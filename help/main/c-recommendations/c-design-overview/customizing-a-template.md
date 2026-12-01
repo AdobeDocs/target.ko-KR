@@ -2,8 +2,10 @@
 keywords: 사용자 지정 디자인;속도;소수점;쉼표;디자인 사용자 지정
 description: 오픈 소스 [!DNL Velocity] 디자인 언어를 사용하여 [!DNL Target] 권장 사항에서 권장 사항 디자인을 사용자 지정하는 방법을 알아봅니다.
 title: Velocity를 사용하여 디자인 사용자 지정
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 035d7988-80d8-4080-bb0d-1d0e9f8856d1
 TQID: 'https://experienceleague.adobe.com/cccBRfwqqn-eL2hraSDAoJHPYSCkcA9tVne3OWDXxEU'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f9c9c7b2b78ec020fcabae420686b8955e350a0e
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1086'
 ht-degree: 12%
@@ -290,3 +292,5 @@ sku: $entity3.prodId<br/> Price: $$entity3.value
   </div>
 </div>
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-customizing-a-template.md}}

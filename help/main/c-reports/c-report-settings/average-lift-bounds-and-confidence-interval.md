@@ -3,6 +3,8 @@ keywords: Target;보고서;보고서 설정;환경;상승도;상승도 한계;�
 description: 활동의 상승도 한계와 신뢰 수준을 이해하는 데 도움이 되는 데이터 포인트와 시각화 표시를 포함하는 Adobe [!DNL Target] 보고서를 해석하는 방법을 알아봅니다.
 title: 평균 상승도, 상승도 한계 및 신뢰 구간을 보려면 어떻게 해야 합니까?
 feature: Reports
+role: User
+level: Intermediate, Experienced
 exl-id: 0453aec1-cca5-462c-8eed-0d40bb4cf323
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -121,3 +123,5 @@ ht-degree: 59%
 
 * 어떤 활동에 대해서든 방문 또는 방문자의 총 수가 30 미만일 때 표시되지 않습니다.
 * [!UICONTROL 자동 할당] 활동의 경우 한 경험이 60% 신뢰도에 도달할 때까지 상승도 경계가 표시되지 않습니다.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

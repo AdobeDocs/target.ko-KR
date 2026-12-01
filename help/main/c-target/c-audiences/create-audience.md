@@ -1,8 +1,10 @@
 ---
 keywords: 대상자;대상자 규칙;대상자 만들기;대상자 생성
-description: 사용자 지정된 대상을 만들고 활동에 사용할 수 있도록  [!DNL Adobe Target] [!UICONTROL 대상] 라이브러리에 저장하는 방법에 대해 알아봅니다.
+description: 사용자 지정된 대상을 만들고 활동에서 사용할 수 있도록 [!DNL Adobe Target] [!UICONTROL 대상] 라이브러리에 저장하는 방법에 대해 알아봅니다.
 title: 대상을 만들려면 어떻게 합니까?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 59057461-d958-4d38-9725-53aacbe1f7eb
 TQID: https://experienceleague.adobe.com/-t5UqbGCl2EwCyScCq1B8X9bWxQQYWSd0e7RBoUoYQg
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 538
+source-wordcount: '539'
 ht-degree: 47%
-
 ---
-
 # [!DNL Target]에서 대상 작성
 
 사용자 지정된 대상을 만들고 활동에서 사용할 수 있도록 [!DNL Adobe Target] [!UICONTROL 대상] 라이브러리에 저장합니다. 기존 대상을 복사한 다음 편집하여 유사한 대상을 만들고 여러 대상을 결합할 수도 있습니다.
@@ -92,4 +92,6 @@ ht-degree: 47%
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

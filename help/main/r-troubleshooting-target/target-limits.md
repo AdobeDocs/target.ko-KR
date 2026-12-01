@@ -3,6 +3,8 @@ keywords: 문자 제한;mbox 매개 변수;배치 게재 api;프로필 매개 �
 description: '[!DNL Adobe Target]의 활동 및 기타 요소에 영향을 주는 문자 제한 및 기타 제한 목록을 봅니다.'
 title: '[!DNL Adobe Target]의 다양한 문자, 크기 및 기타 제한 사항은 무엇입니까?'
 feature: Troubleshooting
+role: Admin, Developer
+level: Intermediate
 mini-toc-levels: 3
 exl-id: b318ab16-1382-4f3a-8764-064adf384d6b
 TQID: 'https://experienceleague.adobe.com/C9NXf7sgqNPwX-vH5VmU-GhJApj-tHzQcf7t7w-P8i4'
@@ -34,7 +36,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 78675558699fbebbce7e203beabc4e97da6e2d0b
 workflow-type: tm+mt
 source-wordcount: '1772'
 ht-degree: 73%
@@ -365,3 +367,5 @@ ht-degree: 73%
 * **권장 제한**: 타기팅 규칙 값당 2,500자.
 * **권장 제한**: 타기팅 규칙 전체의 대상당 50,000개의 고유 값.
 * **권장 제한**: 활동당 100,000개의 고유한 타기팅 규칙 값.
+
+{{$include /help/_includes/do-not-localize/r-troubleshooting-target/ai-augmented-target-limits.md}}

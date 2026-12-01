@@ -1,8 +1,10 @@
 ---
 keywords: 우선순위;경험 작성;우선순위;경험;대상자;경험;경험 전환;시각적 경험 작성기
-description: 프로필이 발전함에 따라 방문자가 [!DNL Adobe Target] [!UICONTROL 경험 타깃팅] (XT) 활동에서 경험 사이를 전환하는 방법에 대해 알아봅니다.
+description: 프로필이 발전함에 따라 방문자가 [!DNL Adobe Target] [!UICONTROL 경험 타깃팅](XT) 활동에서 경험 사이를 전환하는 방법에 대해 알아봅니다.
 title: 방문자가 [!UICONTROL 경험 타깃팅] 활동에서 경험을 전환할 수 있습니까?
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: 8d931764-8ba7-4eac-99db-60659086b8be
 TQID: 'https://experienceleague.adobe.com/4bBukCristluFUClhewMcSsNMTPjLjXEqM1QyyropKU'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aaa094f4f36b6088ca180637d8054b6d5ff59d60
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '825'
 ht-degree: 20%
@@ -94,3 +96,5 @@ ht-degree: 20%
 단일 경험 **[!UICONTROL 경험 타깃팅]** 활동을 사용하면 방문자가 해당 경험에 넣은 대상에 대한 자격을 중단하더라도 경험에 유지됩니다. 이를 원치 않을 경우, 역대상(예: &quot;미국&quot;이 아닌 &quot;미국&quot;이 아님)으로 타깃팅된 다른 경험을 만들 수 있습니다. 다른 옵션으로는 다음 예와 같이 100% 트래픽 할당으로 원하는 대상자를 타깃팅하는 **[!UICONTROL A/B 테스트]** 활동을 만들 수 있습니다.
 
 ![우선 순위 한 개의 경험](/help/main/c-activities/t-experience-target/t-xt-create/assets/xt_priority_one_experience-refresh.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-switching-experiences.md}}

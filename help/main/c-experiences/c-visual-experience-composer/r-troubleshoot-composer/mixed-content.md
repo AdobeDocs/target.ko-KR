@@ -3,6 +3,8 @@ keywords: 혼합 콘텐츠;보안;비보안;Chrome;문제 해결;VEC;시각적 �
 description: '[!DNL Chrome], [!DNL Firefox] 및 [!DNL Edge]에서 혼합 콘텐츠를 활성화하는 방법에 대해 알아봅니다.'
 title: 내 브라우저에서 혼합 콘텐츠를 활성화하는 방법
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: a2209af6-65e5-427e-b2cb-53b803728ef3
 TQID: 'https://experienceleague.adobe.com/6Q1UvNmU-vSr9sp3pe2JN-wkjFUMWFxtPkgQegArrVw'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '624'
 ht-degree: 11%
@@ -92,3 +94,5 @@ HTTPS를 통해 안전하게 요청되지만 HTTPS와 HTTP 콘텐츠가 모두 �
 1. **[!UICONTROL 비보안 콘텐츠]**(으)로 스크롤하여 클릭합니다.
 1. **[!UICONTROL 허용]** 옆에 있는 **[!UICONTROL 추가]**&#x200B;를 클릭하고 비보안 콘텐츠를 허용할 사이트를 입력한 다음 **[!UICONTROL 추가]**&#x200B;를 클릭합니다.
 1. VEC 페이지를 다시 로드합니다.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-mixed-content.md}}

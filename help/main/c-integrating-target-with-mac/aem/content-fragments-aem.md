@@ -1,8 +1,10 @@
 ---
 keywords: 경험;json;aem;adobe experience manager;adobe target으로 내보내기;콘텐츠 조각;조각;CF;cf;headless;개인화;실험
 description: '[!DNL Adobe Target] 활동에서 [!DNL Adobe Experience Manager] [!UICONTROL 콘텐츠 조각]을(를) 사용하는 방법을 알아봅니다.'
-title: '[!DNL Adobe Experience Manager] (AEM) [!UICONTROL 콘텐츠 조각]을(를) 사용하는 방법'
+title: '[!DNL Adobe Experience Manager](AEM) [!UICONTROL 콘텐츠 조각]을(를) 사용하는 방법'
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 2057d9fe-c0f9-41d5-82e1-529db9ef7ca5
 TQID: https://experienceleague.adobe.com/tb500kFSZoR3czs10Gs3EIOWEX2ybnd7tSWwDmWSMWQ
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 20%
@@ -55,15 +57,15 @@ AEM [!UICONTROL 콘텐츠 조각] 및 [!UICONTROL 경험 조각]에 대한 자�
 
 ## 요구 사항 {#requirements}
 
-[[!DNL AEM] as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html?lang=ko){target=_blank}을 사용하고 있어야 합니다. 계정 담당자는 사용자가 이 기능을 사용하기 위한 요구 사항을 충족하는지 확인할 수 있습니다.
+[[!DNL AEM] as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html){target=_blank}을 사용하고 있어야 합니다. 계정 담당자는 사용자가 이 기능을 사용하기 위한 요구 사항을 충족하는지 확인할 수 있습니다.
 
 [Adobe Target 고객 지원](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)에 연락하여 통합을 활성화하고 인증 세부 사항을 제공받으십시오.
 
 ## [!DNL AEM]에서 [!UICONTROL 콘텐츠 조각] 구성 및 작업 {#section_745C8EFE29F547A2958FDBF61A5ADF7B}
 
-[!DNL Target] 활동에서 사용할 [!UICONTROL 콘텐츠 조각]을 내보내려면 AEM에서 몇 가지 사전 단계를 수행해야 합니다. 자세한 내용은 *Adobe Target as a Cloud Service 설명서*&#x200B;에서 [Experience Manager으로 콘텐츠 조각 내보내기](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html?lang=ko){target=_blank}를 참조하십시오.
+[!DNL Target] 활동에서 사용할 [!UICONTROL 콘텐츠 조각]을 내보내려면 AEM에서 몇 가지 사전 단계를 수행해야 합니다. 자세한 내용은 *Adobe Target as a Cloud Service 설명서*&#x200B;에서 [Experience Manager으로 콘텐츠 조각 내보내기](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html){target=_blank}를 참조하십시오.
 
-[!UICONTROL 콘텐츠 조각]의 디자인, 만들기, 조정 및 게시에 대한 자세한 내용은 [Experience Manager as a Cloud Service 설명서](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/home.html?lang=ko){target=_blank}에서 [[!UICONTROL 콘텐츠 조각]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=ko){target=_blank} 및 [콘텐츠 조각을 사용하여 작업](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html?lang=ko){target=_blank}을 참조하세요.
+[!UICONTROL 콘텐츠 조각]의 디자인, 만들기, 조정 및 게시에 대한 자세한 내용은 [Experience Manager as a Cloud Service 설명서](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/home.html){target=_blank}에서 [[!UICONTROL 콘텐츠 조각]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=ko){target=_blank} 및 [콘텐츠 조각을 사용하여 작업](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html){target=_blank}을 참조하세요.
 
 ## [!DNL Target] 활동에서 [!UICONTROL 콘텐츠 조각] 사용 중 {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
 
@@ -91,7 +93,7 @@ AEM [!UICONTROL 콘텐츠 조각] 및 [!UICONTROL 경험 조각]에 대한 자�
 
 **[!UICONTROL 양식 기반 경험 작성기]를 사용하여 [!UICONTROL 콘텐츠 조각]을 사용하려면**
 
-1. [!DNL Target]에서 [양식 기반 경험 작성기](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E)에서 경험을 만들거나 편집하는 동안 페이지에서 [!DNL AEM] 콘텐츠를 삽입할 위치를 선택한 다음 **[!UICONTROL 콘텐츠 조각 변경]**&#x200B;을 선택하여 [!UICONTROL 콘텐츠 조각 선택] 목록을 표시합니다.
+1. [!DNL Target]에서 [양식 기반 경험 작성기](/help/main/c-experiences/form-experience-composer.md#form-experience-composer)에서 경험을 만들거나 편집하는 동안 페이지에서 [!DNL AEM] 콘텐츠를 삽입할 위치를 선택한 다음 **[!UICONTROL 콘텐츠 조각 변경]**&#x200B;을 선택하여 [!UICONTROL 콘텐츠 조각 선택] 목록을 표시합니다.
 
    ![content_fragment_list 이미지](/help/main/c-integrating-target-with-mac/aem/assets/choose-content-fragment.png)
 
@@ -106,3 +108,5 @@ AEM [!UICONTROL 콘텐츠 조각] 및 [!UICONTROL 경험 조각]에 대한 자�
 * [!UICONTROL 콘텐츠 조각]을(를) JSON 오퍼로 [!DNL Target]에 가져왔습니다. [!UICONTROL 콘텐츠 조각] &quot;기본&quot; 버전이 [!DNL AEM]에 남아 있습니다. [!DNL Target]에서 [!UICONTROL 콘텐츠 조각]을(를) 편집할 수 없습니다.
 * [!DNL Adobe I/O]을(를) 사용하여 [!UICONTROL 콘텐츠 조각]을(를) 만들 수 없습니다. 위에서 설명한 대로 AEM을 사용하여 [!UICONTROL 콘텐츠 조각]을 만듭니다.
 * AEM에서 [!UICONTROL 콘텐츠 조각]을(를) 업데이트하는 경우 [!DNL Target]에서 최신 변경 사항을 사용할 수 있도록 [!UICONTROL 콘텐츠 조각]을(를) 게시하고 [!DNL Target]&#x200B;(으)로 다시 내보내야 합니다.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-content-fragments-aem.md}}

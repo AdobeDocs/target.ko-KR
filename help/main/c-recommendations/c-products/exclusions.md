@@ -3,6 +3,8 @@ keywords: 제외
 description: '[!DNL Target Recommendations]에서 제외를 만들어 제품 또는 콘텐츠를 방문자에게 추천하지 않도록 하는 방법에 대해 알아봅니다.'
 title: '[!UICONTROL 권장 사항] 활동에서 제외를 사용하는 방법은 무엇입니까?'
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: e41487c7-6d47-4958-8e4b-616a2ad56b3c
 TQID: 'https://experienceleague.adobe.com/6-PWkqq5eXAwyLcGGbSqSZmFdJa85yU3x7FPNEt8-2o'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 3883dc9752db0a2427f70cb3036fe060c440361a
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '496'
 ht-degree: 6%
@@ -56,7 +58,7 @@ ht-degree: 6%
 
    >[!NOTE]
    >
-   >**[!UICONTROL 제외]** 목록 보기의 각 제외에 대해 보고된 &quot;항목 수&quot;는 구성된 기본 권장 사항 [호스트 그룹](/help/main/administrating-target/hosts.md)(환경)에서 해당 제외에 대한 규칙과 일치하는 제품의 수입니다. 기본 호스트 그룹을 변경하는 방법에 대한 자세한 내용은 *Adobe Target 개발자 안내서*&#x200B;의 [계획 및 구현 [!DNL Recommendations]](https://experienceleague.adobe.com/ko/docs/target-dev/developer/recommendations){target=_blank}을 참조하십시오.
+   >**[!UICONTROL 제외]** 목록 보기의 각 제외에 대해 보고된 &quot;항목 수&quot;는 구성된 기본 권장 사항 [호스트 그룹](/help/main/administrating-target/hosts.md)(환경)에서 해당 제외에 대한 규칙과 일치하는 제품의 수입니다. 기본 호스트 그룹을 변경하는 방법에 대한 자세한 내용은 *Adobe Target 개발자 안내서*&#x200B;의 [계획 및 구현 [!DNL Recommendations]](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}을 참조하십시오.
 
 
 1. **[!UICONTROL 필터 표시]** 아이콘( ![필터 표시 아이콘](/help/main/assets/icons/Filter.svg) )을 클릭한 다음 **[!UICONTROL 환경]** 드롭다운 목록에서 원하는 [환경](/help/main/administrating-target/environments.md)을(를) 선택하여 해당 환경에서 제외의 내용을 미리 봅니다. 기본적으로 기본 호스트 그룹의 결과가 표시됩니다.
@@ -101,4 +103,6 @@ After creating a search using "id > contains," for example, you can then click [
 * 컬렉션 만들기
 * 제외 만들기
 
->[!VIDEO](https://video.tv.adobe.com/v/35499?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/27689)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-exclusions.md}}

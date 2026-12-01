@@ -2,8 +2,10 @@
 keywords: 자동 타겟;타기팅;트래픽 할당;자주 묻는 질문;faq;문제 해결;문제해결;트래픽
 description: '[!UICONTROL 자동 타겟] 활동에 대한 문제 해결 주제 및 FAQ를 살펴봅니다.'
 title: '[!UICONTROL 자동 타겟] 활동 문제를 해결하려면 어떻게 합니까?'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Auto-Target
+role: User
+level: Intermediate, Experienced
 exl-id: 934f738e-560a-4847-9608-432ecfa2afe7
 TQID: 'https://experienceleague.adobe.com/LXOa1Ma0y8VbncCPN1Az33p-GDsd-bW-BDqJjSGbVQU'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 878df20c7fb08c893239135c20f358b5606d0c6f
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1841'
 ht-degree: 10%
@@ -47,7 +49,7 @@ ht-degree: 10%
 
 +++ [!UICONTROL 자동 타겟] 활동을 설정하는 모범 사례는 무엇입니까?
 
-* RPV(방문당 매출) 성공 지표의 비즈니스 가치가 추가 트래픽 요구 사항의 가치가 있는지 여부를 결정합니다. **&#x200B;**&#x200B;RPV를 사용하려면 전환에 비해 활동이 작동하려면 일반적으로 경험당 1,000개 이상의 전환이 필요합니다.
+* RPV(방문당 매출) 성공 지표의 비즈니스 가치가 추가 트래픽 요구 사항의 가치가 있는지 여부를 결정합니다. **** RPV를 사용하려면 전환에 비해 활동이 작동하려면 일반적으로 경험당 1,000개 이상의 전환이 필요합니다.
 * 목표를 기반으로 활동을 시작하기 전에 통제와 개인화된 경험 간의 할당을 결정하십시오.
 * 적절한 시간 내에 개인화 모델이 만들어지도록 **[!UICONTROL 자동 타겟]** 활동이 실행되는 페이지에 대해 트래픽이 충분한지 판별하십시오.
 * 개인화 알고리즘을 테스트하는 경우 활동이 라이브 상태인 동안에는 경험을 변경하거나 프로필 속성을 추가 또는 제거하지 마십시오.
@@ -99,7 +101,7 @@ No, check marks for model generation show only the models built to date. There i
 
 일반적으로 **[!UICONTROL 자동 타겟]** 활동에서 모델을 만드는 데 걸리는 시간은 선택한 활동 위치에 대한 트래픽과 활동 성공 지표와 관련된 전환율에 따라 다릅니다.
 
-**[!UICONTROL 자동 타겟]**&#x200B;은(는) 해당 경험에 대해 50개 이상의 전환이 있을 때까지 해당 경험에 대한 개인화된 모델을 만들지 않습니다. 더욱이, 구축된 모델의 품질이 충분하지 않다면([AUC라고 알려진 메트릭 &#x200B;](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)을(를) 사용하여 홀드아웃 &quot;테스트&quot; 데이터에 대한 오프라인 평가에 의해 결정됨), 모델은 개인화된 방식으로 트래픽을 서비스하는 데 사용되지 않습니다.
+**[!UICONTROL 자동 타겟]**&#x200B;은(는) 해당 경험에 대해 50개 이상의 전환이 있을 때까지 해당 경험에 대한 개인화된 모델을 만들지 않습니다. 더욱이, 구축된 모델의 품질이 충분하지 않다면([AUC라고 알려진 메트릭 ](https://en.wikipedia.org/wiki/Receiver_operating_characteristic#Area_under_the_curve)을(를) 사용하여 홀드아웃 &quot;테스트&quot; 데이터에 대한 오프라인 평가에 의해 결정됨), 모델은 개인화된 방식으로 트래픽을 서비스하는 데 사용되지 않습니다.
 
 **[!UICONTROL 자동 타겟]**&#x200B;의 모델 빌드에 대해 다음 사항을 염두에 두십시오.
 
@@ -200,3 +202,5 @@ Adobe에서는 활동 중간에 목표 지표를 변경하지 않는 것이 좋�
 예를 들어 전환 지표(C1)와 추가적인 지표(A1)가 있는 활동이 있습니다. A1은 C1에 따라 다릅니다. 방문자가 처음 활동에 들어갔을 때 A1과 C1을 변환하는 기준이 충족되지 않으면 성공 지표 종속성으로 인해 지표 A1이 변환되지 않습니다. 방문자가 C1을 변환한 다음 A1을 변환하는 경우 C1이 변환되면 방문자가 해제되므로 A1은 여전히 변환되지 않습니다.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-troubleshooting-faqs.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: 데이터 분산;분석;차이;분산;a4t;analytics for target;보고 소스로 분석;불일치;일치하지 않음
-description: Analytics for [!DNL Target] (A4T)을 사용하지 않아 데이터 분산이 모두 삭제될 때 Adobe [!DNL Target]과(와) Analytics 간의 예상 데이터 분산에 대해 알아봅니다.
+description: Analytics for [!DNL Target](A4T)을 사용하지 않아 데이터 분산이 모두 삭제될 때 Adobe [!DNL Target]과(와) Analytics 간의 예상 데이터 분산에 대해 알아봅니다.
 title: Analytics와 A4T 간의 예상 데이터 차이는 무엇입니까?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 9e63f309-8ec1-4ed5-a1f9-6c3098a7b8f6
 TQID: 'https://experienceleague.adobe.com/ElzOVANCbFvKaQX5D9-gyhWTjAA1rRU1BZZj-tkpdQg'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '732'
 ht-degree: 45%
@@ -73,3 +75,5 @@ A4T를 사용하면 활동에 대한 Analytics 및 Target 보고는 모두 Analy
 * 활동 우선순위는 페이지의 일부 방문자를 포함하고 다른 방문자는 제외할 수 있습니다
 * 전환된 방문자는 활동에 다시 들어갈 때 다시 카운트될 수 있습니다
 * [!DNL Analytics]는 모든 방문과 방문자에 대한 전환을 모두 계산하지만 [!DNL Target]은 활동에 포함된 방문과 방문자에 대한 전환만 계산합니다.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-understanding-expected-data-variances.md}}

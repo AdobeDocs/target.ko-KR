@@ -3,6 +3,8 @@ keywords: 대상자;대상자 규칙;대상자 만들기;대상자 생성;활동
 description: Adobe [!DNL Target]에서 일회용으로 사용되는 활동 전용 대상을 만드는 방법을 알아봅니다.
 title: 한 번만 사용할 대상을 만들 수 있습니까?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 5fe0507a-75d1-47bc-a941-8c8eeeaf3b75
 TQID: https://experienceleague.adobe.com/IWQT8Lw7uXxY8znUlzOIB-92M2sdjvMj91Ut-gAvZVU
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '479'
 ht-degree: 27%
@@ -62,4 +64,6 @@ ht-degree: 27%
   다음 대체 요소를 사용하여 제외 규칙을 사용할 수 있습니다.
 
   * [활동 전용 대상 대신 라이브러리 대상을 만들어 사용](/help/main/c-target/c-audiences/create-audience.md)합니다.
-  * [여러 &#x200B;](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5)(최대 20개) 라이브러리 대상을 활동 전용 대상으로 결합합니다. 대상을 조합할 때, 조합된 대상을 활동 전용 대상으로 저장하는 경우에도 개별 라이브러리 대상의 포함 및 제외 규칙을 사용할 수 있습니다.
+  * [여러 ](/help/main/c-target/combining-multiple-audiences.md#concept_A7386F1EA4394BD2AB72399C225981E5)(최대 20개) 라이브러리 대상을 활동 전용 대상으로 결합합니다. 대상을 조합할 때, 조합된 대상을 활동 전용 대상으로 저장하는 경우에도 개별 라이브러리 대상의 포함 및 제외 규칙을 사용할 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-creating-activity-only-audience.md}}

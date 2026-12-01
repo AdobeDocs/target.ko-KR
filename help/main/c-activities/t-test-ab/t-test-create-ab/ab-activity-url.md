@@ -3,6 +3,8 @@ keywords: 활동 url;url;다른 url
 description: A/B, 경험 타기팅 또는 다변량 테스트 활동에서 [!UICONTROL 활동 URL]을 설정하여 테스트 페이지를 정의하고 정확한 테스트 디자인을 보장하는 방법을 알아봅니다.
 title: A/B, 경험 타기팅 또는 다변량 테스트 활동의 활동 URL이란 무엇입니까?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 7f1b8364-790d-4767-bff3-4217ced1a77b
 reason: republish
 TQID: 'https://experienceleague.adobe.com/arQWsSfBKYtrayq9AI8ejU1T-Uor-oL5j2Sp2JKKXZE'
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aad553690f1f399177214c94a2276d038f46d9cb
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -39,9 +41,9 @@ ht-degree: 25%
 
 >[!NOTE]
 >
->[!DNL Target]은(는) URL 프로토콜([!DNL https] 및 [!DNL http])을 구분하지 않습니다. 따라서 [!DNL `http://www.adobe.com/kr`] 및 [!DNL `https://www.adobe.com/kr`]이(가) 모두 일치합니다.
+>[!DNL Target]은(는) URL 프로토콜([!DNL https] 및 [!DNL http])을 구분하지 않습니다. 따라서 [!DNL `http://www.adobe.com`] 및 [!DNL `https://www.adobe.com`]이(가) 모두 일치합니다.
 
-[!DNL Target] [at.js JavaScript 라이브러리 또는 [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html?lang=ko){target=_blank}이(가) 포함되지 않은 사이트 URL을 지정하면 페이지 요소를 선택할 수 없습니다.
+[!DNL Target] [at.js JavaScript 라이브러리 또는 [!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/overview.html){target=_blank}이(가) 포함되지 않은 사이트 URL을 지정하면 페이지 요소를 선택할 수 없습니다.
 
 ## 다른 페이지 표시 {#different-page}
 
@@ -76,3 +78,5 @@ VEC가 열린 후 다른 페이지를 표시하려면 다음을 수행하십시�
 * 사용자 정의
 
 추가 규칙은 AND 또는 OR로 활동 URL에 조인할 수 있습니다. 추가하는 모든 규칙은 AND를 사용하여 서로 평가됩니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-activity-url.md}}

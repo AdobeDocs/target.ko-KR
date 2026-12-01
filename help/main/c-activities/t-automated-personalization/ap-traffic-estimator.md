@@ -2,8 +2,10 @@
 keywords: 트래픽 견적 도구;자동화된 개인화;ap;트래픽 예측
 description: '[!UICONTROL 트래픽 견적 도구]를 사용하여 [!UICONTROL Automated Personalization] 활동을 성공적으로 수행할 수 있는 트래픽이 충분한지 평가하십시오.'
 title: 성공적인 [!UICONTROL Automated Personalization] 활동을 위해 필요한 트래픽의 양은 얼마입니까?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: 11f9e239-700b-45cd-bf77-39f7f8967a2e
 TQID: 'https://experienceleague.adobe.com/rLjNgDlAWK-r9Zv7083vo-PdWTPy3aHGS4fXEGeTdnY'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '802'
 ht-degree: 8%
@@ -49,7 +51,7 @@ ht-degree: 8%
 
 **[!UICONTROL Automated Personalization]** 활동을 빌드하는 동안 **[!UICONTROL 트래픽 견적 도구]**&#x200B;를 사용하여 페이지에 대한 트래픽이 개인화된 모델을 적시에 준비하기에 충분한지 확인할 수 있습니다. 활동을 시작하기 전에 이 검사를 실행하면 개인화된 콘텐츠를 제공할 만큼 충분한 방문자에게 도달할 수 없는 테스트를 방지하는 데 도움이 되며, 트래픽이 충분하지 않은 경우 오퍼 조합 수 또는 활동 기간을 조정하는 방법을 보여 줍니다.
 
-1. **[!UICONTROL Automated Personalization]** 활동에서 **[!UICONTROL 시각적 경험 작성기]의 &#x200B;** [!UICONTROL 경험]** 페이지에 액세스합니다.
+1. **[!UICONTROL Automated Personalization]** 활동에서 **[!UICONTROL 시각적 경험 작성기]의 **[!UICONTROL 경험]** 페이지에 액세스합니다.
 
 1. **[!UICONTROL 트래픽]** 아이콘(![트래픽 견적 도구 아이콘](/help/main/assets/icons/Gauge2.svg))을 클릭합니다.
 
@@ -87,3 +89,5 @@ ht-degree: 8%
    트래픽이 충분하면 **[!UICONTROL 트래픽]** 아이콘에 녹색 확인이 표시됩니다. 충분하지 않은 경우 아이콘은 빨간색 경고 레이블을 표시합니다.
 
    ![트래픽 견적 도구(충분한 트래픽 메시지 표시)](assets/ap-est-yes.png)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-traffic-estimator.md}}

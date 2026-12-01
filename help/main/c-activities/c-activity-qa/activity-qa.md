@@ -3,6 +3,8 @@ keywords: qa;qa 모드; 활동 qa;qa url;qa url;미리 보기 url;미리 보기 
 description: Adobe [!DNL Target] QA URL을 사용하여, 변경되지 않는 미리 보기 링크를 통한 간편한 엔드 투 엔드 활동 QA, 선택적 대상 타깃팅, 라이브 활동 데이터에서 세그멘테이션된 상태를 유지하는 QA 보고를 수행하는 방법에 대해 알아봅니다.
 title: 활동을 QA하려면 어떻게 합니까?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: 5c606d61-6d13-4a9b-9a23-4840f1754d3c
 TQID: 'https://experienceleague.adobe.com/glE1Kx2xhqagq9v-SgSkdwr6lYwpioe4DlSkLRFQ0jI'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -106,7 +108,7 @@ ht-degree: 12%
 
 ### [!DNL Adobe Experience Platform Web SDK]
 
-사이트에 [[!UICONTROL Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ko){target=_blank}이(가) 배포된 경우 `at_qa_mode` 매개 변수를 빈 값으로 설정하여 사이트에서 페이지를 로드하여 수동으로 나올 수 있습니다. 예:
+사이트에 [[!UICONTROL Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}이(가) 배포된 경우 `at_qa_mode` 매개 변수를 빈 값으로 설정하여 사이트에서 페이지를 로드하여 수동으로 나올 수 있습니다. 예:
 
 `https://www.mysite.com/?at_qa_mode=`
 
@@ -154,7 +156,7 @@ ht-degree: 12%
 
 +++ 서드파티 쿠키를 차단하는 브라우저(at.js 1.*x*)
 
-Safari를 사용하거나 서드파티 쿠키를 차단하는 다른 브라우저를 사용하는 경우 at.js 1.*x*&#x200B;이(가) 있는 경우 **[!UICONTROL 활동 QA]** 모드가 페이지 간에 지속되지 않습니다. 이러한 경우 탐색하는 각 URL에 미리보기 매개 변수를 추가해야 합니다. [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html?lang=ko){target=_blank}을(를) 구현한 경우에도 마찬가지입니다.
+Safari를 사용하거나 서드파티 쿠키를 차단하는 다른 브라우저를 사용하는 경우 at.js 1.*x*&#x200B;이(가) 있는 경우 **[!UICONTROL 활동 QA]** 모드가 페이지 간에 지속되지 않습니다. 이러한 경우 탐색하는 각 URL에 미리보기 매개 변수를 추가해야 합니다. [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html){target=_blank}을(를) 구현한 경우에도 마찬가지입니다.
 
 +++
 
@@ -204,9 +206,9 @@ Safari를 사용하거나 서드파티 쿠키를 차단하는 다른 브라우�
 
 [!DNL Target]은(는) 다음 JavaScript 라이브러리를 지원합니다.
 
-* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=ko)
-* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=ko)
-* [Adobe Experience Platform 웹 SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ko)
+* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [Adobe Experience Platform 웹 SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html)
 
 다음 표는 다양한 활동 유형을 나열하고 각 라이브러리에 대해 **[!UICONTROL 활동 QA]** 모드가 지원되는지 여부를 나타냅니다.
 
@@ -219,3 +221,5 @@ Safari를 사용하거나 서드파티 쿠키를 차단하는 다른 브라우�
 | [!UICONTROL 경험 타기팅] (XT) | 예 | 예 | 예 |
 | [!UICONTROL 다변량 테스트] (MVT) | 예 | 예 | 예 |
 | [!UICONTROL 추천] | 예 | 예 | 예 |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

@@ -2,8 +2,10 @@
 keywords: 권장 사항;백업;백업
 description: Adobe [!DNL Target Recommendations]에서 백업 권장 사항을 사용하는 방법을 알아봅니다.
 title: 백업 권장 사항 사용
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 070aa8ef-5691-4106-b5cf-45eb9f6f334c
 TQID: 'https://experienceleague.adobe.com/TziWJoAuEdCqa7uMTpX0O0InnlnjtbPXP-0wzQ-FCM0'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 18%
@@ -62,3 +64,5 @@ ht-degree: 18%
 백업 권장 사항 사용은 일반적으로 초기 설정 시 구현 팀과 논의의 일부입니다. 구현 후 백업 권장 사항 설정을 변경하려면 계정 관리자에게 문의하십시오.
 
 **[!UICONTROL 부분 디자인 렌더링]**([백업 콘텐츠](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#content) 참조)이 사용되지 않고 디자인을 채울 수 없는 경우 백업 권장 사항(활성화된 경우) 또는 기본 콘텐츠가 대신 표시됩니다.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-backup-recs.md}}

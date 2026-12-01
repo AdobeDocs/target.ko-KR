@@ -3,6 +3,8 @@ keywords: 자동화된 트래픽 할당;타깃팅;승자;통계적 보장;신뢰
 description: 상승도 및 신뢰도와 같은 주요 지표를 중심으로 [!UICONTROL 자동 할당] A/B 활동 결과를 해석하는 방법을 알아봅니다.
 title: '[!UICONTROL 자동 할당] 보고서를 어떻게 해석합니까?'
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 4ed00eee-8939-4958-9be6-b45a8c08afbc
 TQID: 'https://experienceleague.adobe.com/o4mFGMk-M5QUvJ57kYnfjMPvVZL8l6YegJQSJyHjAxc'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1357'
 ht-degree: 3%
@@ -107,3 +109,5 @@ A/B 활동이 끝날 때 **[!UICONTROL 자동 할당]**&#x200B;은(는) 결정�
 이 제한 사항과 기타 제한 사항 및 메모에 대한 자세한 내용은 [!UICONTROL 자동 할당] 및 [!UICONTROL 자동 타겟] 활동&#x200B;*에 대한* A4T 지원의 [자동 할당](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)을 참조하십시오.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-determine-winner.md}}

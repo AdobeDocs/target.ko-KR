@@ -1,8 +1,10 @@
 ---
 keywords: 방문자 프로필;대상 방문자 프로필
-description: 새 방문자나 재방문자, 카테고리 관심도 등과 같은 특정 프로필 매개 변수를 충족하는 방문자를 타깃팅하기 위해  [!DNL Adobe Target] 에서 대상을 만드는 방법을 알아봅니다.
+description: 새 방문자 또는 재방문자, 카테고리 관심도 등과 같은 특정 프로필 매개 변수를 충족하는 방문자를 타깃팅하기 위해 [!DNL Adobe Target]에서 대상을 만드는 방법을 알아봅니다.
 title: 특정 프로필 매개 변수를 충족하는 방문자를 타깃팅할 수 있습니까?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: aca45b80-660d-4b8e-a0d7-84627b8fd77b
 TQID: https://experienceleague.adobe.com/lGNJLzHHa7aBUY3ZzJUU-9I8aPNsZgye1zmnN2mGHc4
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 250
+source-wordcount: '251'
 ht-degree: 36%
-
 ---
-
 # 방문자 프로필
 
 [!DNL Adobe Target]에서 특정 프로필 매개 변수를 충족하는 방문자를 타깃팅할 대상을 만듭니다.
@@ -59,4 +59,6 @@ ht-degree: 36%
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}

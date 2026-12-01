@@ -3,6 +3,8 @@ keywords: 컨텐츠 라이브러리;자산;주석 달기;복사;자산 삭제;�
 description: '[!UICONTROL 오퍼] 라이브러리 내에서 코드 및 이미지 오퍼를 구성하고 최적화하는 중입니다.'
 title: '[!UICONTROL 오퍼] 라이브러리에서 콘텐츠 관리 탐색'
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 TQID: 'https://experienceleague.adobe.com/xETbt9jN1zca-gyeKLFVxPvcYEQVBJn-N1zoimiDJko'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '794'
 ht-degree: 11%
@@ -78,3 +80,5 @@ ht-degree: 11%
 * 임의의 자산과 해당 하위 폴더가 포함된 전체 폴더를 삭제할 수 있습니다. 이 기능은 [!DNL Target] UI와 [!DNL Adobe Experience Cloud Assets] UI에서 사용할 수 있습니다.
 * 수많은 이미지가 있는 폴더를 삭제하는 경우 백그라운드에서 실행되는 프로세스는 UI를 새로 고쳐 최종 상태를 표시할 때까지 몇 분이 걸릴 수 있습니다. 필요한 시간은 이미지 크기가 아니라 이미지 수의 함수입니다. 2,000개 이미지에 적절한 예상 시간은 10분입니다. 다른 작업을 계속 진행하고 나중에 최종 상태를 점검하여 삭제를 확인할 수 있습니다.
 * [!UICONTROL 이미지 오퍼 라이브러리]에서 비어 있지 않은 폴더를 삭제할 수 있습니다. 폴더 내의 모든 이미지를 활동에서 참조하지 않으면 전체 폴더와 해당 콘텐츠가 삭제됩니다. 폴더 내의 일부 이미지를 활동에서 참조하는 경우 참조되지 않은 모든 이미지가 삭제됩니다. 참조된 이미지와 해당 이미지가 포함된 폴더는 유지됩니다.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

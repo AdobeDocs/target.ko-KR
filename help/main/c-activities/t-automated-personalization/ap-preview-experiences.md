@@ -1,9 +1,11 @@
 ---
 keywords: Automated Personalization;ap;미리 보기;경험 제외
-description: '[!UICONTROL 시각적 경험 작성기] (VEC)를 사용하여 [!UICONTROL Automated Personalization] (AP) 활동에서 각 경험을 미리 보는 방법에 대해 알아봅니다.'
+description: '[!UICONTROL 시각적 경험 작성기](VEC)를 사용하여 [!UICONTROL Automated Personalization](AP) 활동에서 각 경험을 미리 보는 방법에 대해 알아봅니다.'
 title: VEC에서 [!UICONTROL Automated Personalization] 경험을 미리 보려면 어떻게 해야 합니까?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Automated Personalization
+role: User
+level: Intermediate
 exl-id: b346e9cb-f4db-4777-8671-cf714bed465a
 TQID: 'https://experienceleague.adobe.com/wkD1Z3b72D9Wm31yKFvSKJDNUeyHjKL0tzkeah7teQQ'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '275'
 ht-degree: 7%
@@ -54,3 +56,5 @@ ht-degree: 7%
    * 한 개의 경험을 제외하려면 해당 경험 옆에 있는 **[!UICONTROL 추가 작업]** 아이콘(![추가 작업 아이콘](/help/main/assets/icons/MoreSmallList.svg))을 클릭한 다음 **[!UICONTROL 제외]**&#x200B;를 클릭합니다.
    * 여러 경험을 제외하려면 경험에 대한 확인란을 선택한 다음 **[!UICONTROL 제외]**&#x200B;를 클릭합니다.
    * 제외된 여러 경험을 포함하려면 해당 경험에 대한 확인란을 선택한 다음 **[!UICONTROL 포함]**&#x200B;을 클릭합니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-preview-experiences.md}}

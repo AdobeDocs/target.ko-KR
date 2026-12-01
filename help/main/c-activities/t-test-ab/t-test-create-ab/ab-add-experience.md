@@ -3,6 +3,8 @@ keywords: 타깃팅;경험;경험 추가;경험 추가
 description: '[!UICONTROL VEC(시각적 경험 작성기])를 사용하여 활동에 경험을 추가합니다.'
 title: A/B 활동에서 경험을 추가하려면 어떻게 합니까?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: c0f1b5a7-07b0-46c2-97f3-95dcc0fcbe3d
 TQID: 'https://experienceleague.adobe.com/7qEiUXkfMbPmtB2eMio0LztOYM3naHxG-WRQZOyMmlU'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '472'
 ht-degree: 25%
@@ -92,3 +94,5 @@ A/B 테스트에서 경험을 복사할 수 있으므로 경험을 다시 작성
 ## 경험 삭제 {#delete-experience}
 
 **[!UICONTROL 경험]** 창에서 경험 옆에 있는 **[!UICONTROL 자세히]** 아이콘(![자세히 아이콘](/help/main/assets/icons/MoreSmall.svg))을 클릭하고 **[!UICONTROL 삭제]**&#x200B;를 클릭한 다음 **[!UICONTROL 삭제]**&#x200B;를 클릭하여 작업을 확인합니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-add-experience.md}}

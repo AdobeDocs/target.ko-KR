@@ -3,6 +3,8 @@ keywords: 타깃팅;analytics;추적 서버;analytics for target;a4t
 description: '[!DNL Adobe Analytics]을(를) 보고 원본(A4T)으로 사용하도록 [!DNL Adobe Target]에서 활동을 구성하는 방법에 대해 알아봅니다.'
 title: '[!DNL Target]에서 [!DNL Analytics] 데이터를 사용하려면 어떻게 해야 합니까?'
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 85605ff9-c09a-4a1a-9784-bdacda377e1d
 TQID: 'https://experienceleague.adobe.com/x38YsYI4a6-92oOr6Fs3RfKrJHbSaLNj0cki5CInPPg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '448'
 ht-degree: 0%
@@ -60,3 +62,5 @@ Analytics for Target(A4T)은 [!DNL Adobe Analytics]의 데이터 및 지표를 �
 목표를 설정한다고 해서 테스트 결과를 평가하기 위해 다른 지표를 사용하는 것을 막을 수는 없습니다. 그러나 이 목표는 테스트를 통해 개선하려는 한 가지 사항을 식별합니다.
 
 방문자가 목표를 완료한 후에는 해당 방문자는 더 이상 활동에 포함되지 않습니다. 활동을 완료한 후 방문자가 다시 활동을 시작하면 해당 방문자는 새 방문자로 계산됩니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-create-a4t.md}}

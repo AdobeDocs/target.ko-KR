@@ -1,8 +1,10 @@
 ---
 keywords: 컨텐츠;컨텐츠 업데이트;자산;컨텐츠 업로드;자산 업로드;컨텐츠 삭제
-description: 이미지 오퍼로 사용되는 이미지를 업로드하거나 삭제하는 방법을 알아봅니다.
-title: '[!UICONTROL 오퍼] 라이브러리에서 콘텐츠를 업로드하거나 삭제하려면 어떻게 해야 합니까?'
+description: 이미지 오퍼로 사용할 이미지를 업로드하는 방법과 [!UICONTROL 이미지 오퍼] 라이브러리에서 이미지 오퍼나 폴더를 삭제하는 방법에 대해 알아봅니다.
+title: 이미지 오퍼 업로드 또는 삭제
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: c0fb26ca-4b98-4558-81c6-d84cf6841903
 TQID: 'https://experienceleague.adobe.com/3bsdqJBJekyAbxUUe1bbWEcxRFzYWMcVKLlQ4Lqe4Ns'
 product_v2:
@@ -17,26 +19,40 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
-source-wordcount: '199'
+source-wordcount: '257'
 ht-degree: 0%
 ---
-# 이미지 오퍼 업로드 또는 삭제
+# 이미지 오퍼 업로드 또는 삭제 {#upload-image-offers}
 
-[!DNL Adobe Target]의 [!UICONTROL 이미지 오퍼] 라이브러리에 이미지를 업로드하여 활동에서 이미지 오퍼로 사용할 수 있습니다. 활동에 이미지 오퍼가 더 이상 필요하지 않은 경우에도 삭제할 수 있습니다.
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!DNL Adobe Target]의 [!UICONTROL 이미지 오퍼] 라이브러리에 이미지를 업로드하여 활동에서 이미지 오퍼로 사용하는 방법과 더 이상 필요하지 않은 이미지 오퍼 또는 폴더를 삭제하는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
+
+[!UICONTROL 이미지 오퍼] 라이브러리에 업로드된 이미지는 활동이 사용할 수 있는 이미지 오퍼가 됩니다. 활동에 더 이상 필요하지 않은 이미지 오퍼는 삭제할 수 있습니다.
 
 ## 목록에 이미지 오퍼 추가
 
+이미지를 업로드하면 라이브러리에 이미지 오퍼로 추가됩니다. 이미지를 업로드하려면:
+
 1. **[!UICONTROL 오퍼]** > **[!UICONTROL 이미지 오퍼]**&#x200B;를 클릭합니다.
 1. **[!UICONTROL 만들기]** > **[!UICONTROL 파일]**&#x200B;을 클릭합니다.
-1. 추가할 항목을 찾아 선택한 다음 **[!UICONTROL 열기]**&#x200B;를 클릭합니다.
-1. 필요한 경우 항목의 파일 이름을 편집한 다음 **[!UICONTROL 업로드]**&#x200B;를 클릭합니다.
+1. 추가할 이미지를 찾아 선택한 다음 **[!UICONTROL 열기]**&#x200B;를 클릭합니다.
+1. 필요한 경우 이미지의 파일 이름을 편집한 다음 **[!UICONTROL 업로드]**&#x200B;를 클릭합니다.
 
 ## 이미지 오퍼 또는 폴더 삭제
 
-1. (조건부) [!UICONTROL 카드 보기]와 [!UICONTROL 목록 보기] 사이를 전환하려면 콘텐츠 라이브러리의 오른쪽 위 모서리에 있는 [!UICONTROL 카드 보기]&#x200B;( ![카드 보기 아이콘](/help/main/assets/icons/ViewCard.svg)) 아이콘 또는 [!UICONTROL 목록 보기]&#x200B;( ![목록 보기 아이콘](/help/main/assets/icons/ViewList.svg)) 아이콘을 클릭합니다.
+삭제하면 라이브러리에서 이미지 오퍼 또는 폴더가 제거됩니다. 이미지 오퍼 또는 폴더를 삭제하려면
 
-1. [!UICONTROL 카드 보기]에서 원하는 이미지 오퍼 또는 폴더를 마우스로 가리키고 **[!UICONTROL 선택]** 아이콘(![선택 아이콘](/help/main/assets/icons/CheckmarkCircleOutline.svg))을 클릭한 다음 **[!UICONTROL 삭제]** 아이콘(![삭제 아이콘](/help/main/assets/icons/DeleteOutline.svg))을 클릭합니다.
+1. (조건부) [!UICONTROL 카드 보기]와 [!UICONTROL 목록 보기] 사이를 전환하려면 콘텐츠 라이브러리의 오른쪽 위 모서리에 있는 [!UICONTROL 카드 보기] 아이콘(![카드 보기 아이콘](/help/main/assets/icons/ViewCard.svg)) 또는 [!UICONTROL 목록 보기] 아이콘(![목록 보기 아이콘](/help/main/assets/icons/ViewList.svg))을 클릭하십시오.
+1. 이미지 오퍼 또는 폴더 선택:
 
-1. [!UICONTROL 목록 보기]에서 목록 왼쪽의 이미지 썸네일 이미지를 클릭하여 원하는 이미지 오퍼 또는 폴더를 선택한 다음 **[!UICONTROL 삭제]** 아이콘(![삭제 아이콘](/help/main/assets/icons/DeleteOutline.svg))을 클릭합니다.
+   * [!UICONTROL 카드 보기]에서 이미지 오퍼 또는 폴더를 마우스로 가리킨 다음 **[!UICONTROL 선택]** 아이콘(![선택 아이콘](/help/main/assets/icons/CheckmarkCircleOutline.svg) )을 클릭합니다.
+   * [!UICONTROL 목록 보기]에서 목록의 왼쪽에 있는 축소판을 클릭합니다.
+
+1. **[!UICONTROL 삭제]** 아이콘( ![삭제 아이콘](/help/main/assets/icons/DeleteOutline.svg))을 클릭합니다.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

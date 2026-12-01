@@ -3,6 +3,8 @@ keywords: 타깃팅;충돌;충돌
 description: Adobe Target에서 활동을 올바르게 구성하여 동일한 페이지에서 컨텐츠 전달 충돌을 방지할 수 있습니다.
 title: 활동 충돌을 피하려면 어떻게 해야 합니까?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 1af90dd1-69c9-41ec-8785-095dcc557b32
 TQID: 'https://experienceleague.adobe.com/R6cwp4KnoYPO9Wxr47HswtBX6jKPJ0i-UGdtA1ZHawU'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '354'
 ht-degree: 18%
@@ -53,3 +55,5 @@ ht-degree: 18%
 * 한 활동이 현재 활성화되어 있지 않으면 충돌이 발생할 수 없습니다. 비활성 활동이 활성화되는 경우에만 충돌이 가능합니다.
 * 잠재적 충돌이 우선순위가 동일한 두 라이브 활동과 대상이 동일한 두 활동 간의 충돌인 경우 충돌이 발생합니다. 우선 순위 또는 상태를 변경하여 충돌을 방지할 수 있습니다.
 * 대상이 다른 경우 특정 방문자가 여러 대상에 속할 수 있으므로 충돌이 발생할 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-activity-collisions.md}}

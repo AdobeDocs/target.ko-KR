@@ -3,6 +3,8 @@ keywords: 시작 키트, 대상 환영 키트, 소개, 소개, 시작
 description: Adobe Target에서 활동을 작성하기 전에 테스트 및 개인화 아이디어를 개선하기 위한 검증된 프로세스의 개요를 설명하는 6가지 단계를 배우십시오.
 title: 내 테스트 및 개인화 아이디어를 어떻게 개발할 수 있습니까?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 1f1af086-70bf-43ab-80aa-36d98d8d8d8f
 TQID: 'https://experienceleague.adobe.com/jjs7B9nDwYBr7b6TYl2mG3f7wfO1pmgJSfV8NY5-UfU'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '726'
 ht-degree: 88%
@@ -110,3 +112,5 @@ ht-degree: 88%
 * 우수성이 검증된 경험을 구현하기 위한 계획을 정의하고 실행합니다.
 
 예를 들어, 라이트박스 활동이 처음 방문자의 구매를 증가시키는 데 성공한 경우, 이 활동을 계속 진행하는 것이 좋습니다. 시작 키트에 포함된 요약 템플릿을 사용하여 테스트 결과 도출된 가치를 이해 관계자와 경영진에게 전달해야 합니다. 또한 이 학습을 다시 적용할 수 있는 방법을 고려합니다. 각 고객으로부터 더 많은 가치를 얻기 위해 두 번째 오퍼를 통해 처음 구매자를 공략할 수도 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-3.md}}

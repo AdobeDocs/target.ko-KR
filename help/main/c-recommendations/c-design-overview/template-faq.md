@@ -2,8 +2,10 @@
 keywords: 권장 사항;자주 묻는 질문;faq
 description: '[!DNL Target Recommendations] 디자인에 대한 FAQ 및 답변.'
 title: 디자인 FAQ
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: e970f734-9bc7-43b8-af1b-75e527d6353c
 TQID: 'https://experienceleague.adobe.com/xRu0XEnc8wX8PZngba7CO67mFdja7HALL-1OSnhAmuY'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: d5030abcda38bbc6d33b88ce3bb5d64f69e4e492
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '457'
 ht-degree: 10%
@@ -82,3 +84,5 @@ JavaScript 줄바꿈 없는 공백이 전송되면 이 작업이 수행됩니다
 예. [!DNL Recommendations] 디자인에서 프로필 스크립트를 사용하려면 `\${...}`에서 이름을 래핑하십시오. 예를 들어 프로필 스크립트의 이름이 `user.basket`인 경우 디자인에서 `\${user.basket}`(으)로 참조합니다. 백슬래시는 프로필 스크립트가 Velocity에 의해 렌더링되지 않았음을 의미하므로 Velocity 템플릿의 프로필 스크립트에 대해 어떤 작업도 수행할 수 없습니다. 값이 페이지에 직접 인쇄됩니다.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-template-faq.md}}

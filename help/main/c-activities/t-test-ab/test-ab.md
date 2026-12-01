@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;경험 비교;타깃팅;콘텐츠 비교;자동 타겟;�
 description: '[!DNL Target] - [!UICONTROL 수동], [!UICONTROL 자동 할당] 및 [!UICONTROL 자동 타겟]에서 A/B 테스트 활동을 살펴보십시오.'
 title: '[!DNL Target]에서 사용할 수 있는 A/B 테스트 활동을 검색합니다.'
 feature: A/B Tests
+role: User
+level: Beginner
 exl-id: e8ff8994-a0a9-4fc7-8fcb-e3a1b7697604
 TQID: 'https://experienceleague.adobe.com/wcflYDj0VB7dJODNO6XjFHB0PPIhN4aUrBJxbKPoNdg'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '668'
 ht-degree: 19%
@@ -71,3 +73,5 @@ MVT 테스트 다음에 하나 이상의 A/B 테스트를 실행하면 원하는
 >[!NOTE]
 >
 >**[!UICONTROL A/B 테스트]**, **[!UICONTROL 자동 할당]** 및 **[!UICONTROL 자동 타겟]** 활동(및 **[!UICONTROL 경험 타깃팅]**(XT) 활동) 내에 권장 사항을 포함할 수 있습니다. 자세한 내용은 [오퍼로서의 추천](/help/main/c-recommendations/recommendations-as-an-offer.md)를 참조하십시오. 이 기능을 사용하려면 [Target Premium 라이선스](/help/main/c-intro/intro.md#premium)가 있어야 합니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-test-ab.md}}

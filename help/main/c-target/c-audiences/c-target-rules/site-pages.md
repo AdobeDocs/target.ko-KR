@@ -1,8 +1,10 @@
 ---
 keywords: 사이트 페이지;타겟 사이트 페이지;타깃팅;현재 페이지;타겟 현재 페이지;이전 페이지;타겟 이전 페이지;랜딩 페이지;타겟 랜딩 페이지;http 헤더
-description: 사이트의 특정 페이지에 있는  [!DNL Adobe Target] 명을 사용하여 방문자를 타깃팅하는 방법에 대해 알아봅니다.
+description: 사이트의 특정 페이지에 있는 [!DNL Adobe Target]을(를) 사용하여 방문자를 타깃팅하는 방법에 대해 알아봅니다.
 title: 사이트 페이지에 따라 방문자를 타깃팅할 수 있습니까?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 4c770b7b-775f-4483-aced-43f18a9a68c1
 TQID: https://experienceleague.adobe.com/ROMKabnbH3yE-W61IQk9CtNpKMg7zA6-qdxu272EVOI
 product_v2:
@@ -16,13 +18,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 929
+source-wordcount: '930'
 ht-degree: 19%
-
 ---
-
 # 사이트 페이지
 
 사이트의 특정 페이지에 액세스하는 [!DNL Adobe Target]을(를) 사용하여 방문자를 타깃팅할 수 있습니다.
@@ -45,36 +45,36 @@ ht-degree: 19%
 
      이 옵션을 선택하는 경우 두 번째 드롭다운 목록에서 다음 옵션을 사용할 수 있습니다.
 
-      * [!UICONTROL URL]&#x200B;([!DNL Target]이(가) URL을 평가하는 방법에 대한 자세한 내용은 [대상 및 대상 FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)를 참조하십시오.)
-      * [!UICONTROL 도메인]
-      * [!UICONTROL 쿼리]
-      * [!UICONTROL 하위 도메인]
-      * [!UICONTROL 최상위 도메인]
-      * [!UICONTROL 경로]
-      * [!UICONTROL 해시(#) 조각]
+     * [!UICONTROL URL]&#x200B;([!DNL Target]이(가) URL을 평가하는 방법에 대한 자세한 내용은 [대상 및 대상 FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)를 참조하십시오.)
+     * [!UICONTROL 도메인]
+     * [!UICONTROL 쿼리]
+     * [!UICONTROL 하위 도메인]
+     * [!UICONTROL 최상위 도메인]
+     * [!UICONTROL 경로]
+     * [!UICONTROL 해시(#) 조각]
 
    * **[!UICONTROL 이전 페이지]:** 현재 페이지를 클릭하기 전에 사용자가 본 페이지입니다. 페이지를 추적하려면 이전 페이지에서 현재 페이지까지 클릭해야 합니다. 사용자가 브라우저에서 새 URL을 입력하면 이전 페이지가 추적되지 않습니다. 이 페이지의 실제 내용은 사이트의 디자인에 따라 다릅니다. 예를 들어 현재 페이지에 특정 제품에 대한 정보가 표시되면 이전 페이지는 방문자가 특정 항목을 선택하는 카테고리 페이지일 수 있습니다. 예를 들어 특정 유형의 여러 카메라를 표시하는 페이지이거나 최종 페이지로 이어지는 홈 페이지일 수 있습니다.
 
      이 옵션을 선택하는 경우 두 번째 드롭다운 목록에서 다음 옵션을 사용할 수 있습니다.
 
-      * [!UICONTROL URL]&#x200B;(Target이 URL을 평가하는 방법에 대한 자세한 내용은 [대상 및 대상 FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)를 참조하십시오.)
-      * [!UICONTROL 도메인]
-      * [!UICONTROL 쿼리]
-      * [!UICONTROL 하위 도메인]
-      * [!UICONTROL 최상위 도메인]
-      * [!UICONTROL 경로]
+     * [!UICONTROL URL]&#x200B;(Target이 URL을 평가하는 방법에 대한 자세한 내용은 [대상 및 대상 FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)를 참조하십시오.)
+     * [!UICONTROL 도메인]
+     * [!UICONTROL 쿼리]
+     * [!UICONTROL 하위 도메인]
+     * [!UICONTROL 최상위 도메인]
+     * [!UICONTROL 경로]
 
    * **[!UICONTROL 랜딩 페이지]:** 랜딩 페이지는 사이트에 액세스할 때 방문자가 보는 첫 페이지입니다. 예를 들어 방문자가 범주 페이지로 이동하는 Google에 대한 링크를 클릭하는 경우 범주 페이지는 랜딩 페이지입니다. 링크가 홈페이지로 이동하는 경우 홈페이지는 랜딩 페이지입니다. 랜딩 페이지는 방문자의 세션을 기억합니다. 방문자의 랜딩 페이지가 이 세션에 있었던 것을 기준으로 더 깊이 타깃팅할 수 있습니다.
 
      이 옵션을 선택하는 경우 두 번째 드롭다운 목록에서 다음 옵션을 사용할 수 있습니다.
 
-      * [!UICONTROL URL]&#x200B;(Target이 URL을 평가하는 방법에 대한 자세한 내용은 [대상 및 대상 FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)를 참조하십시오.)
-      * [!UICONTROL 도메인]
-      * [!UICONTROL 쿼리]
-      * [!UICONTROL 하위 도메인]
-      * [!UICONTROL 최상위 도메인]
-      * [!UICONTROL 경로]
-      * [!UICONTROL 해시(#) 조각]
+     * [!UICONTROL URL]&#x200B;(Target이 URL을 평가하는 방법에 대한 자세한 내용은 [대상 및 대상 FAQ](/help/main/c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)를 참조하십시오.)
+     * [!UICONTROL 도메인]
+     * [!UICONTROL 쿼리]
+     * [!UICONTROL 하위 도메인]
+     * [!UICONTROL 최상위 도메인]
+     * [!UICONTROL 경로]
+     * [!UICONTROL 해시(#) 조각]
 
      >[!NOTE]
      >
@@ -84,35 +84,35 @@ ht-degree: 19%
 
      이 옵션을 선택하는 경우 두 번째 드롭다운 목록에서 다음 옵션을 사용할 수 있습니다.
 
-      * [!UICONTROL 수락]
-      * [!UICONTROL Accept-Charset]
-      * [!UICONTROL Accept-Coding]
-      * [!UICONTROL Accept-Language]
-      * [!UICONTROL 승인]
-      * [!UICONTROL Cache-Control]
-      * [!UICONTROL 연결]
-      * [!UICONTROL Content-Length]
-      * [!UICONTROL Content-MDS]
-      * [!UICONTROL Content-Type]
-      * [!UICONTROL 날짜]
-      * [!UICONTROL 예상]
-      * [!UICONTROL 시작]
-      * [!UICONTROL 호스트]
-      * [!UICONTROL If-Match]
-      * [!UICONTROL If-Modified-Since]
-      * [!UICONTROL If-None-Match]
-      * [!UICONTROL If-Range]
-      * [!UICONTROL If-Unmodified-Since]
-      * [!UICONTROL Max-Forwards]
-      * [!UICONTROL Pragma]
-      * [!UICONTROL Proxy-Authorization]
-      * [!UICONTROL 범위]
-      * [!UICONTROL Referrer]
-      * [!UICONTROL TE]
-      * [!UICONTROL 업그레이드]
-      * [!UICONTROL User-Agent]
-      * [!UICONTROL 경유]
-      * [!UICONTROL 경고]
+     * [!UICONTROL 수락]
+     * [!UICONTROL Accept-Charset]
+     * [!UICONTROL Accept-Coding]
+     * [!UICONTROL Accept-Language]
+     * [!UICONTROL 승인]
+     * [!UICONTROL Cache-Control]
+     * [!UICONTROL 연결]
+     * [!UICONTROL Content-Length]
+     * [!UICONTROL Content-MDS]
+     * [!UICONTROL Content-Type]
+     * [!UICONTROL 날짜]
+     * [!UICONTROL 예상]
+     * [!UICONTROL 시작]
+     * [!UICONTROL 호스트]
+     * [!UICONTROL If-Match]
+     * [!UICONTROL If-Modified-Since]
+     * [!UICONTROL If-None-Match]
+     * [!UICONTROL If-Range]
+     * [!UICONTROL If-Unmodified-Since]
+     * [!UICONTROL Max-Forwards]
+     * [!UICONTROL Pragma]
+     * [!UICONTROL Proxy-Authorization]
+     * [!UICONTROL 범위]
+     * [!UICONTROL Referrer]
+     * [!UICONTROL TE]
+     * [!UICONTROL 업그레이드]
+     * [!UICONTROL User-Agent]
+     * [!UICONTROL 경유]
+     * [!UICONTROL 경고]
 
    [!UICONTROL 현재 페이지], [!UICONTROL 이전 페이지] 또는 [!UICONTROL 랜딩 페이지]를 선택한 경우 [!UICONTROL 도메인] 및 [!UICONTROL 쿼리] 옵션을 사용할 수 있습니다. 이러한 옵션을 선택할 때는 다음 사항을 고려하십시오.
 
@@ -137,15 +137,15 @@ ht-degree: 19%
 
   이 동작이 요구 사항과 일치하지 않으면 다음 작업 중 하나를 수행하는 것이 좋습니다.
 
-   * 타깃팅용으로 사용하려면 [mbox 매개 변수](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ko){target=_blank}을(를) [!DNL Target]에 전달하십시오.
-   * 랜딩 페이지 활동 대신 [A/B 테스트 활동](/help/main/c-activities/t-test-ab/test-ab.md)을 사용하십시오. A/B 테스트 활동은 동일한 방문자에 대한 경험을 전환하지 않습니다.
-   * 대신 [방문자 프로필](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md)을 사용하십시오.
+  * 타깃팅용으로 사용하려면 [mbox 매개 변수](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}을(를) [!DNL Target]에 전달하십시오.
+  * 랜딩 페이지 활동 대신 [A/B 테스트 활동](/help/main/c-activities/t-test-ab/test-ab.md)을 사용하십시오. A/B 테스트 활동은 동일한 방문자에 대한 경험을 전환하지 않습니다.
+  * 대신 [방문자 프로필](/help/main/c-target/c-audiences/c-target-rules/visitor-profile.md)을 사용하십시오.
 
 * 쉼표를 포함하는 문자열에서 &quot;다음으로 시작/다음으로 끝남&quot; 평가자를 사용할 때 이러한 문자열은 값 배열로 평가되며, 여기에서 쉼표로 구분된 각 값이 평가됩니다. 예를 들어 헤더 `Accept-Language: en,zh;q=0.9,en-IN;q=0.8,zh-CN;q=0.7`에 대한 값이 있는 경우 다음과 같은 조건에 적합합니다.
-   * zh로 시작,
-   * en으로 시작,
-   * 0.7로 끝남,
-   * 0.8로 끝남.
+  * zh로 시작,
+  * en으로 시작,
+  * 0.7로 끝남,
+  * 0.8로 끝남.
 
 ## 교육 비디오: 대상자 만들기
 
@@ -154,4 +154,6 @@ ht-degree: 19%
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-site-pages.md}}

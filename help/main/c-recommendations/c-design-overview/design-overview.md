@@ -3,6 +3,8 @@ keywords: 권장 사항 디자인;템플릿;디자인 만들기;전달;출력
 description: Adobe [!DNL Target] Recommendations의 디자인을 사용하여 페이지에 권장 사항이 표시되는 방식(1X4, 1X6, 2X2 등)을 정의하는 방법에 대해 알아봅니다.
 title: 디자인 시작
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: 348b1d77-49c9-4a6b-ba85-7ba051713d5b
 TQID: 'https://experienceleague.adobe.com/08jboJLkp6MhgXiISjkVzh2kVze5DRrxO8BbQBFLeA4'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: f9c9c7b2b78ec020fcabae420686b8955e350a0e
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '224'
 ht-degree: 9%
@@ -45,3 +47,5 @@ ht-degree: 9%
 * 권장 사항에 표시되는 항목 수
 * 항목이 표시되는 방법(행, 열, 그리드 또는 테이블)
 * 방문자가 지정된 수의 항목만 볼 수 있는지 또는 여러 항목을 스크롤할 수 있는지 여부
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-design-overview-design-overview.md}}

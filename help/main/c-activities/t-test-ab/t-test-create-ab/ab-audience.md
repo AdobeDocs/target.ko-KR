@@ -3,6 +3,8 @@ keywords: 대상자;대상자 선택;대상자 선택;선택기
 description: 대상 기준에 따라 Adobe [!DNL Target] 활동에 참여하는 사이트 방문자를 정의합니다.
 title: '[!DNL Target] A/B 활동에서 대상을 선택하려면 어떻게 해야 합니까?'
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 281ae227-c593-4b71-ad12-865430b332be
 TQID: 'https://experienceleague.adobe.com/7W8BrRxk4mKlYlgGb-GSOuc0kRMRWBvSochz9STYrTs'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '497'
 ht-degree: 2%
@@ -88,3 +90,5 @@ ht-degree: 2%
 >[!NOTE]
 >
 >**[!UICONTROL 대상]** 목록을 열고 가져온 대상이 10분 이상 오래되면 백그라운드에서 대상을 자동으로 가져옵니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-audience.md}}

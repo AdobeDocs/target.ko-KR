@@ -1,8 +1,10 @@
 ---
 keywords: 개요 및 참조
-description: Adobe [!DNL Target] 을(를) Adobe Campaign과 함께 사용하여 전자 메일 콘텐츠를 최적화하는 방법에 대해 알아봅니다.
-title: ' [!DNL Target] 을(를) Adobe Campaign과 통합하려면 어떻게 합니까?'
+description: Adobe [!DNL Target]을(를) Adobe Campaign과 함께 사용하여 전자 메일 콘텐츠를 최적화하는 방법에 대해 알아봅니다.
+title: '[!DNL Target]을(를) Adobe Campaign과 통합하려면 어떻게 합니까?'
 feature: Integrations
+role: User, Admin
+level: Intermediate
 exl-id: 605b8fe4-e32f-43bc-9131-245008b655e1
 TQID: https://experienceleague.adobe.com/RMW9ijj8UqzrDr1-PKwwfw5aWfH4YmtSi1HR7rLDSZ4
 product_v2:
@@ -16,13 +18,11 @@ topic_v2:
     internal-label: Customer experience
   - id: d095671a-1355-40aa-8b5f-06c33c68080b
     internal-label: Security
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 379
-ht-degree: 35%
-
+source-wordcount: '381'
+ht-degree: 34%
 ---
-
 # [!DNL Target]을(를) Adobe Campaign과 통합
 
 [!DNL Target]을(를) [!DNL Adobe Campaign]&#x200B;(으)로 사용하여 전자 메일 콘텐츠를 최적화합니다.
@@ -84,4 +84,6 @@ ht-degree: 35%
 
 ## 비디오: [!DNL Target]과(와) [!DNL Campaign] 통합
 
->[!VIDEO](https://video.tv.adobe.com/v/3508011?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/35149)
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}

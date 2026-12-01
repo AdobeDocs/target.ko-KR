@@ -3,6 +3,8 @@ keywords: 보고서;보고서 다운로드;csv;성공 지표;주문 세부 사�
 description: Excel, Access 또는 기타 데이터 분석 프로그램으로 빠르게 가져올 수 있도록 Adobe [!DNL Target] 활동의 데이터를 CVS 형식으로 다운로드하는 방법에 대해 알아봅니다.
 title: 보고서 데이터를 CSV 파일로 다운로드하려면 어떻게 합니까?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: b4387184-8730-4367-8bc3-52d8fbe2583e
 TQID: 'https://experienceleague.adobe.com/-1FEosKnw-h8hRoK-VTO9VZsi5vIghnMnZp-fUUXo2U'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '738'
 ht-degree: 35%
@@ -99,3 +101,5 @@ ht-degree: 35%
 * 연결된 데이터가 없는 경험은 다운로드한 보고서에 기록되지 않습니다.
 * [!DNL Target] 보고 UI에 적용된 대상은 다운로드 보고서로 넘겨지지 않습니다.
 * 활동이 둘 이상의 지표를 사용하는 경우 .csv 파일로 다운로드하기 위해 생성된 보고서가 일관성이 없습니다. 다운로드 가능한 보고서는 보고서 설정만 기반으로 생성되며 사용된 다른 지표에 대해 동일한 값을 고려합니다. 진실의 소스는 항상 [!DNL Target] UI에 표시되는 보고서입니다.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-downloading-data-in-csv-file.md}}

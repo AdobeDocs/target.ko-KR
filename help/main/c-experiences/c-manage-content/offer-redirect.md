@@ -3,6 +3,8 @@ keywords: 리디렉션 오퍼;리디렉션 오퍼 만들기;html 오퍼 추가;�
 description: 리디렉션 오퍼를 만들어 브라우저를 새 페이지로 원활하게 안내하는 방법을 알아봅니다.
 title: 리디렉션 오퍼를 만들려면 어떻게 합니까?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: b7b960cb-5057-455b-8fab-86dd37343a04
 TQID: 'https://experienceleague.adobe.com/-kFkgCCbzb34aNAxW-Q1CqmyK9rETL0qVMQeEP9JtrY'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1191'
 ht-degree: 24%
@@ -130,3 +132,5 @@ ht-degree: 24%
 1. **[!UICONTROL 콘텐츠]** 드롭다운 목록을 클릭하고 **[!UICONTROL 목록]** 아이콘(![목록](/help/main/assets/icons/MoreSmallList.svg))을 클릭한 다음 **[!UICONTROL 리디렉션 오퍼 변경]**&#x200B;을 클릭합니다.
 1. [!UICONTROL 리디렉션 오퍼 선택] 대화 상자에서 원하는 리디렉션 오퍼를 선택한 다음 **[!UICONTROL 추가]**&#x200B;를 클릭합니다.
 1. 활동 구성을 완료합니다.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-offer-redirect.md}}

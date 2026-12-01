@@ -3,6 +3,8 @@ keywords: mbox 디버그;mbox 문제 해결;mbox 문제;깜박임;mboxDebug;mbox
 description: 페이지에 예상된 콘텐츠가 표시되지 않을 경우 문제를 해결하는 데 도움이 되는 제안을 찾으십시오. Adobe Target에서 콘텐츠 전송을 디버그하는 방법에 대해 알아보십시오.
 title: 콘텐츠 전달 문제를 해결하려면 어떻게 합니까?
 feature: Activities
+role: Developer, User
+level: Intermediate, Experienced
 exl-id: 887b7956-1d61-439a-8339-c150deb9a378
 TQID: 'https://experienceleague.adobe.com/nkaoqcuoqMm67AnEjSg6dCnFDy-jvlwvD1a6YeXTkwk'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 22dff18ca8369805557788d62c4eaf09f9764494
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1677'
 ht-degree: 55%
@@ -258,12 +260,14 @@ adobe.target.trackEvent({
 
 ### 확장 ![튜토리얼 배지](/help/main/assets/tutorial.png) 추가
 
->[!VIDEO](https://video.tv.adobe.com/v/33241?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/23114t2/)
 
 ### 기본 Adobe 타겟 디버깅 ![튜토리얼 배지](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33299?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/23115t2/)
 
 ### Mbox 추적 ![튜토리얼 배지](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33304?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/23113t2/)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-content-trouble.md}}

@@ -3,6 +3,8 @@ keywords: 추천
 description: VEC(시각적 경험 작성기)에서 페이지에 적용된 변경 사항이 Adobe Target의 경험 표시 기능에 어떻게 영향을 주는지를 보여 주는 일반적인 시나리오를 살펴봅니다.
 title: 일반적인 페이지 수정 시나리오는 무엇입니까?
 feature: Visual Experience Composer (VEC)
+role: Developer
+level: Experienced
 exl-id: 7a05fbf9-3427-436e-a54f-4f1dd16d885a
 TQID: 'https://experienceleague.adobe.com/BI2SnUU5ilCf0auld15q1rpCrnLoPEwbe1fZO6G1quc'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '626'
 ht-degree: 4%
@@ -336,3 +338,5 @@ ht-degree: 4%
     </ul>
 </div> 
 ```
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-scenarios.md}}

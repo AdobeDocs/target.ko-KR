@@ -2,8 +2,10 @@
 keywords: 권장 사항 알고리즘;모델 교육;모델 제공;컨텐츠 전달;항목 기반;사용자 기반;인기도 기반;장바구니 기반;사용자 지정 기준
 description: 모델 교육 및 모델 서비스를 포함하여 [!DNL Target Recommendations]에서 사용되는 알고리즘에 대해 알아봅니다.
 title: Target의 추천 알고리즘에 숨겨진 과학
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: User
+level: Experienced
 mini-toc-levels: 2
 exl-id: c156952b-8eda-491d-a68e-d3d09846f640
 TQID: 'https://experienceleague.adobe.com/goYsorjFUweT4Aw0XvzQSeiqON7orDcLntZaJliqGl4'
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -92,7 +94,7 @@ ht-degree: 0%
 
 단계는 다음과 같습니다.
 
-* **입력 데이터**: [Target 구현](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=ko){target=_blank} 또는 [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}에서 수집된 방문자 보기 및 구매 형식의 동작 데이터입니다.
+* **입력 데이터**: [Target 구현](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} 또는 [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}에서 수집된 방문자 보기 및 구매 형식의 동작 데이터입니다.
 
 * **모델 교육**:
 
@@ -116,7 +118,7 @@ ht-degree: 0%
 
 단계는 다음과 같습니다.
 
-* **입력 데이터**: 이 알고리즘은 [카탈로그 피드, 엔터티 API 또는 페이지 업데이트를 통해 [!DNL Target]에 수집된 카탈로그 데이터만 사용합니다](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=ko){target=_blank}.
+* **입력 데이터**: 이 알고리즘은 [카탈로그 피드, 엔터티 API 또는 페이지 업데이트를 통해 [!DNL Target]에 수집된 카탈로그 데이터만 사용합니다](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}.
 
 * **모델 교육**:
 
@@ -144,7 +146,7 @@ ht-degree: 0%
 * 장바구니 기반 권장 사항
 * **[!UICONTROL 추천]**
 
-**[!UICONTROL 추천됨]** 및 장바구니 기반 알고리즘에서는 공동 작업 필터링 기술을 사용하여 개별 항목 기반 추천을 구성합니다. 그런 다음 서비스 시 여러 항목이 이러한 항목 기반 권장 사항을 검색하는 키로 사용됩니다. 방문자의 검색 기록(**[!UICONTROL 사용자에게 권장]**&#x200B;용) 또는 방문자의 현재 장바구니(&lbrace;장바구니 기반 권장 사항)에 있는 항목입니다. 검색된 권장 사항이 병합되어 최종 목록이 됩니다. 다중 키 알고리즘을 사용하면 방문자의 검색 기록이 있는 즉시 권장 사항을 사용할 수 있으며 최신 방문자 행동을 반영하도록 업데이트됩니다.
+**[!UICONTROL 추천됨]** 및 장바구니 기반 알고리즘에서는 공동 작업 필터링 기술을 사용하여 개별 항목 기반 추천을 구성합니다. 그런 다음 서비스 시 여러 항목이 이러한 항목 기반 권장 사항을 검색하는 키로 사용됩니다. 방문자의 검색 기록(**[!UICONTROL 사용자에게 권장]**&#x200B;용) 또는 방문자의 현재 장바구니({장바구니 기반 권장 사항)에 있는 항목입니다. 검색된 권장 사항이 병합되어 최종 목록이 됩니다. 다중 키 알고리즘을 사용하면 방문자의 검색 기록이 있는 즉시 권장 사항을 사용할 수 있으며 최신 방문자 행동을 반영하도록 업데이트됩니다.
 
 이러한 알고리즘은 항목 기반 권장 사항 섹션에 설명된 협업 필터링 기술을 기반으로 하며, 하이퍼파라미터 튜닝을 사용하여 항목 간의 최적의 유사성 지표를 결정합니다. 이 알고리즘은 사용자가 나중에 보거나 구매하는 항목을 예측하려고 시도하는 동안 각 사용자의 행동 데이터를 시간 순으로 분할하고 이전 데이터에 대한 추천 모델을 교육합니다. 그런 다음 평균 평균 정밀도가 가장 높은 유사성 지표가 선택됩니다.
 
@@ -154,7 +156,7 @@ ht-degree: 0%
 
 단계는 다음과 같습니다.
 
-* **입력 데이터**: 항목-항목 공동 작업 필터링(CF) 방법과 동일합니다. **[!UICONTROL 사용자 추천]**&#x200B;과(와) 장바구니 기반 알고리즘 모두 [Target 구현](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=ko){target=_blank} 또는 [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}에서 수집된 사용자 보기 및 구매 형식의 행동 데이터를 사용합니다.
+* **입력 데이터**: 항목-항목 공동 작업 필터링(CF) 방법과 동일합니다. **[!UICONTROL 사용자 추천]**&#x200B;과(와) 장바구니 기반 알고리즘 모두 [Target 구현](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank} 또는 [Adobe Analytics](/help/main/c-recommendations/c-algorithms/use-adobe-analytics-with-recommendations.md){target=_blank}에서 수집된 사용자 보기 및 구매 형식의 행동 데이터를 사용합니다.
 
 * **모델 교육**:
 
@@ -209,3 +211,5 @@ ht-degree: 0%
 ## 사용자 지정 기준
 
 사용자 지정 기준을 통해 고객은 [자신의 권장 사항을 Target에 업로드](/help/main/c-recommendations/c-algorithms/recommendations-csv.md)할 수 있습니다. 이렇게 하면 유연성을 제공하고 &quot;나만의 모델을 가져옴&quot; 기능을 사용할 수 있습니다. 사용자 지정 기준이 **[!UICONTROL 항목 기반]** 권장 사항의 오프라인 교육 부분을 대체합니다. 온라인 콘텐츠 게재 중에는 항목 기반 알고리즘처럼 동작합니다. 권장 사항을 검색하는 데 단일 키를 사용하고 비즈니스 규칙 및 필터가 적용됩니다.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

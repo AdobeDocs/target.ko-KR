@@ -3,6 +3,8 @@ keywords: 개요 및 참조, 활동 유형, 소개
 description: Adobe Target의 기본 사항에 대해 알아보십시오. 이 문서에서는 Target, 활동 유형 및 다른 기능을 소개합니다.
 title: Target을 사용하려면 어떻게 합니까?
 feature: Overview
+role: User
+level: Beginner
 exl-id: c9555d79-d505-41ff-ba4b-ab94793f9efa
 TQID: 'https://experienceleague.adobe.com/l4bZ9esCTiZNakTrNp89n5mAeFci5dp0HCLZYV-GleA'
 product_v2:
@@ -47,7 +49,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1540'
 ht-degree: 83%
@@ -156,7 +158,7 @@ Target에는 여러 가지 활동 유형이 포함됩니다. 다음 테이블은
 * 목표를 달성하기 위한 적절한 활동 유형 선택
 * 모든 활동 유형에 적용되는 3단계 안내가 있는 워크플로 설명
 
->[!VIDEO](https://video.tv.adobe.com/v/30520?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17386)
 
 ### Adobe Target에서 대상 사용(6:21) ![개요 배지](/help/main/assets/overview.png)
 
@@ -168,4 +170,6 @@ Target에는 여러 가지 활동 유형이 포함됩니다. 다음 테이블은
 * 활동을 대상자에 타기팅
 * 활동에서 수동 보고에 대상 사용
 
->[!VIDEO](https://video.tv.adobe.com/v/30527?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17398)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-key-concepts.md}}

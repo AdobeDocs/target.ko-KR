@@ -1,9 +1,11 @@
 ---
 keywords: 엔티티;엔티티 속성;추천로 정보 전달;행동 데이터;데이터 카운터;상대 URL 정의;재고 수준 표시;가격 정의;수익 마진 정의;사용자 지정 속성
 description: 엔터티 특성을 사용하여 [!DNL Target] 권장 사항에 제품 또는 콘텐츠 정보를 전달하는 방법을 알아봅니다.
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 title: 엔티티 속성은 어떻게 사용합니까?
 feature: Recommendations
+role: Developer
+level: Intermediate, Experienced
 exl-id: 4ed5fad3-b8b6-4675-a741-9f85cf73fcf1
 TQID: 'https://experienceleague.adobe.com/GXQOxQxTV0vTYsWy9Ky9wPNEqoRSAhIA5zlBd4Cr4Ec'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 5ed511322cc9f04c349471f8ad84a17526d4925f
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1173'
 ht-degree: 28%
@@ -50,7 +52,7 @@ ht-degree: 28%
 
 일반적으로 `mboxCreate`에서 at.js 1.*x*&#x200B;을(를) 사용하는 경우 표시 정보 mbox는 다음 예제와 비슷합니다. 모든 엔티티 매개 변수 속성은 대소문자를 구분합니다.
 
-at.js 2.*x*&#x200B;을(를) 사용하는 경우 다음 예에서 사용한 `mboxCreate`은(는) 더 이상 지원되지 않습니다. at.js 2.*x*&#x200B;을(를) 사용하여 [!DNL Recommendations]에 제품 또는 콘텐츠 정보를 전달하려면 [targetPageParams](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html){target=_blank}을(를) 사용하십시오. 예를 들어 [권장 사항 계획 및 구현](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=ko){target=_blank}을 참조하세요.
+at.js 2.*x*&#x200B;을(를) 사용하는 경우 다음 예에서 사용한 `mboxCreate`은(는) 더 이상 지원되지 않습니다. at.js 2.*x*&#x200B;을(를) 사용하여 [!DNL Recommendations]에 제품 또는 콘텐츠 정보를 전달하려면 [targetPageParams](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html){target=_blank}을(를) 사용하십시오. 예를 들어 [권장 사항 계획 및 구현](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}을 참조하세요.
 
 +++ 엔티티 속성을 전달하는 mbox의 예
 
@@ -182,3 +184,5 @@ mbox 배달의 경우 키에 가장 긴 속성 이름이 사용됩니다. 연결
 mboxCreate('myMbox', 'profile.geo.city = new york', 'profile.geo.state = new york', 'entity.id = 123', 'entity.inventory = 4' )
 mboxCreate('myMbox', 'profile.geo.city = new york', 'profile.geo.state = new york', 'entity.id = 123', 'entity.inventory = 4', 'entity.event.detailsOnly=true' )
 ```
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-entity-attributes.md}}

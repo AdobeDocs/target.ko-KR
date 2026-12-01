@@ -3,6 +3,8 @@ keywords: target 문제 해결;target 문제 해결;기본 컨텐츠;테스트�
 description: Adobe [!DNL Target] 활동이 사이트에 나타나지 않는 경우 문제 해결 제안을 찾아보십시오.
 title: 활동 문제를 해결하려면 어떻게 합니까?
 feature: Activities
+role: User, Developer
+level: Beginner, Intermediate
 exl-id: 6aa0486a-9ca3-4545-ae06-9b02e586d777
 TQID: 'https://experienceleague.adobe.com/L-011t7q6c3aICs0ZrM01m9pZByH86FKGiLG1A7Rl2s'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 9621044454d3e1b47c06cac2ad5d08cba8e482c0
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -209,3 +211,5 @@ ht-degree: 7%
 동일한 요청에서 두 지표를 모두 전송하려면 **[!UICONTROL 고급 설정]**&#x200B;을 사용하여 방문자가 전환 후에도 동일한 경험을 유지하도록 지정할 수 있습니다.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-troubleshooting-activities.md}}

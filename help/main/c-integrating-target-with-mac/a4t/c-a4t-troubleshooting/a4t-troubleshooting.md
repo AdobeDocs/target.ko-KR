@@ -1,8 +1,10 @@
 ---
 keywords: Analytics 추적 서버;A4T;Analytics 세그먼트;보고서 세트;잘못된 데이터;고립됨;SDID;VisitorAPI.js;mboxMCSDID;가상;지정되지 않음
-description: 고객이 Analytics for [!DNL Target] (A4T)을(를) 사용할 때 경험하는 일반적인 문제를 살펴봅니다.
+description: 고객이 Analytics for [!DNL Target](A4T)을(를) 사용할 때 경험하는 일반적인 문제를 살펴봅니다.
 title: Analytics 및 [!DNL Target] 통합 문제를 해결하는 방법(A4T)
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 7d155cbe-e799-43b5-afc2-1aea43f432ba
 TQID: 'https://experienceleague.adobe.com/R-gDENE45OcDN1OmptsqpH3iMF9f2pllHJbJl2Vmk2o'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '972'
 ht-degree: 78%
@@ -111,10 +113,12 @@ A4T 활동을 생성하기 전에 올바른 권한이 있는지 확인하십시�
 
 보조 ID를 검사하는 가장 간편한 방법은 Adobe Experience Platform Debugger를 사용하는 것입니다.
 
-디버거를 설치하지 않았다면 [Adobe Experience Platform Debugger 소개](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html?lang=ko)를 참조하십시오.
+디버거를 설치하지 않았다면 [Adobe Experience Platform Debugger 소개](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html)를 참조하십시오.
 
 ![디버거](/help/main/c-integrating-target-with-mac/a4t/assets/debugger.png)
 
 [!DNL Target] 호출에 보조 데이터 ID가 없습니다. [!DNL at.js] 전에 [!DNL VisitorAPI.js] 파일이 로드되었는지 확인하십시오. [!DNL Analytics] 호출에 보조 데이터 ID가 없다면 [!DNL Target] 호출 전에 [!DNL Analytics] 호출이 발생하는지 확인하십시오.
 
 자세한 내용은 [Analytics for Target 구현](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#concept_CE78750AC2A4487D8ACD9369B3EAC85A)이나 [고객 지원](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)에 문의하십시오.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-a4t-troubleshooting.md}}

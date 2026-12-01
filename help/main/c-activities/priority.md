@@ -3,6 +3,8 @@ keywords: 설정;우선순위
 description: '[!DNL Adobe Target]이(가) 사용 중인 [!DNL Target] 인터페이스와 활동 만들기 기능에 따라 페이지에 전달할 활동을 다르게 결정하는 방법을 알아봅니다.'
 title: '[!DNL Target]은(는) 다른 활동에 우선 순위를 어떻게 할당합니까?'
 feature: Activities
+role: User
+level: Intermediate, Experienced
 exl-id: c32f1699-e564-40dd-8ff1-7c75a672c6ef
 TQID: 'https://experienceleague.adobe.com/KSkJ1CDkd4hgwnLQ1RKn8l8r2MDIO-6flcHcdN0c0oQ'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 19%
@@ -126,4 +128,6 @@ ht-degree: 19%
 * 보고서 필터를 작성하기 위해 보고 대상 추가
 * 활동에 대한 메모 입력
 
->[!VIDEO](https://video.tv.adobe.com/v/3507948?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-priority.md}}

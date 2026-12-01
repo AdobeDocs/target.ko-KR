@@ -3,6 +3,8 @@ keywords: 경험 템플릿;사용자 지정 코드;배너;lightbox;슬라이드;
 description: Adobe Target에서 일반적인 마케터 사용 사례를 실행하는 데 사용할 구성 가능한 입력이 있는 사전 코딩된 샘플인 경험 템플릿을 사용하는 방법을 알아봅니다.
 title: Target에서 사용할 수 있는 경험 템플릿은 무엇입니까?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate
 exl-id: 83bee583-656f-47d4-8892-e41b6629696f
 TQID: 'https://experienceleague.adobe.com/0FXZ1swtrMyiz9mT8tvb9VIQxIIXsBrW0HelZ3sygm8'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '701'
 ht-degree: 21%
@@ -78,3 +80,5 @@ ht-degree: 21%
 [리본 경험 템플릿](https://github.com/Adobe-Marketing-Cloud/target-experience-templates/tree/master/ribbon)은(는) 웹 페이지의 맨 위에 삽입되는 100% 너비의 리본입니다. 일반적으로 반짝 판매, 무료 배송, 안전 또는 날씨 이벤트 또는 기타 중요한 알림을 표시하는 데 사용됩니다.
 
 ![리본 템플릿: 페이지 맨 위에 텍스트가 있는 전체 너비 리본이 있습니다. 실행 중인 프로모션을 참조하세요](assets/exp-template-ribbon.png)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-c-vec-code-editor-experience-templates.md}}

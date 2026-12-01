@@ -3,6 +3,8 @@ keywords: A/B;활동 지표;지표;지표 설정;목표 지표;활동 설정;성
 description: A/B, 경험 타기팅 또는 다변량 테스트 활동에서 지표를 설정하여 [!UICONTROL 전환], [!UICONTROL 매출] 및 [!UICONTROL 참여]를 포함하여 방문 성공을 결정하는 방법을 알아봅니다.
 title: A/B 활동에서 목표 지표를 설정하려면 어떻게 합니까?
 feature: A/B Tests
+role: User
+level: Intermediate
 exl-id: 9e9e8787-c0cd-4aab-bd2d-0e9591e0a07d
 TQID: 'https://experienceleague.adobe.com/WE27AidwrwYLn-ZlnpxKNfOG2jT07iPYztdrovRl0Qk'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c87804d95464cc31658be23bc7de051c6e1bc12e
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 24%
@@ -89,3 +91,5 @@ ht-degree: 24%
 | `+` | 플러스 |
 | `-` | 빼기 |
 | `@` | 로그인 |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-set-metrics.md}}

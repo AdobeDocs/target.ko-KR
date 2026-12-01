@@ -3,6 +3,8 @@ keywords: 원격 오퍼;캐시된 컨텐츠;다이내믹 컨텐츠;url 유형
 description: '[!DNL Target]에서 원격 오퍼를 활용하여 CMS 또는 다른 시스템에서 외부 콘텐츠를 호스팅하는 방법에 대해 알아봅니다.'
 title: 원격 오퍼를 만드는 방법
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 TQID: 'https://experienceleague.adobe.com/maKcis5ROOKMcc3-axxGv1qJIQzC6o-Qc-Cjl8clQ1I'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1148'
 ht-degree: 24%
@@ -178,3 +180,5 @@ ht-degree: 24%
 | 오퍼에 JavaScript가 포함될 수 있음 | 예 | 예 |
 | 오퍼 URL | 절대 또는 상대 | 상대 |
 | 요청 컴퓨터 | Adobe 서버 | 방문자 쿠키가 저장되어 있는 방문자 컴퓨터 |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-about-remote-offers.md}}

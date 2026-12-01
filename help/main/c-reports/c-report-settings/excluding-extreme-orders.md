@@ -3,6 +3,8 @@ keywords: Target;보고서;보고서 설정;예외적인 주문;예외적인 값
 description: 예외적인 몇 가지 주문이 활동 결과에 영향을 주지 않도록 Adobe [!DNL Target]의 보고서에 영향을 주지 않도록 예외적인 값을 제외하는 방법에 대해 알아봅니다.
 title: 보고서에서 예외적인 값을 제외하려면 어떻게 합니까?
 feature: Reports
+role: User
+level: Intermediate
 exl-id: fd2d0c18-62c0-41e0-800c-b2ae123f0e74
 TQID: 'https://experienceleague.adobe.com/yQtG4u-sLVJ66PezWW9ZgmY8ZuK177m-hLdQq-zlmfI'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '336'
 ht-degree: 53%
@@ -42,3 +44,5 @@ ht-degree: 53%
 
 1. 원하는 대로 **[!UICONTROL 예외적인 값 제외]** 토글을 &quot;켜기&quot; 또는 &quot;끄기&quot; 위치로 밉니다.
 1. **[!UICONTROL [저장]]**&#x200B;을 클릭합니다.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-excluding-extreme-orders.md}}

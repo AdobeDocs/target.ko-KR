@@ -3,6 +3,8 @@ keywords: 컨텐츠 라이브러리;자산;검색;필터
 description: '[!UICONTROL 오퍼] 라이브러리에서 코드 및 이미지 오퍼를 검색하는 방법을 알아봅니다.'
 title: 오퍼 라이브러리에서 콘텐츠를 검색하려면 어떻게 합니까?
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 68ff0da5-4556-493e-b6b3-7bcbba320d57
 TQID: 'https://experienceleague.adobe.com/xtTQAyp8W-kfGyICiennKS-122Ltte2bZr-i0o7nkYw'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '281'
 ht-degree: 0%
@@ -61,3 +63,5 @@ ht-degree: 0%
    * **[!UICONTROL 사용 점수]**: [!UICONTROL 최소]에서 [!UICONTROL 최대]까지
    * **[!UICONTROL 노출 점수]**: [!UICONTROL 최소]에서 [!UICONTROL 최대]까지
    * **[!UICONTROL 점수를 클릭하세요]**: [!UICONTROL 최소]에서 [!UICONTROL 최대].
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-filter-and-search-content.md}}

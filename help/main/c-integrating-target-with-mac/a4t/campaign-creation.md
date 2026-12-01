@@ -3,6 +3,8 @@ keywords: a4t;A4T;Analytics를 Target의 보고 소스로 사용
 description: Adobe Analytics을 보고 소스로 사용(A4T)하는 Adobe [!DNL Target]의 활동을 구성하는 방법에 대해 알아봅니다.
 title: A4T를 사용하는 활동을 만들려면 어떻게 해야 합니까?
 feature: Analytics for Target (A4T)
+role: User
+level: Intermediate
 exl-id: 6a09764a-8bf1-4f69-b871-fb23136f933e
 TQID: 'https://experienceleague.adobe.com/7fdf22c0HzpPYQbKgGjHEy23oJQsjQTJpfqy93mG1kI'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '666'
 ht-degree: 26%
@@ -88,3 +90,5 @@ ht-degree: 26%
 ## A4T, 자동 할당 및 자동 타겟 활동
 
 자세한 내용은 자동 할당 및 자동 타겟 활동에 대한 [A4T 지원](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)을 참조하십시오.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-campaign-creation.md}}

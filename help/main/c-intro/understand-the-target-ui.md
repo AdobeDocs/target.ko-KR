@@ -3,6 +3,8 @@ keywords: target 사용자 인터페이스;사용자 인터페이스;ui;공지;�
 description: 사용자 인터페이스를 숙지하고 보다 심층적인 정보에 대한 링크를 찾아 [!DNL Target]을(를) 최대한 활용하십시오.
 title: '[!DNL Target] UI를 사용하는 방법'
 feature: Overview
+role: User
+level: Beginner
 exl-id: ce4c72b2-b635-406b-9830-650816445a64
 TQID: 'https://experienceleague.adobe.com/oO4N94r8-ZP3Et-P0b-31zl3apkEhqlJLJUUOQmFGAg'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1443'
 ht-degree: 23%
@@ -134,7 +136,7 @@ ht-degree: 23%
 
 사전 알림은 중단 이벤트 및 유지 관리 이벤트를 알려 줍니다.
 
-자세한 내용은 [Adobe Status](https://status.adobe.com/ko-kr/) 페이지에서 확인할 수 있습니다.
+자세한 내용은 [Adobe Status](https://status.adobe.com/) 페이지에서 확인할 수 있습니다.
 
 ### 알림 및 공지 구성
 
@@ -225,3 +227,5 @@ ht-degree: 23%
 ## 시각적 경험 작성기(VEC)
 
 [!DNL Target] UI 외에 VEC UI도 잘 알고 있어야 합니다. 자세한 내용은 [[!DNL Visual Experience Composer] 옵션](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)을 참조하세요.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-understand-the-target-ui.md}}

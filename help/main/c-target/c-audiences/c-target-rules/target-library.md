@@ -3,6 +3,8 @@ keywords: 타깃팅;타겟 라이브러리;라이브러리
 description: 사전 설치된 기존 대상을 사용하여 방문자를 타깃팅하는 방법에 대해 알아봅니다.
 title: 사전 빌드된 타깃팅 규칙을 기반으로 방문자를 타깃팅할 수 있습니까?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 7d7b7768-8da4-4c0d-9362-7c1bd6602b61
 TQID: https://experienceleague.adobe.com/CsHCC82HHrlZ44W8msuqAs3iJSk5xzv1FUg9Dsoa0ig
 product_v2:
@@ -16,13 +18,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 206
+source-wordcount: '206'
 ht-degree: 33%
-
 ---
-
 # 타겟 라이브러리
 
 [!DNL Adobe Target]을(를) 사용하여 미리 빌드된 타깃팅 규칙에 따라 사용자를 타깃팅하십시오.
@@ -53,4 +53,6 @@ ht-degree: 33%
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-library.md}}

@@ -3,6 +3,8 @@ keywords: 캡처 점수;점수
 description: 사이트에서 방문한 페이지에 할당된 값을 기반으로 집계된 점수를 계산하는 Adobe [!DNL Target]의 캡처 점수 참여 지표에 대해 알아봅니다.
 title: 캡처 점수 지표란 무엇입니까?
 feature: Success Metrics
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 3446cdef-7ee0-40dd-bf17-27def56668d4
 TQID: 'https://experienceleague.adobe.com/iqCPEY9x7Lg9TlAhxn8e-B1XOnUfNgUWFdOf8Bw2F3w'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 8c6f23b495228ab930e6649aa2f9e6dae506cae2
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '834'
 ht-degree: 13%
@@ -75,3 +77,5 @@ ht-degree: 13%
 두 가지 방법을 결합할 수 있지만 이 경우 예상보다 높은 점수가 발생할 수 있습니다. 예를 들어 세 개의 [!DNL Target] 요청에 각각 10을 할당하고 네 번째 요청에 점수를 매기지 않은 다음 URL 매개 변수 `?mboxPageValue=5`을(를) 전달합니다. 페이지 점수는 값이 지정된 3개의 요청에 대해 50: 30이고 URL 매개 변수에 대해 20을 더한 값(페이지의 4개 요청에 대해 각각 5개)입니다.
 
 비용이 들거나 방문자가 보지 않는 것이 좋은 특정 페이지에 대해 음수 값을 전달할 수도 있습니다. 음수 값은 전체 점수에도 영향을 줍니다. 이 기술은 방문자가 광고에서 도달하는 페이지에서 사용할 수 있으므로 CPC의 양을 알 수 있습니다. 방문자가 전화하거나 지원을 요청할 수 있는 지원 또는 연락처 페이지에서도 사용할 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-capture-score.md}}

@@ -3,6 +3,8 @@ keywords: 시각적 경험 작성기;vec;wysiwyg
 description: Adobe Target 25.2.1 릴리스(2025년 2월 17일)에서 VEC(시각적 경험 작성기)에 도입된 변경 사항을 이해합니다.
 title: 새로운 시각적 경험 작성기 (VEC)에는 어떤 변경 사항이 도입됩니까?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 4c7a5657-93d9-4355-9d2b-c992b36bcb50
 TQID: 'https://experienceleague.adobe.com/PZaKHKs1-GPnR1U-E0d3YQVNWhinmt9ctjOSnIbNrE0'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 0%
@@ -31,7 +33,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->업데이트된 [!UICONTROL 시각적 경험 작성기]에는 [!DNL Chrome Web Store]에서 사용할 수 있는 [!DNL Adobe Experience Cloud] [**[!UICONTROL 시각적 편집 도우미&#x200B;]**&#x200B;확장](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)이 필요합니다.
+>업데이트된 [!UICONTROL 시각적 경험 작성기]에는 [!DNL Chrome Web Store]에서 사용할 수 있는 [!DNL Adobe Experience Cloud] [**[!UICONTROL 시각적 편집 도우미&#x200B;]**확장](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)이 필요합니다.
 
 VEC는 활동이 만들어지거나 기존 활동이 편집될 때 표시됩니다.
 
@@ -140,3 +142,5 @@ VEC는 활동이 만들어지거나 기존 활동이 편집될 때 표시됩니�
 * [[!UICONTROL 시각적 경험 작성기] 옵션](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): 업데이트된 VEC UI 및 해당 옵션에 대해 설명합니다.
 
 * [[!DNL Target] UI 업데이트 FAQ](/help/main/c-intro/updated-ui-faq.md): 탐색 변경, 기능 위치 및 임시 UI 버전 전환 중단 등 새 [!DNL Target] UI 및 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)에 대한 일반적인 질문을 해결합니다.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

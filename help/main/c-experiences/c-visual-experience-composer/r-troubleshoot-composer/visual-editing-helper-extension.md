@@ -1,8 +1,10 @@
 ---
 keywords: vec;시각적 경험 작성기; vec;iframe;확장 프로그램;브라우저;faq
-description: '[!UICONTROL 시각적 경험 작성기] (VEC)에서 일부 웹 사이트가 안정적으로 열리지 않는 이유를 알아보십시오. [!UICONTROL Visual Editing Helper] 브라우저 확장 기능을 사용하면 VEC에서 웹 사이트를 안정적으로 로드할 수 있습니다.'
+description: '[!UICONTROL 시각적 경험 작성기](VEC)에서 일부 웹 사이트가 안정적으로 열리지 않는 이유를 알아보십시오. [!UICONTROL Visual Editing Helper] 브라우저 확장 기능을 사용하면 VEC에서 웹 사이트를 안정적으로 로드할 수 있습니다.'
 title: '[!UICONTROL Visual Editing Helper] 확장 기능을 사용하려면 어떻게 해야 합니까?'
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: e5aeb8b9-fab5-4ad4-882e-2106d2c9daab
 TQID: 'https://experienceleague.adobe.com/wUWUT-FvVIAo52PDaBMfmT7vxv8VOR71hSGhxFvylus'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -70,7 +72,7 @@ ht-degree: 4%
 
 [!DNL Chrome]에 확장을 설치하면 iframe을 차단하거나 아직 at.js가 구현되지 않은 웹 사이트를 포함하여 VEC에서 웹 사이트를 안정적으로 로드할 수 있습니다.
 
-1. Chrome 웹 스토어의 [[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper &#x200B;]**&#x200B;브라우저 확장 기능으로 이동](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}.
+1. Chrome 웹 스토어의 [[!DNL Adobe Experience Cloud] **[!UICONTROL Visual Editing Helper ]**브라우저 확장 기능으로 이동](https://chrome.google.com/webstore/detail/adobe-experience-cloud-vi/kgmjjkfjacffaebgpkpcllakjifppnca){target=_blank}.
 1. **[!UICONTROL Chrome에 추가]** > **[!UICONTROL 확장 추가]**&#x200B;를 클릭합니다.
 1. [!DNL Target]에서 VEC를 엽니다.
 1. VEC 또는 QA 모드에서 [!DNL Chrome]의 도구 모음에서 **[!UICONTROL Visual Editing Helper]** 브라우저 확장 기능 아이콘(![Visual Editing Helper 아이콘](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/assets/visual-editing-helper.png))을 클릭합니다.
@@ -107,3 +109,5 @@ ht-degree: 4%
 웹 사이트가 [!DNL Adobe] 제품([!DNL Target], [!DNL AJO])의 iFrame 내부에 로드되면 확장 기능이 확장 기능과 함께 번들로 제공되는 코드를 웹 사이트에 삽입하고 [!DNL Adobe] CDN에서 Helper 파일을 다운로드하여 시각적 저작을 가능하게 합니다.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-visual-editing-helper-extension.md}}

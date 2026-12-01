@@ -3,6 +3,8 @@ keywords: Target;보고서;보고서 설정;여러 지표;지표;표시된 지�
 description: Adobe Target을 사용하여 보고서에서 볼 여러 지표를 선택하는 방법을 알아봅니다.
 title: 보고서에서 여러 지표를 보려면 어떻게 합니까?
 feature: Reports
+role: User
+level: Beginner
 exl-id: 8d8aedd8-4583-4131-8ae0-df14e071940a
 TQID: 'https://experienceleague.adobe.com/mXLlrS1wwfISfxWxq2c-sMDJP1vqxQjbqM-DsLJK9bY'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '439'
 ht-degree: 55%
@@ -55,3 +57,5 @@ ht-degree: 55%
    한 번에 하나의 지표/열만 확장할 수 있습니다. 열을 축소하려면 화살표를 다시 클릭하십시오.
 
 1. (조건부) [!UICONTROL 그래프 보기]에서 보고서를 보는 동안 드롭다운 목록에서 표시할 개별 지표를 선택할 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-view-multiple-metrics.md}}

@@ -4,6 +4,7 @@ description: Adobe [!DNL Target]에서 환경을 사용하여 간편하게 관�
 title: 환경은 무엇이며 어떻게 사용할 수 있습니까?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: 820a116a-15f9-4ba0-94f3-8e35aa0f90da
 TQID: 'https://experienceleague.adobe.com/ve3zhtylLWwRv890FaptsA9shmINkioM6-Yrq-nmmm0'
 product_v2:
@@ -29,7 +30,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '711'
 ht-degree: 43%
@@ -72,7 +73,7 @@ ht-degree: 43%
 >
 >[!DNL Recommendations] 사용자는 호스트가 호스트 그룹을 전환할 경우 자신들의 행동 데이터베이스와 제품 데이터베이스를 다시 구축해야 합니다.
 >
-> [!DNL Adobe Experience Platform] 데이터 스트림[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=ko#target){target=_blank}에서 기본 환경을 지정하는 경우 이 설정은 [!DNL Target]의 설정을 무시합니다.
+> [!DNL Adobe Experience Platform] 데이터 스트림](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}에서 [기본 환경을 지정하는 경우 이 설정은 [!DNL Target]의 설정을 무시합니다.
 
 ## 환경 이름 변경 {#section_9F5F94285F8E495E9CE69810CE94CA08}
 
@@ -116,3 +117,5 @@ ht-degree: 43%
 * 컬렉션 업데이트 대화 상자([!UICONTROL 권장 사항 > 컬렉션 > 편집])
 * 제외 만들기 대화 상자([!UICONTROL 권장 사항 > 제외 > 새로 만들기])
 * 제외 업데이트 대화 상자([!UICONTROL 권장 사항 > 제외 > 편집])
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-environments.md}}

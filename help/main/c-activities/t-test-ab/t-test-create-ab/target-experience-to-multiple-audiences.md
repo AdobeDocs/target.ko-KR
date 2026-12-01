@@ -3,6 +3,8 @@ keywords: 여러 대상자;경험 버전;target 경험 버전
 description: A/B 활동에서 동일한 경험의 버전으로 다른 대상 세그먼트를 타깃팅하는 방법을 알아봅니다.
 title: A/B 활동에서 여러 경험 버전을 사용할 수 있습니까?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 7afe36f0-ec46-4d63-bfff-45d2c8923a04
 TQID: 'https://experienceleague.adobe.com/FleyH-u5cWI5vku9E4-RMWeIc95WgPy-VQ-eytxka18'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 4876228feee28031373f7e0abe62a66b05b15274
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 8%
@@ -69,3 +71,5 @@ ht-degree: 8%
 * 함께 수행할 수 없는 대상을 선택하십시오. 방문자가 둘 이상의 대상에 적격인 경우, 이러한 모든 대상에 대한 콘텐츠가 반환되고 마지막에 나열된 대상의 콘텐츠가 페이지에 표시됩니다. 이는 VEC에서 만들어진 활동에 적용됩니다.
 * 다이어그램에 정의된 활동 시작 대상은 AND 조건을 사용하여 경험 대상과 결합됩니다. 활동을 입력하려면 방문자가 활동 대상 및 경험 대상 중 하나에 대한 자격이 있어야 합니다.
 * 보고서에 대해 세그먼트와 동일한 대상을 추가합니다. 이렇게 하면 &quot;browser lang ja_JP&quot;에 대해서만 경험 A와 B의 상위 수준 및 경험 A와 B의 하위 수준에서 테스트 결과를 볼 수 있습니다. 이 기능은 [!DNL Target] 기반 보고서에만 작동하며 [!DNL Analytics] 기반 보고서에는 작동하지 않습니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-target-experience-to-multiple-audiences.md}}

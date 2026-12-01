@@ -3,8 +3,10 @@ keywords: ajo;adobe 여정 최적화 도구;adobe 여정 최적화 도구 target
 description: '[!DNL Adobe Target Recommendations]을(를) [!DNL Adobe Journey Optimizer]과(와) 통합합니다.'
 title: '[!DNL Adobe Journey Optimizer]을(를) 사용하는 고객 여정에서 [!DNL Target Recommendations]을(를) 사용하려면 어떻게 해야 합니까?'
 feature: Integrations
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#beta newtab=true" tooltip="[!DNL Adobe Target]의 Beta 기능은 무엇입니까?"
+role: User
+level: Intermediate
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html#beta newtab=true" tooltip="[!DNL Adobe Target]의 Beta 기능은 무엇입니까?"
 hide: true
 hidefromtoc: true
 exl-id: 81bbbd51-47fc-4e23-a1cb-7c18fea1c159
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: d00e9f03-e50b-4162-b143-0c0817c937c2
     internal-label: Customer journeys
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
 source-wordcount: '647'
 ht-degree: 3%
@@ -35,11 +37,11 @@ ht-degree: 3%
 
 [!DNL Target Recommendations] 및 [!DNL Adobe Journey Optimizer] 통합을 사용하려면 다음이 필요합니다.
 
-* [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium)이(가) [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/ko/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}를 사용하여 구현되었습니다.
+* [[!DNL Adobe Target Premium]](/help/main/c-intro/intro.md#premium)이(가) [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}를 사용하여 구현되었습니다.
 
   이 기능은 [!DNL Target Standard] 라이선스나 at.js 또는 다른 [!DNL Target] SDK를 사용하여 [!DNL Target]을(를) 구현하는 경우에는 사용할 수 없습니다.
 
-* [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/ajo-home){target=_blank}을 클릭하여 보고서 세트를 변경할 수도 있습니다.
+* [[!DNL Adobe Journey Optimizer]](https://experienceleague.adobe.com/en/docs/journey-optimizer/using/ajo-home){target=_blank}을 클릭하여 보고서 세트를 변경할 수도 있습니다.
 
 ## 샘플 사용 사례
 
@@ -62,3 +64,5 @@ ht-degree: 3%
 * **[!DNL Adobe Journey Optimizer]이(가) 사이트 방문 후 자격 있는 방문자에게 대량 전자 메일을 보내 인기 항목을 제안합니다**: 이 사용 사례는 방문자가 웹 사이트를 방문하지만 특정 항목을 보지 않은 경우를 기반으로 합니다. 이메일은 특정 대상의 자격을 규정하는 모든 방문자에게 일괄적으로 전송됩니다. 예를 들면 다음과 같습니다.
 
   방문자가 특정 시계를 보지 않는다고 가정합시다. 방문자가 단순히 사이트를 클릭해서 카테고리 페이지나 블로그 항목을 본 것 같습니다. 따라서 [!DNL Target] 프로필에는 최근에 본 항목에 대한 특정 정보가 없습니다. 이 경우 [!DNL Target Recommendations]은(는) [백업 권장 사항](/help/main/c-recommendations/c-algorithms/backup-recs.md)을 사용하므로 [!DNL Journey Optimizer]은(는) 이미지와 웹 사이트의 인기 항목에 대한 링크가 포함된 전자 메일을 보내 방문자가 돌아와서 구매할 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-recs-ajo-integration.md}}

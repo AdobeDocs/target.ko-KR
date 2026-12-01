@@ -1,9 +1,11 @@
 ---
 keywords: 경험;제어;자동화된 개인화;자동 타겟
-description: '[!DNL Adobe Target]에서 [!UICONTROL Automated Personalization] (AP) 또는 [!UICONTROL 자동 타겟] 활동을 만드는 동안 컨트롤로 사용할 환경을 선택하는 방법을 알아봅니다.'
+description: '[!DNL Adobe Target]에서 [!UICONTROL Automated Personalization](AP) 또는 [!UICONTROL 자동 타겟] 활동을 만드는 동안 컨트롤로 사용할 환경을 선택하는 방법을 알아봅니다.'
 title: '[!UICONTROL Automated Personalization] 활동에서 특정 환경을 제어로 사용하려면 어떻게 해야 합니까?'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Automated Personalization, Auto-Target
+role: User
+level: Intermediate, Experienced
 solution: Target,Analytics
 exl-id: a0a36ace-3cba-4d8d-9bbd-e35204ff6453
 TQID: 'https://experienceleague.adobe.com/a-lIVDWxeAi-VCp7-lLD-zaClCDCKJGfa25XMKF0vZA'
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '801'
 ht-degree: 3%
@@ -79,7 +81,7 @@ AP([**[!UICONTROL Automated Personalization]**](/help/main/c-activities/t-automa
 
 특정 경험을 제어로 지정하면 개인화된 트래픽에 현재 기본 경험과 같이 활동의 보고서에서 비교할 알려진 경험을 제공합니다.
 
-1. [**[!UICONTROL Automated Personalization &#x200B;]**&#x200B;활동](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) 또는 [**[!UICONTROL 자동 타겟]** 활동](/help/main/c-activities/auto-target/create-auto-target.md#create-auto-target-activity)을 만들거나 편집하는 동안 필요에 따라 경험을 구성하십시오.
+1. [**[!UICONTROL Automated Personalization ]**활동](/help/main/c-activities/t-automated-personalization/create-ap-activity.md#create-ap-activity) 또는 [**[!UICONTROL 자동 타겟]** 활동](/help/main/c-activities/auto-target/create-auto-target.md#create-auto-target-activity)을 만들거나 편집하는 동안 필요에 따라 경험을 구성하십시오.
 
 1. **[!UICONTROL 타깃팅]** 페이지(3단계 안내 워크플로의 2단계)에서 제어 환경을 클릭하여 오른쪽 창에 **[!UICONTROL 제어]** 옵션을 표시합니다.
 
@@ -96,3 +98,5 @@ AP([**[!UICONTROL Automated Personalization]**](/help/main/c-activities/t-automa
 1. **[!UICONTROL 목표 및 설정]** 페이지를 계속 진행합니다.
 
 활동이 활성 상태가 되면 해당 보고서는 개인화된 트래픽을 사용자가 선택한 제어 경험과 비교합니다. 일부 변경 사항은 제어가 임의로 제공된 경험으로 자동 재설정되므로 라이브 활동을 변경하기 전에 [고려 사항](#considerations)을 검토하십시오.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-experience-as-control.md}}

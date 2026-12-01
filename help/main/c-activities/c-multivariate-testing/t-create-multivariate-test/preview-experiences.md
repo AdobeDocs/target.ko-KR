@@ -1,8 +1,10 @@
 ---
 keywords: 다변량;mvt;미리 보기;경험
-description: '[!UICONTROL 시각적 경험 작성기] (VEC)를 사용하여 [!DNL Adobe Target]의 [!UICONTROL 다변량 테스트] (MVT) 활동에서 각 경험을 미리 보는 방법에 대해 알아봅니다.'
-title: '[!UICONTROL 다변량 테스트] (MVT)에 대한 경험을 미리 보려면 어떻게 해야 합니까?'
+description: '[!UICONTROL 시각적 경험 작성기](VEC)를 사용하여 [!DNL Adobe Target]의 [!UICONTROL 다변량 테스트](MVT) 활동에서 각 경험을 미리 보는 방법에 대해 알아봅니다.'
+title: '[!UICONTROL 다변량 테스트](MVT)에 대한 경험을 미리 보려면 어떻게 해야 합니까?'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 33c3ef24-eb58-437b-bae5-fdca25317c25
 TQID: 'https://experienceleague.adobe.com/IswPThtgoGod4lcCbHWbsSp6-cTzhI6hi0CvTZ1al9A'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '280'
 ht-degree: 6%
@@ -48,3 +50,5 @@ ht-degree: 6%
 >[!NOTE]
 >
 >다변량 테스트를 작성할 때, 경고 수신을 확인한 후 분석에 오프라인 보고를 사용해야 한다면 10% 이상의 경험을 테스트에서 제외할 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-preview-experiences.md}}

@@ -3,6 +3,8 @@ keywords: 활동 안내서;활동;활동;활동 유형;활동 작업
 description: '[!DNL Adobe Target]의 다양한 활동 유형을 설명하는 대화형 PDF를 다운로드하십시오.'
 title: '[!DNL Target]에서 사용 가능한 활동 유형'
 feature: Activities
+role: User
+level: Beginner
 exl-id: fa62592d-230a-4388-94bb-d9bc3bdfe973
 TQID: 'https://experienceleague.adobe.com/-q-l6teGnZIZWbS7MR9-yCoBKnEbc156-YybqoYZ0a0'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1573'
 ht-degree: 61%
@@ -47,7 +49,7 @@ ht-degree: 61%
 >
 >최상의 경험을 얻고 다른 사용자와 공유하려면 대화형 [Adobe Target 활동 안내서 PDF](/help/main/assets/activities_guide_82817.pdf)를 다운로드하십시오.
 >
->이 문서에는 [**[!UICONTROL 권장 사항&#x200B;]**&#x200B;활동](/help/main/c-recommendations/recommendations.md)에 대한 정보가 없습니다. 그러나&#x200B;**[!UICONTROL &#x200B; A/B 테스트&#x200B;]**,**[!UICONTROL &#x200B;자동 할당&#x200B;]**,**[!UICONTROL &#x200B;자동 타겟&#x200B;]**&#x200B;및&#x200B;**[!UICONTROL &#x200B;경험 타깃팅&#x200B;]**(XT) 활동 내에 권장 사항을 포함할 수 있습니다. 자세한 내용은 [오퍼로서의 추천](/help/main/c-recommendations/recommendations-as-an-offer.md)를 참조하십시오. 이 기능을 사용하려면 [Target Premium 라이선스](/help/main/c-intro/intro.md#premium)가 있어야 합니다.
+>이 문서에는 [**[!UICONTROL 권장 사항&#x200B;]**활동](/help/main/c-recommendations/recommendations.md)에 대한 정보가 없습니다. 그러나**[!UICONTROL  A/B 테스트&#x200B;]**,**[!UICONTROL &#x200B;자동 할당&#x200B;]**,**[!UICONTROL &#x200B;자동 타겟&#x200B;]**및**[!UICONTROL &#x200B;경험 타깃팅&#x200B;]**(XT) 활동 내에 권장 사항을 포함할 수 있습니다. 자세한 내용은 [오퍼로서의 추천](/help/main/c-recommendations/recommendations-as-an-offer.md)를 참조하십시오. 이 기능을 사용하려면 [Target Premium 라이선스](/help/main/c-intro/intro.md#premium)가 있어야 합니다.
 
 ## 활동 유형별 역할 {#section_4ECAACC68723402EB3649033190E1BBC}
 
@@ -103,3 +105,5 @@ ht-degree: 61%
 | **[!UICONTROL Automated Personalization]** (AP) | **[!UICONTROL Automated Personalization]**&#x200B;을(를) 사용하면 한 곳에서 모든 오퍼를 수집할 수 있으며 알고리즘이 최상의 오퍼 조합을 결정합니다. 개별 경험을 지정하거나 빌드할 필요가 없습니다. **[!UICONTROL Automated Personalization]**&#x200B;은(는) **[!UICONTROL 자동 타겟]**&#x200B;과(와) 동일한 머신 러닝 알고리즘을 사용합니다. | 여러 오퍼를 조합할 경우 조합 수가 많아지면서 상당한 양의 트래픽이 필요해질 수 있습니다. **[!UICONTROL Automated Personalization]** 알고리즘은 많은 요인을 고려하므로 가장 많은 양의 트래픽이 필요합니다.<P>**[!UICONTROL Automated Personalization]**&#x200B;은(는) [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md)(A4T)에서 보고서를 사용할 수 없습니다. |
 | **[!UICONTROL Multivariate Testing]**(MVT) | **[!UICONTROL Multivariate Testing]**&#x200B;를 사용하면 여러 요소를 동시에 테스트할 수 있습니다. | **[!UICONTROL 다변량 테스트]**&#x200B;는 시간이 많이 소요되며, 진행 중인 여러 변수로 인해 반드시 우승 경험을 신뢰할 수 있는 결과만 있는 것은 아닙니다.<P>테스트를 완료하는 데 필요한 트래픽 양에 도달하기 어려운 경우도 종종 있습니다. 모든 **[!UICONTROL 다변량 테스트]** 실험은 완전히 계승되므로 한 번에 너무 많은 요소를 변경하면 테스트해야 하는 가능한 조합을 빠르게 추가할 수 있습니다.<P>적절한 수준의 트래픽이 발생하는 사이트의 경우도 실행 가능한 시간에 25개가 넘는 조합으로 테스트를 완료하는 데 문제가 있을 수 있습니다. |
 | **[!UICONTROL 경험 타기팅]** (XT) | **[!UICONTROL 경험 타깃팅]**&#x200B;을 사용하면 활동 결과에서 추론된 인사이트를 빠르게 처리할 수 있습니다.<P>예를 들어, 도전자가 제어 경험보다 더 나은 성과를 보이지 못했으나 방문자의 특정 세그먼트가 제어 경험을 사용했을 때보다 도전자 경험으로 4배 더 많이 전환되었다는 결과가 나타나면 **[!UICONTROL 경험 타기팅]**&#x200B;을 사용하여 도전자 경험을 해당 특정 세그먼트로 보낼 수 있습니다. | **[!UICONTROL 경험 타깃팅]**&#x200B;에서는 여러 대상 간의 경험 분할 비율을 제어할 수 없습니다. |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-target-activities-guide.md}}

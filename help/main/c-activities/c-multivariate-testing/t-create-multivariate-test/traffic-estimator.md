@@ -1,8 +1,10 @@
 ---
 keywords: 트래픽 예상;트래픽 견적 도구;예상;트래픽;신뢰도;통계적 검정력;상승도;bonferroni;전환율;일별 방문자 수;기간
 description: '[!DNL Adobe Target] [!UICONTROL 다변량 테스트] 활동을 성공적으로 수행할 수 있는 트래픽이 충분한지 확인할 수 있는 트래픽 견적 도구를 사용하는 방법을 알아봅니다.'
-title: '[!UICONTROL 다변량 테스트] (MVT) 활동에 필요한 트래픽은 얼마입니까?'
+title: '[!UICONTROL 다변량 테스트](MVT) 활동에 필요한 트래픽은 얼마입니까?'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 2b32f4a7-b9b4-40bf-a17b-88225bc88787
 TQID: 'https://experienceleague.adobe.com/XHBXV7Jtvp87ve4NTd-016E2dFkHTbPu-8-nY8GE-VM'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '656'
 ht-degree: 8%
@@ -72,3 +74,5 @@ ht-degree: 8%
    * 테스트의 지속 기간을 늘립니다.
 
 1. **[!UICONTROL 트래픽 견적 도구]**&#x200B;가 충분한 트래픽이 있음을 나타낼 때까지 숫자를 조정한 다음 그에 따라 테스트를 디자인합니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-traffic-estimator.md}}
