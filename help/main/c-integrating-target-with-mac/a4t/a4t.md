@@ -136,7 +136,7 @@ Analytics 목표 지표 목록에서 보고서 지표 드롭다운 목록이 열
 * A4T 작동 방식
 * A4T의 사전 요구 사항
 
->[!VIDEO](https://video.tv.adobe.com/v/17384)
+>[!VIDEO](https://video.tv.adobe.com/v/3421728?captions=kor)
 
 ### Analytics/Adobe Target 통합(A4T) (40:33) ![튜토리얼 배지](/help/main/assets/tutorial.png)
 

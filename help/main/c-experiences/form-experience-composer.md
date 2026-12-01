@@ -151,6 +151,6 @@ ht-degree: 4%
 * **[!UICONTROL 시각적 경험 작성기]** 대신 **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;를 사용하는 시기를 이해합니다.
 * 세분화를 사용하여 위치를 타깃팅합니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/17390)
+>[!VIDEO](https://video.tv.adobe.com/v/3507885?captions=kor)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}
