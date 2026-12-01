@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 비즈니스 실무자 안내서
 breadcrumb-title: Target 안내서
 user-guide-description: 웹 사이트, 앱, 소셜 채널에서 고객 경험을 개인화하여 수익을 증대시키는 방법에 대해 알아봅니다.
 feature-set: Target
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
 workflow-type: tm+mt
-source-wordcount: '1314'
-ht-degree: 72%
+source-wordcount: '1334'
+ht-degree: 71%
 ---
 
 # Adobe Target 비즈니스 실무자 안내서 {#using}
@@ -249,7 +249,10 @@ ht-degree: 72%
     + [URL로 리디렉션](c-experiences/c-visual-experience-composer/redirect-offer.md)
     + [시각적 경험 작성기에서 작동하는 슬라이드 만들기](c-experiences/c-visual-experience-composer/vec-carousels.md)
   + [양식 기반 경험 작성기](c-experiences/form-experience-composer.md)
-  + [SPA(단일 페이지 앱) 시각적 경험 작성기](c-experiences/spa-visual-experience-composer.md)
+  + SPA(단일 페이지 앱) 시각적 경험 작성기 {#spa-vec-group}
+    + [SPA 시각적 경험 작성기 시작](c-experiences/spa-visual-experience-composer.md)
+    + [SPA VEC에 대한 보기 구현](c-experiences/spa-implement-views.md)
+    + [SPA VEC에 대한 고급 항목](c-experiences/spa-advanced-topics.md)
   + 오퍼 {#offers}
     + [오퍼 시작](c-experiences/c-manage-content/manage-content.md)
     + [오퍼 폴더 만들기](c-experiences/c-manage-content/create-content-folder.md)
