@@ -1,6 +1,6 @@
 ---
 keywords: 시각적 경험 작성기 선택 사항;경험 작성기 선택 사항;경험 선택 사항;텍스트 편집;html 편집;텍스트/html 편집;배경색 편집;배경색;요소 삽입;링크 편집;링크;시각적 경험 작성기 링크;css 클래스 편집;오퍼 바꾸기;오퍼 바꾸기;이미지 교체;이미지 바꾸기;항목 제거;항목 제거;항목 숨기기;항목 숨기기;재배열;요소 이동;요소 이동;요소 크기 조정;요소 크기 조정;요소;선택 확장;이 링크로 이동;링크 탐색;링크 탐색;탐색;링크;실행 취소;다시 실행;실행 취소/다시 실행;사용자 지정 이벤트;웹 구성 요소;오퍼 결정;오퍼 의사 결정
-description: '[!DNL Adobe Target] [!UICONTROL 시각적 경험 작성기] (VEC)에서 사용할 수 있는 옵션을 살펴보십시오.'
+description: '[!DNL Adobe Target] [!UICONTROL 시각적 경험 작성기](VEC)에서 사용할 수 있는 옵션을 살펴보십시오.'
 title: 시각적 경험 작성기 옵션
 feature: Visual Experience Composer (VEC)
 role: User
@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2045'
 ht-degree: 3%
@@ -76,7 +76,7 @@ VEC의 왼쪽에 있는 [!UICONTROL 경험] 레일은 활동의 경험을 관리
 
 * **[!UICONTROL 속성]**: 활동에 속성을 할당하거나 활동에서 속성을 제거합니다. [!UICONTROL 속성]은(는) [[!DNL Target Premium]](/help/main/c-intro/intro.md#premium) 기능입니다. 자세한 내용은 [엔터프라이즈 사용자 권한](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)을 참조하십시오.
 * **[!UICONTROL 페이지 전달]**: 사이트의 유사한 페이지에서 동일한 경험을 전달합니다. 이 옵션은 템플릿이나 유사한 요소를 공유하는 페이지에 적합하며, 구조가 유사한 페이지 요소에서 또는 전체 도메인에서 변형을 테스트합니다. 자세한 내용은 [유사한 페이지에 동일한 경험 포함](/help/main/c-experiences/c-visual-experience-composer/temtest.md)을 참조하십시오.
-* **[!UICONTROL 사이트 환경 설정]**: 사이트 환경 설정을 구성하여 [!DNL Target]에서 CSS 선택기를 생성하는 방법을 지정합니다. 자세한 내용은 [시각적 경험 작성기 구성](/help/main/administrating-target/visual-experience-composer-set-up.md)에서 _CSS 선택기_&#x200B;를 참조하십시오.
+* **[!UICONTROL 사이트 환경 설정]**: 사이트 환경 설정을 구성하여 [!DNL Target]에서 CSS 선택기를 생성하는 방법을 지정합니다. 자세한 내용은 [시각적 경험 작성기 구성]](/help/main/administrating-target/visual-experience-composer-set-up.md)에서 _CSS 선택기_&#x200B;를 참조하십시오.[!UICONTROL 
 * **추가 페이지 추가**: 활동에 페이지를 추가하여 다중 페이지 활동(여러 페이지에 걸쳐 제공되는 스토리)을 만들고 각 페이지별 디자인을 만듭니다. 자세한 내용은 [다중 페이지 활동](/help/main/c-experiences/c-visual-experience-composer/multipage-activity.md)을 참조하세요.
 * **단일 대상**: 활동에 단일 대상을 사용합니다.
 * **여러 대상**: 활동에 여러 대상을 할당합니다. 대상자 추가 아이콘(![추가 아이콘](/help/main/assets/icons/Add.svg) )을 클릭한 다음, 목록에서 대상자를 하나 이상 선택합니다. 대상자는 [!UICONTROL 대상자 추가] 대화 상자에서 [결합](/help/main/c-target/combining-multiple-audiences.md) 또는 [생성](/help/main/c-target/c-audiences/create-audience.md)될 수도 있습니다.
@@ -165,7 +165,7 @@ VEC는 작업 속도를 높이기 위해 작업을 메뉴 옵션으로 그룹화
 
 >[!NOTE]
 >
->사용 가능한 옵션은 활동 유형과 작성 또는 편집되는 요소에 따라 다릅니다. [!UICONTROL A/B 테스트] 활동에서 이미지 및 오퍼 편집에 대한 자세한 내용은 [디자인] 캔버스를 사용하여 요소 편집(#design)을 참조하십시오.
+>사용 가능한 옵션은 활동 유형과 작성 또는 편집되는 요소에 따라 다릅니다. [!UICONTROL A/B 테스트] 활동에서 이미지 및 오퍼 편집에 대한 자세한 내용은 [디자인] 캔버스를 사용하여 요소 편집](#design)을 참조하십시오.[!UICONTROL 
 
 ### [!UICONTROL 속성] 레일
 
@@ -226,7 +226,7 @@ VEC는 작업 속도를 높이기 위해 작업을 메뉴 옵션으로 그룹화
 * 텍스트 특성(굵게, 기울임꼴, 밑줄 또는 취소선)을 구성합니다(![텍스트 특성 선택 아이콘](/help/main/assets/icons/Text.svg) ).
 * 텍스트 정렬(왼쪽, 가운데, 오른쪽 또는 양쪽 맞춤)을 구성합니다(![텍스트 정렬 아이콘](/help/main/assets/icons/TextAlignCenter.svg)).
 * 링크를 삽입합니다( ![링크 삽입 아이콘](/help/main/assets/icons/Link.svg)).
-* 콘텐츠를 HTML 오퍼, [경험 조각](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) 또는 [권장 사항](/help/main/c-recommendations/recommendations-as-an-offer.md)(으)로 바꾸십시오.
+* 콘텐츠를 HTML 오퍼, [경험 조각](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) 또는 [권장 사항](/help/main/c-recommendations/recommendations-as-an-offer.md)(으)로 바꾸십시오.
 * HTML(![HTML 삽입 아이콘](/help/main/assets/icons/Code.svg) )를 편집합니다.
 * 개인화 추가( ![Personalization 추가 아이콘](/help/main/assets/icons/PersonalizationField.svg) ).
 * 텍스트를 삭제합니다(![삭제 아이콘](/help/main/assets/icons/Delete.svg)).

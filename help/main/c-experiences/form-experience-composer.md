@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -100,7 +100,7 @@ ht-degree: 4%
   1. 이미지를 선택한 다음 **[!UICONTROL 링크 편집]**&#x200B;을 클릭합니다.
   1. URL을 입력하거나 사이트의 페이지를 선택한 다음 **[!UICONTROL 업데이트]**&#x200B;를 클릭합니다.
 
-* **[!UICONTROL 경험 조각 변경]**: 경험 조각을 선택합니다. [경험 조각](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md)을 참조하세요.
+* **[!UICONTROL 경험 조각 변경]**: 경험 조각을 선택합니다. [경험 조각](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)을 참조하세요.
 * **[!UICONTROL 콘텐츠 조각 변경]**: 콘텐츠 조각을 선택합니다. [콘텐츠 조각](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)을 참조하세요.
 * **[!UICONTROL 리디렉션 오퍼 변경]**: 기존 리디렉션 오퍼를 선택하십시오. [리디렉션 오퍼 만들기](/help/main/c-experiences/c-manage-content/offer-redirect.md)를 참조하십시오.
 * **[!UICONTROL 원격 오퍼 변경]**: 기존 원격 오퍼를 선택하십시오. [원격 오퍼 만들기](/help/main/c-experiences/c-manage-content/about-remote-offers.md)를 참조하세요.
@@ -151,6 +151,6 @@ ht-degree: 4%
 * **[!UICONTROL 시각적 경험 작성기]** 대신 **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;를 사용하는 시기를 이해합니다.
 * 세분화를 사용하여 위치를 타깃팅합니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3507885?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-form-experience-composer.md}}

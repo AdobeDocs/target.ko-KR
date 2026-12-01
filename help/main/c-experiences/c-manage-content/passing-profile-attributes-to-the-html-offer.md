@@ -1,7 +1,7 @@
 ---
 keywords: 동적 데이터;자산;데이터;오퍼;개인화된 오퍼;개인 오퍼;토큰 바꾸기
-description: '[!DNL Adobe Target]의 오퍼에 동적 데이터를 전달하는 방법을 알아봅니다.'
-title: 다이내믹 데이터를 오퍼에 전달하려면 어떻게 합니까?
+description: '[!DNL Adobe Target]이(가) 서버측에서 대체하는 동적 값이 있는 오퍼에 방문자 및 활동 정보를 표시하는 방법을 알아봅니다.'
+title: 오퍼에 동적 데이터 전달
 feature: Experiences and Offers
 role: User, Developer
 level: Intermediate
@@ -23,33 +23,49 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '548'
-ht-degree: 55%
+source-wordcount: '587'
+ht-degree: 12%
 ---
-# 오퍼에 동적 데이터 전달
+# 오퍼에 동적 데이터 전달 {#pass-dynamic-data}
 
-[!DNL Adobe Target] 프로필에 저장된 방문자 정보를 동적으로 표시할 수 있습니다. 마찬가지로 활동 정보(예: 활동 이름 또는 경험 이름)를 사용하여 방문자의 관심 사항, 과거 동작 및 전체 프로필에 따라 개인화된 콘텐츠를 동적으로 반환하는 단일 오퍼를 생성할 수도 있습니다.
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 서버 측에서 [!DNL Adobe Target]이(가) 대체하는 동적 값을 사용하여 오퍼에 방문자 및 활동 정보를 표시하는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
+
+오퍼에는 [!DNL Adobe Target] 프로필에 저장된 방문자 정보가 표시됩니다. 활동 이름 또는 경험 이름과 같은 활동 정보를 동일한 방식으로 사용할 수 있습니다. 그런 다음 단일 오퍼는 각 방문자의 관심사, 과거 동작 및 전체 프로필에 따라 개인화된 콘텐츠를 반환합니다.
+
+방문자의 환경 설정, 동작 및 상태가 프로필에 저장될 수 있으므로 다음 방문 시 메시지가 반복될 수 있습니다. 동적 오퍼의 규모도 확장됩니다. 활동 내의 단일 오퍼에 모든 방문자에 대한 개인화된 메시지가 표시됩니다. 방문자의 의도가 바뀌면 웹 사이트의 콘텐츠에 그러한 변경 내용이 자동으로 반영됩니다.
 
 ## 비즈니스 사례
 
-* 구매한 마지막 제품의 &quot;리필&quot;하거나 &quot;갱신&quot;하도록 할인된 오퍼를 홍보합니다. 카탈로그의 모든 항목에 대해 별도의 오퍼를 만드는 대신, 프로필에서 &quot;마지막으로 구매한 제품&quot;을 읽고 오퍼에 링크를 표시하는 동적 텍스트가 포함된 오퍼를 만들 수 있습니다.
-* 방문자가 `keyword=world` `cup`을 사용하여 랜딩 페이지에 도달합니다. 오퍼에 *World cup* 용어를 표시합니다.
+* 구매한 마지막 제품의 &quot;리필&quot;하거나 &quot;갱신&quot;하도록 할인된 오퍼를 홍보합니다. 카탈로그의 모든 항목에 대해 별도의 오퍼 대신, 동적 텍스트가 있는 하나의 오퍼가 프로필에서 &quot;마지막으로 구매한 제품&quot;을 읽고 오퍼에 링크를 표시합니다.
+* 방문자가 `keyword=world cup`(으)로 랜딩 페이지에 도달합니다. 이 오퍼에는 *월드컵*&#x200B;이라는 용어가 표시됩니다.
 * (1) 방문자의 장바구니에 추가된 마지막 항목(Nike Air Max 1000s), (2) 방문자의 색상 선호도(검정), (3) 방문자가 즐겨찾는 신발 이외의 카테고리(후드) 등의 정보로 권장 사항 레이블을 개인화합니다. 예: &quot;이 멋진 &#39;검정&#39; &#39;후드&#39;에 &#39;Nike Air Max 1000s&#39;를 착용하십시오.&quot;
-
-## 기술적 장점
-
-방문자별 환경 설정, 동작, 상태가 방문자의 프로필에 저장될 수 있으므로 다음 방문 시 이 메시지를 반복할 수 있습니다. 다이내믹 오퍼를 사용하면 모든 방문자에 대해 개인화된 메시지를 표시하는 활동 내에서 단일 오퍼를 설정할 수 있어 더 큰 규모의 확장이 가능합니다. 방문자의 의도가 바뀌면 웹 사이트 콘텐츠에 그러한 변경 내용이 자동으로 반영됩니다.
 
 ## 예
 
-* `mboxCreate("landingpage"`, `"profile.keyword=World Cup");`
+at.js 2.x에서 프로필 매개 변수는 [targetPageParams()](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/targetpageparams.html)과(와) 함께 페이지 로드 요청에서 전달됩니다.
+
+```javascript
+targetPageParams = function() {
+  return {
+    "profile.keyword": "World Cup"
+  };
+};
+```
+
+그런 다음 오퍼는 매개 변수를 사용합니다.
 
 * HTML 오퍼 코드: `Get your ${profile.keyword} information here!`
-* 방문자 보기: 여기에서 월드컵 정보를 얻으십시오!
+* 방문자에게 표시되는 텍스트: 여기에서 월드컵 정보를 확인하십시오!
 
-다음 값은 &quot;토큰으로 대체&quot;될 수 있습니다.
+## 토큰 교체에 사용할 수 있는 값 {#token-values}
+
+다음 값은 오퍼의 해당 콘텐츠로 대체할 수 있습니다.
 
 | 값 | 예 |
 |--- |--- |
@@ -62,42 +78,54 @@ ht-degree: 55%
 | 방문자의 첫 번째 세션(true 또는 false) | `${user.isFirstSession}` |
 | 과거 동작 | `${user.endpoint.lastPurchasedEntity}`, `${user.endpoint.lastViewedEntity}`, `${user.endpoint.mostViewedEntity}`, `${user.endpoint.categoryAffinity}` |
 
-`${campaign.name}`, `${campaign.id}`, `${campaign.recipe.name}`, `${campaign.recipe.id}`, `${offer.name}`, `${offer.id}`, `${campaign.name}` 등 디버깅 목적에 대한 정보를 콘솔에 기록
+디버깅을 위해 `${campaign.name}`, `${campaign.id}`, `${campaign.recipe.name}`, `${campaign.recipe.id}`, `${offer.name}` 및 `${offer.id}` 등의 정보를 콘솔에 기록할 수 있습니다.
 
 [!DNL Recommendations] 디자인에 대해서는 [디자인 개요](/help/main/c-recommendations/c-design-overview/design-overview.md)의 추가 예제를 참조하십시오.
 
 ## 구현
 
-mbox로 전달된 프로필 매개 변수의 경우 다음 구문을 사용합니다.
+mbox로 전달된 프로필 매개 변수는 다음 구문을 사용합니다.
 
-`${profile.parameter}`
+```text
+${profile.parameter}
+```
 
-프로필 스크립트에서 생성된 프로필 매개 변수의 경우 다음 구문을 사용합니다.
+프로필 스크립트에서 생성된 프로필 매개 변수는 다음 구문을 사용합니다.
 
-`${user.parameter}`
+```text
+${user.parameter}
+```
 
-[!DNL Recommendations] 디자인에서 동적 특성을 사용할 때 동적 값이 제대로 렌더링되려면 달러 기호( $ ) 앞에 백슬래시( \ )를 삽입해야 합니다.
+[!DNL Recommendations] 디자인에서 동적 특성은 달러 기호( $ ) 앞에 백슬래시( \ )만 사용하여 올바르게 렌더링됩니다.
 
-`\${user.endpoint.lastViewedEntity}`
+```text
+\${user.endpoint.lastViewedEntity}
+```
 
-이러한 변수는 서버 쪽의 값으로 대체되므로 제대로 표시되려면 따옴표나 다른 JavaScript가 필요합니다.
+이러한 변수는 서버측에서 해당 값으로 대체되므로 디스플레이에 따옴표나 다른 JavaScript이 필요하지 않습니다.
 
-오퍼에 표시할 값에 대해 기본값을 지정할 수도 있습니다. 이 구문은 다음과 같습니다.
+오퍼에 노출된 값에는 다음 구문을 사용하는 기본값이 있을 수도 있습니다.
 
-`${user.testAttribute default="All Items!"}`
+```text
+${user.testAttribute default="All Items!"}
+```
 
-`testAttribute`이(가) 없거나 비어 있으면 &quot;모든 항목&quot;이 표시됩니다. 작성되었습니다. 빈 프로필 속성 값이 유효하고 기본값을 표시하는 대신 해당 값을 쓰려는 경우 다음을 사용할 수 있습니다.
+`testAttribute`이(가) 없거나 비어 있으면 &quot;모든 항목&quot;이 표시됩니다. 작성되었습니다. 빈 속성 값이 유효하고 기본값 대신 작성해야 하는 경우 다음을 사용합니다.
 
-`${user.testAttribute default="All Items!" show_blank="true"}`
+```text
+${user.testAttribute default="All Items!" show_blank="true"}
+```
 
-표시할 값을 escape하거나 escape 취소할 수도 있습니다. 예를 들어 값에 아포스트로피가 있는 경우 값을 이스케이프 처리할 수 있으므로 페이지의 JavaScript이 손상되지 않습니다. (오퍼는 JavaScript로 작성되므로 단일 아포스트로피가 따옴표와 혼동될 수 있습니다.) 예:
+표시된 값은 이스케이프 처리되거나 이스케이프 처리되지 않을 수도 있습니다. 예를 들어, 아포스트로피가 있는 값은 페이지의 JavaScript을 손상시키지 않도록 이스케이프할 수 있습니다. 오퍼는 JavaScript으로 기록되므로 하나의 아포스트로피를 인용과 혼동할 수 있습니다. 예:
 
-`${user.encodedValue encode="unescape"}`
+```text
+${user.encodedValue encode="unescape"}
+```
 
-`${user.unencodedValue encode="escape"}`
+```text
+${user.unencodedValue encode="escape"}
+```
 
-오퍼 콘텐츠에 사용되는 오퍼 매개 변수(offer.name, offer.id)의 경우:
-
-해당 오퍼가 경험에 설정된 여러 오퍼 중 하나이면 마지막으로 추가된 오퍼의 값이 매개 변수의 값을 채웁니다. 즉, 이러한 매개 변수는 경험 수준에서 평가됩니다.
+오퍼의 콘텐츠에 사용된 오퍼 매개 변수(`offer.name`, `offer.id`)는 경험 수준에서 평가됩니다. 오퍼가 경험에 설정된 여러 오퍼 중 하나이면 매개 변수는 마지막으로 추가된 오퍼의 값을 가져옵니다.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-passing-profile-attributes-to-the-html-offer.md}}

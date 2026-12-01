@@ -1,7 +1,7 @@
 ---
 keywords: 세그먼트;대상;aam;audience manager;adobe audience manager;통합;통합
 description: Target/Audience Manager 통합을 사용하여 Audience Manager(AAM) 세그먼트를 Adobe Target에 보내는 방법을 알아봅니다.
-title: '[!DNL Target]을(를) Adobe Audience Manager(AAM)와 통합하려면 어떻게 합니까?'
+title: Adobe Audience Manager(AAM)와 Target 통합
 feature: Integrations
 role: User, Admin
 level: Beginner, Intermediate
@@ -22,18 +22,23 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '77'
+source-wordcount: '87'
 ht-degree: 0%
 ---
-# [!DNL Target]을(를) [!DNL Adobe Audience Manager]과(와) 통합(AAM)
+# [!DNL Target]을(를) [!DNL Adobe Audience Manager]과(와) 통합(AAM) {#audience-manager-target-integration}
 
-[!DNL Target]/[!DNL Audience Manager] 통합을 사용하여 [!DNL Audience Manager] 세그먼트를 [!DNL Target]에 보낼 수 있습니다.
+>[!BEGINSHADEBOX]
 
-자세한 내용은 *[!DNL Audience Manager]사용 안내서*&#x200B;에서 [통합 [!DNL Audience Manager] 을(를) [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html?lang=ko)을(를) 참조하십시오.
+**이 페이지에서:** [!DNL Target]/[!DNL Audience Manager] 통합이 [!DNL Audience Manager] 세그먼트를 [!DNL Target]에 보내는 방법을 알아보고 통합에 대한 비디오를 시청하십시오.
 
-## 비디오: [!DNL Target]과(와) [!DNL Adobe Audience Manager] 통합(3:06)
+>[!ENDSHADEBOX]
 
->[!VIDEO](https://video.tv.adobe.com/v/3421746?captions=kor)
+[!DNL Target]/[!DNL Audience Manager] 통합을 사용하면 [!DNL Audience Manager] 세그먼트를 [!DNL Target]에 보낼 수 있습니다.
 
+자세한 내용은 [통합 [!DNL Audience Manager] 와 [!DNL Target]](https://experienceleague.adobe.com/docs/audience-manager/user-guide/implementation-integration-guides/integration-other-solutions/aam-target-integration.html)을 참조하세요.
+
+## 비디오: [!DNL Target]과(와) [!DNL Adobe Audience Manager] 통합(3:06) {#video}
+
+>[!VIDEO](https://video.tv.adobe.com/v/35151)

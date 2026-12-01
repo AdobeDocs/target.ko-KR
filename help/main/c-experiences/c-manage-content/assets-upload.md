@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '257'
+source-wordcount: '266'
 ht-degree: 0%
 ---
 # 이미지 오퍼 업로드 또는 삭제 {#upload-image-offers}
@@ -43,7 +43,7 @@ ht-degree: 0%
 1. 추가할 이미지를 찾아 선택한 다음 **[!UICONTROL 열기]**&#x200B;를 클릭합니다.
 1. 필요한 경우 이미지의 파일 이름을 편집한 다음 **[!UICONTROL 업로드]**&#x200B;를 클릭합니다.
 
-## 이미지 오퍼 또는 폴더 삭제
+## 이미지 오퍼 또는 폴더 삭제 {#delete-image-offers}
 
 삭제하면 라이브러리에서 이미지 오퍼 또는 폴더가 제거됩니다. 이미지 오퍼 또는 폴더를 삭제하려면
 
@@ -54,5 +54,7 @@ ht-degree: 0%
    * [!UICONTROL 목록 보기]에서 목록의 왼쪽에 있는 축소판을 클릭합니다.
 
 1. **[!UICONTROL 삭제]** 아이콘( ![삭제 아이콘](/help/main/assets/icons/DeleteOutline.svg))을 클릭합니다.
+
+폴더를 삭제하기 전에 [항목 삭제 시 고려 사항](/help/main/c-experiences/c-manage-content/assets-working.md#delete)을 참조하세요.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-upload.md}}

@@ -1,7 +1,7 @@
 ---
 keywords: 컨텐츠 라이브러리;자산;주석 달기;복사;자산 삭제;자산 다운로드;컨텐츠 편집;카드 공유;컨텐츠 속성 보기
-description: '[!UICONTROL 오퍼] 라이브러리 내에서 코드 및 이미지 오퍼를 구성하고 최적화하는 중입니다.'
-title: '[!UICONTROL 오퍼] 라이브러리에서 콘텐츠 관리 탐색'
+description: '[!DNL Adobe Target]의 [!UICONTROL 오퍼] 라이브러리에 있는 코드 오퍼, 이미지 오퍼 및 폴더에서 사용할 수 있는 작업을 알아봅니다.'
+title: 라이브러리에서 컨텐츠 작업
 feature: Experiences and Offers
 role: User
 level: Intermediate
@@ -21,64 +21,72 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '794'
-ht-degree: 11%
+source-wordcount: '756'
+ht-degree: 3%
 ---
-# [!UICONTROL 자산] 라이브러리의 콘텐츠로 작업
 
-[!UICONTROL Adobe Target] [!UICONTROL 컨텐츠 라이브러리]의 자산에 대해 수행할 수 있는 작업을 알아봅니다. 작업에는 속성 주석 달기, 복사, 삭제, 다운로드, 편집, 공유 및 보기가 포함됩니다.
+# 라이브러리에서 컨텐츠 작업 {#work-with-offers}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!DNL Adobe Target]의 [!UICONTROL 오퍼] 라이브러리에 있는 코드 오퍼, 이미지 오퍼 및 폴더에서 사용할 수 있는 작업을 알아봅니다.
+
+>[!ENDSHADEBOX]
+
+코드 오퍼, 이미지 오퍼 및 해당 폴더는 [!DNL Adobe Target]의 [!UICONTROL 오퍼] 라이브러리에서 관리됩니다. 사용 가능한 작업에는 속성 주석 달기, 복사, 삭제, 다운로드, 편집, 공유 및 보기가 포함됩니다.
 
 ## 오퍼 라이브러리 액세스
 
+라이브러리는 모든 코드 오퍼 및 이미지 오퍼에 대한 액세스를 제공하여 구성 및 유지 관리할 수 있도록 합니다.
+
 1. **[!UICONTROL 오퍼]** > **[!UICONTROL 코드 오퍼]** 또는 **[!UICONTROL 이미지 오퍼]**&#x200B;를 클릭합니다.
 
-   [!UICONTROL 오퍼 라이브러리]를 검색하고 [!UICONTROL 스마트 컬렉션]을 만드는 방법에 대한 자세한 내용은 [콘텐츠 필터링 및 검색](/help/main/c-experiences/c-manage-content/filter-and-search-content.md#concept_3B59B8F025BF4CEA82ECC5199D365276)을 참조하세요.
+   [!UICONTROL 오퍼] 라이브러리 검색에 대한 자세한 내용은 [콘텐츠 검색 및 필터링](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)을 참조하십시오.
 
-1. (조건부) 이미지 오퍼의 경우 [!UICONTROL 카드 보기]와 [!UICONTROL 목록 보기] 사이를 전환하고 [!UICONTROL 자산] 라이브러리의 오른쪽 위 모서리에 있는 [!UICONTROL 카드 보기] 아이콘(![카드 보기 아이콘](/help/main/assets/icons/ViewCard.svg)) 또는 [!UICONTROL 목록 보기] 아이콘(![목록 보기 아이콘](/help/main/assets/icons/ViewList.svg))을 클릭합니다.
+1. (조건부) 이미지 오퍼의 경우 [!UICONTROL 카드 보기]와 [!UICONTROL 목록 보기] 사이를 전환하려면 라이브러리의 오른쪽 맨 위 모서리에 있는 [!UICONTROL 카드 보기] 아이콘(![카드 보기 아이콘](/help/main/assets/icons/ViewCard.svg)) 또는 [!UICONTROL 목록 보기] 아이콘(![목록 보기 아이콘](/help/main/assets/icons/ViewList.svg))을 클릭하십시오.
 
-1. 다음 섹션에 설명된 대로 원하는 작업을 수행합니다.
+사용 가능한 작업은 [코드 오퍼 옵션](#code-offers-options) 및 [이미지 오퍼 옵션](#image-offers-options)에 설명되어 있습니다.
 
-## [!UICONTROL 코드 오퍼] 옵션
+## [!UICONTROL 코드 오퍼] 옵션 {#code-offers-options}
 
-[!UICONTROL 코드 오퍼] 페이지를 볼 때 오퍼 또는 폴더 옆에 있는 [!UICONTROL 빠른 정보] 아이콘(![빠른 정보 아이콘](/help/main/assets/icons/InfoOutline.svg)) 또는 [!UICONTROL 추가 작업] 아이콘(![추가 작업 아이콘](/help/main/assets/icons/MoreSmallList.svg))을 클릭한 다음 해당 아이콘을 선택하여 항목에 대해 다음 작업을 수행할 수 있습니다.
+**[!UICONTROL 코드 오퍼]** 페이지에서 항목 옆에 있는 **[!UICONTROL 빠른 정보]** 아이콘(![빠른 정보 아이콘](/help/main/assets/icons/InfoOutline.svg)) 또는 **[!UICONTROL 추가 작업]** 아이콘(![추가 작업 아이콘](/help/main/assets/icons/MoreSmallList.svg))을 통해 오퍼 또는 폴더에 대한 작업을 사용할 수 있습니다.
 
-* **정보**: **[!UICONTROL 빠른 정보] 아이콘**(![빠른 정보 아이콘](/help/main/assets/icons/InfoOutline.svg) )을 클릭하여 [!UICONTROL 오퍼 ID], [!UICONTROL 유형], [!UICONTROL 마지막 수정 날짜]&#x200B;(날짜, 시간 및 수정자 이름)를 포함한 오퍼의 정보를 봅니다. 오퍼 특성 및 활동 사용량(활동 이름, 상태, 작업 공간, 수정된 날짜 및 시간)을 포함한 추가 정보를 보려면 [!UICONTROL 전체 세부 정보 보기]를 클릭하십시오.
-* **[!UICONTROL 편집]**: 폴더 또는 오퍼를 편집하려면 **[!UICONTROL 추가 작업] 아이콘**(![추가 작업 아이콘](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL 편집]**&#x200B;을 클릭합니다.
-* **[!UICONTROL 복사]**: 오퍼를 복사하려면 **[!UICONTROL 추가 작업] 아이콘**(![추가 작업 아이콘](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL 복사]**&#x200B;를 클릭합니다. 오퍼를 복사한 다음 편집하면 유사한 새 오퍼를 쉽게 만들 수 있습니다.
-* **[!UICONTROL 삭제]**: **[!UICONTROL 추가 작업] 아이콘**(![추가 작업 아이콘](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL 삭제]**&#x200B;를 클릭하여 오퍼 또는 폴더를 삭제합니다.
+* **정보**: **[!UICONTROL 빠른 정보]** 아이콘에는 오퍼 정보가 표시되고 **[!UICONTROL 전체 세부 정보 보기]** 링크에는 오퍼 특성 및 활동 사용이 표시됩니다. [빠른 정보](/help/main/c-experiences/c-manage-content/manage-content.md#section_6B059DD121434E6292CAB393507D010E)를 참조하세요.
+* **[!UICONTROL 편집]**: 폴더 또는 오퍼를 편집하려면 **[!UICONTROL 추가 작업]** 아이콘 > **[!UICONTROL 편집]**&#x200B;을 클릭하세요.
+* **[!UICONTROL 복사]**: 오퍼를 복사하려면 **[!UICONTROL 추가 작업]** 아이콘 > **[!UICONTROL 복사]**&#x200B;를 클릭하십시오. 그런 다음 편집되는 복사본은 유사한 새 오퍼가 됩니다.
+* **[!UICONTROL 삭제]**: 오퍼 또는 폴더를 삭제하려면 **[!UICONTROL 추가 작업]** 아이콘 > **[!UICONTROL 삭제]**&#x200B;를 클릭하십시오. [항목 삭제 시 고려 사항](#delete)을 참조하세요.
+* **[!UICONTROL 이동]**: **[!UICONTROL 추가 작업]** 아이콘 > **[!UICONTROL 이동]**&#x200B;을 클릭하고 오퍼 또는 폴더의 대상으로 이동한 다음 **[!UICONTROL 이동]**&#x200B;을 클릭합니다. 예를 들어 하나 이상의 폴더를 다른 폴더로 이동하면 하위 폴더가 만들어집니다.
 
-  자세한 내용은 [항목 삭제 시 고려 사항](#delete)을 참조하십시오.
+## [!UICONTROL 이미지 오퍼] 옵션 {#image-offers-options}
 
-* **[!UICONTROL 이동]**: **[!UICONTROL 추가 작업] 아이콘**(![추가 작업 아이콘](/help/main/assets/icons/MoreSmallList.svg) ) > **[!UICONTROL 이동]**&#x200B;을 클릭하고 오퍼 또는 폴더를 이동할 위치로 이동한 다음 **[!UICONTROL 이동]**&#x200B;을 클릭합니다. 예를 들어 하나 이상의 폴더를 다른 폴더로 이동하여 하위 폴더를 만들 수 있습니다.
+**[!UICONTROL 이미지 오퍼]** 페이지에서 **[!UICONTROL 제목]** 열 왼쪽에 있는 썸네일을 클릭하여 오퍼 또는 폴더를 선택합니다. 그런 다음 해당 항목에 대한 작업이 선택됩니다.
 
-## [!UICONTROL 이미지 오퍼] 옵션
+* **폴더**: 다음 작업은 선택한 하나 이상의 폴더에 적용됩니다.
 
-[!UICONTROL 이미지 오퍼] 페이지를 볼 때 [!UICONTROL 제목] 열 왼쪽에 있는 썸네일을 클릭하여 오퍼 또는 폴더를 선택한 다음 적절한 작업을 선택하여 항목에 대해 다음 작업을 수행할 수 있습니다.
+  * **[!UICONTROL 다운로드]**: 폴더 및 해당 콘텐츠를 다운로드합니다.
+  * **[!UICONTROL 복사]**: 폴더 및 해당 내용을 복사합니다.
+  * **[!UICONTROL 이동]**: **[!UICONTROL 이동]** 아이콘을 클릭하고, 폴더 이름을 유지하거나 이름을 바꾸고, **[!UICONTROL 대상 선택]**&#x200B;을 클릭하여 폴더의 대상을 선택한 다음 **[!UICONTROL 이동]**&#x200B;을 클릭합니다.
+  * **[!UICONTROL 삭제]**: 폴더를 삭제합니다. [항목 삭제 시 고려 사항](#delete)을 참조하세요.
 
-* **폴더**: 다음 작업을 수행할 폴더를 하나 이상 선택하십시오.
+* **오퍼**: 다음 작업은 선택한 하나 이상의 이미지 오퍼에 적용됩니다.
 
-  * 다운로드: 폴더 및 해당 컨텐츠를 다운로드합니다.
-  * 복사: 폴더 및 해당 컨텐츠를 복사합니다.
-  * 이동: **[!UICONTROL 이동]** 아이콘을 클릭하고 폴더 이름을 그대로 유지하거나 이름을 바꾸십시오. 폴더를 이동할 위치를 선택하려면 **[!UICONTROL 대상 선택]**&#x200B;을 클릭하고 **[!UICONTROL 이동]**&#x200B;을 클릭하십시오.
-  * 삭제(항목 삭제 시 [고려 사항](#delete) 참조)
-
-* **오퍼**: 다음 작업을 수행할 하나 이상의 이미지 오퍼를 선택하십시오.
-
-  * [!UICONTROL 공유]: 조직의 사용자 또는 그룹에 이미지 오퍼를 공유합니다.
-  * [!UICONTROL 다운로드]: 이미지 오퍼 또는 폴더와 해당 콘텐츠를 다운로드합니다.
-  * [!UICONTROL 속성 보기]: 항목의 속성을 봅니다. 사용 가능한 모든 정보를 보려면 [!UICONTROL 기본] 탭과 [!UICONTROL 고급] 탭을 클릭하십시오. 속성을 편집하고 정보를 추가할 수 있습니다. 메타데이터 정보, 게시 상태 및 라이센스 데이터를 추가할 수 있습니다.
-  * [!UICONTROL 편집]: 폴더 또는 오퍼를 편집합니다.
-  * [!UICONTROL 주석]: 자산에 메모를 추가합니다. 자산을 클릭하고 주석을 추가할 영역을 선택한 후 참고를 입력합니다.
-  * [!UICONTROL 복사]: 오퍼를 복사합니다. 오퍼를 복사한 다음 편집하면 유사한 새 오퍼를 쉽게 만들 수 있습니다.
-  * [!UICONTROL 이동]: [!UICONTROL 이동] 아이콘을 클릭하고 오퍼 또는 폴더를 이동할 위치로 이동한 다음 **[!UICONTROL 이동]**&#x200B;을 클릭합니다. 예를 들어 하나 이상의 폴더를 다른 폴더로 이동하여 하위 폴더를 만들 수 있습니다.
-  * [!UICONTROL 삭제]: 오퍼를 삭제합니다. 자세한 내용은 아래의 [항목 삭제 시 고려 사항](#delete)을 참조하십시오.
+  * **[!UICONTROL 공유]**: 조직의 사용자 또는 그룹과 이미지 오퍼를 공유합니다.
+  * **[!UICONTROL 다운로드]**: 이미지 오퍼 또는 폴더와 해당 콘텐츠를 다운로드합니다.
+  * **[!UICONTROL 속성 보기]**: 항목의 속성을 표시합니다. **[!UICONTROL 기본]** 탭과 **[!UICONTROL 고급]** 탭에는 사용 가능한 모든 정보가 표시됩니다. 메타데이터, 게시 상태 및 라이선스 데이터로 속성을 편집하고 완료할 수 있습니다.
+  * **[!UICONTROL 편집]**: 폴더 또는 오퍼를 편집합니다.
+  * **[!UICONTROL 주석]**: 에셋에 메모를 추가합니다. 에셋을 클릭하고 주석을 달 영역을 선택한 다음 메모를 입력합니다.
+  * **[!UICONTROL 복사]**: 오퍼를 복사합니다. 그런 다음 편집되는 복사본은 유사한 새 오퍼가 됩니다.
+  * **[!UICONTROL 이동]**: **[!UICONTROL 이동]** 아이콘을 클릭하고 오퍼 또는 폴더의 대상으로 이동한 다음 **[!UICONTROL 이동]**&#x200B;을 클릭합니다. 예를 들어 하나 이상의 폴더를 다른 폴더로 이동하면 하위 폴더가 만들어집니다.
+  * **[!UICONTROL 삭제]**: 오퍼를 삭제합니다. [항목 삭제 시 고려 사항](#delete)을 참조하세요.
 
 ## 항목 삭제 시 고려 사항 {#delete}
 
-* 임의의 자산과 해당 하위 폴더가 포함된 전체 폴더를 삭제할 수 있습니다. 이 기능은 [!DNL Target] UI와 [!DNL Adobe Experience Cloud Assets] UI에서 사용할 수 있습니다.
-* 수많은 이미지가 있는 폴더를 삭제하는 경우 백그라운드에서 실행되는 프로세스는 UI를 새로 고쳐 최종 상태를 표시할 때까지 몇 분이 걸릴 수 있습니다. 필요한 시간은 이미지 크기가 아니라 이미지 수의 함수입니다. 2,000개 이미지에 적절한 예상 시간은 10분입니다. 다른 작업을 계속 진행하고 나중에 최종 상태를 점검하여 삭제를 확인할 수 있습니다.
-* [!UICONTROL 이미지 오퍼 라이브러리]에서 비어 있지 않은 폴더를 삭제할 수 있습니다. 폴더 내의 모든 이미지를 활동에서 참조하지 않으면 전체 폴더와 해당 콘텐츠가 삭제됩니다. 폴더 내의 일부 이미지를 활동에서 참조하는 경우 참조되지 않은 모든 이미지가 삭제됩니다. 참조된 이미지와 해당 이미지가 포함된 폴더는 유지됩니다.
+오퍼 및 폴더를 삭제할 때 다음 사항이 적용됩니다. 단계는 [이미지 오퍼 또는 폴더 삭제](/help/main/c-experiences/c-manage-content/assets-upload.md#delete-image-offers)를 참조하십시오.
+
+* 에셋 및 하위 폴더를 원하는 수만큼 포함하여 전체 폴더를 삭제할 수 있습니다. 이 기능은 [!DNL Target] UI 및 [!DNL Adobe Experience Cloud Assets] UI에서 사용할 수 있습니다.
+* 수많은 이미지가 있는 폴더가 삭제되는 경우 배경 프로세스는 UI를 새로 고치고 최종 상태를 표시하기 전에 몇 분이 걸릴 수 있습니다. 시간은 이미지 크기가 아니라 이미지 수에 따라 다릅니다. 2,000개 이미지에 적절한 예상 시간은 10분입니다. 그 사이에 다른 작업이 진행될 수 있으며, 추후 최종 상태를 확인하여 삭제를 확인할 수 있다.
+* [!UICONTROL 이미지 오퍼] 라이브러리에서 비어 있지 않은 폴더를 삭제할 수 있습니다. 활동에서 폴더의 이미지를 참조하지 않으면 전체 폴더와 해당 콘텐츠가 삭제됩니다. 폴더의 일부 이미지가 활동에서 참조되면 참조되지 않은 모든 이미지가 삭제되고 참조된 이미지와 이 이미지가 포함된 폴더가 유지됩니다.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

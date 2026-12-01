@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 비즈니스 실무자 안내서
 breadcrumb-title: Target 안내서
 user-guide-description: 웹 사이트, 앱, 소셜 채널에서 고객 경험을 개인화하여 수익을 증대시키는 방법에 대해 알아봅니다.
 feature-set: Target
-source-git-commit: f9d9207b8f80db20a681fd5265a020e2f851e79f
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '1338'
-ht-degree: 70%
+source-wordcount: '1314'
+ht-degree: 72%
 ---
 
 # Adobe Target 비즈니스 실무자 안내서 {#using}
@@ -87,8 +87,7 @@ ht-degree: 70%
     + [자동 할당 및 자동 타겟 활동에 대한 A4T 지원](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)
     + [Analytics 추적 서버 사용을 참조하십시오](c-integrating-target-with-mac/a4t/analytics-tracking-server.md)
     + [A4T 보고](c-integrating-target-with-mac/a4t/reporting.md)
-    + Analytics 및 Target 통합 문제 해결(A4T) {#troubleshoot-a4t}
-      + [A4T 문제 해결](c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
+    + [A4T 문제 해결](c-integrating-target-with-mac/a4t/c-a4t-troubleshooting/a4t-troubleshooting.md)
     + A4T FAQ(자주 묻는 질문) {#a4t-faq}
       + [초기 사용 권한 제공 - A4T FAQ](c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-initial-provisioning.md)
       + [활동 설정 - A4T FAQ](c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-activity-setup.md)
@@ -111,11 +110,9 @@ ht-degree: 70%
       + {hide-from-toc}[웹 페이지에 구성 요소 추가 또는 숨기기](/help/main/c-integrating-target-with-mac/ajo/add-hide-content-using-ajo.md)
   + [Experience Cloud 대상자](/help/main/c-integrating-target-with-mac/mmp.md)
   + Adobe Experience Manager(AEM)와 Target 통합 {#aem}
-    + [Target과 AEM 통합 시작](/help/main/c-integrating-target-with-mac/aem/aem-target-integration.md)
-    + 경험 조각 및 콘텐츠 조각 {#fragments}
-      + [AEM 경험 조각 및 콘텐츠 조각 시작](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
-      + [AEM 경험 구성요소](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md)
-      + [AEM 컨텐츠 조각](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)
+    + [AEM 경험 조각 및 콘텐츠 조각 시작](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md)
+    + [AEM 경험 구성요소](/help/main/c-integrating-target-with-mac/aem/experience-fragments-aem.md)
+    + [AEM 컨텐츠 조각](/help/main/c-integrating-target-with-mac/aem/content-fragments-aem.md)
   + [Adobe Audience Manager(AAM)와 Target 통합](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md)
   + [Real-time Customer Data Platform과 통합](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md)
   + [Adobe Campaign과 Target 통합](c-integrating-target-with-mac/campaign-and-target.md)
@@ -263,7 +260,6 @@ ht-degree: 70%
     + [라이브러리에서 콘텐츠 작업](c-experiences/c-manage-content/assets-working.md)
     + [콘텐츠 검색 및 필터링](c-experiences/c-manage-content/filter-and-search-content.md)
     + [오퍼에 동적 데이터 전달](c-experiences/c-manage-content/passing-profile-attributes-to-the-html-offer.md)
-    + [AEM 경험 및 컨텐츠 조각](c-experiences/c-manage-content/aem-experience-fragments.md)
 + 보고서 {#reports}
   + [보고서 시작](c-reports/reports.md)
   + 보고서 설정 {#settings}

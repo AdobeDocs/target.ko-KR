@@ -1,7 +1,7 @@
 ---
 solution: Target
 product: target
-title: Adobe Target MCP 서버 — 사용 사례 및 연습
+title: Adobe Target MCP 서버에 대한 사용 사례 및 연습
 description: Adobe Target MCP 서버에 대한 일반적인 사용 사례와 단계별 프롬프트 연습을 살펴봅니다.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
@@ -23,18 +23,24 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '895'
-ht-degree: 0%
+source-wordcount: '925'
+ht-degree: 1%
 ---
-# [!DNL Adobe Target] MCP 서버 — 사용 사례 및 연습 {#target-mcp-use-cases}
+# [!DNL Adobe Target] MCP 서버에 대한 사용 사례 및 연습 {#target-mcp-use-cases}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!DNL Adobe Target] MCP 서버가 AI 도우미가 사용하는 프롬프트 및 도구 등 자연어 프롬프트에서 수행하는 작업을 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >[!DNL Adobe Target] MCP 서버는 **공개 Beta**&#x200B;의 모든 고객이 사용할 수 있습니다. 현재 **클라우드 웹**, **클라우드 데스크톱**, **클라우드 코드**, **커서** 및 **ChatGPT**&#x200B;에서 지원됩니다.
 
-이 페이지에서는 빠른 조회, 여러 단계 분석 및 보고 작업에 이르기까지 자연어 프롬프트를 사용하여 [!DNL Adobe Target] MCP 서버를 통해 수행할 수 있는 작업을 보여 줍니다.
+[!DNL Adobe Target] MCP 서버는 빠른 조회부터 여러 단계의 분석 및 보고에 이르기까지 자연어 프롬프트로 표시되는 작업을 처리합니다.
 
 >[!IMPORTANT]
 >
@@ -46,7 +52,7 @@ ht-degree: 0%
 
 ## 사용 사례 {#mcp-use-cases}
 
-다음 예제는 자연어를 사용하여 [!DNL Adobe Target] MCP 서버와 상호 작용하는 방법을 보여 줍니다.
+다음 예제 프롬프트는 [!DNL Adobe Target] MCP 서버의 기본 작업을 다룹니다.
 
 | 목표 | 예제 프롬프트 |
 |---|---|
@@ -57,28 +63,29 @@ ht-degree: 0%
 | **활동 인사이트** | &quot;내 &#39;여름 세일 배너&#39; 테스트에 대한 통찰력을 얻으십시오. 성과가 어떤 모양이며 예외 항목이 있습니까?&quot; |
 | **대상자 관리** | &quot;모바일 사용자를 타겟팅하는 모든 대상을 나열하고 연결되는 활동을 보여 주십시오.&quot; |
 | **QA 및 미리 보기** | &quot;활성화하기 전에 모든 변형을 검토할 수 있도록 활동 12345에 대한 QA 미리보기 URL을 생성합니다.&quot; |
-<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 | **구현 감사** | &quot;구성된 at.js 버전과 현재 활성화된 응답 토큰은 무엇입니까?&quot; |
-| **감사 변경** | &quot;지난 30일 동안 활동 98765에 대한 모든 변경 사항 및 변경 사항을 적용한 사용자를 표시합니다.&quot; |
-| **A/B 테스트 만들기** | &quot;홈 페이지 히어로 mbox를 대상으로 하는 &#39;제어&#39;와 &#39;변형&#39;의 두 가지 경험이 있는 &#39;홈 페이지 히어로 이미지 테스트&#39;라는 A/B 테스트를 만듭니다.&quot; |
-| **오퍼 만들기** | &quot;&#39;여름 제품 전체 20% 할인&#39; 홍보 배너와 함께 &#39;여름 판매 배너&#39;라는 HTML 오퍼를 만듭니다.&quot; |
-| **대상 작성** | &quot;CA의 모바일 사용자를 타깃팅하는 &#39;캘리포니아에서 모바일 방문자&#39;라는 대상을 만듭니다.&quot; |
+| **감사 변경** | &quot;지난 30일 동안 활동 98765에 대한 모든 변경 사항 및 변경한 사람을 표시합니다.&quot; |
+| **A/B 테스트 만들기** | &quot;홈 페이지-영웅 mbox를 대상으로 하는 &#39;제어&#39;와 &#39;변형&#39;의 두 가지 경험이 있는 &#39;홈 페이지 영웅 이미지 테스트&#39;라는 A/B 테스트를 만듭니다.&quot; |
+| **오퍼 만들기** | &quot;HTML 오퍼 &#39;여름 세일 배너&#39;를 &#39;모든 여름 상품 20% 할인&#39; 홍보 배너와 함께 만듭니다.&quot; |
+| **대상자 작성** | &quot;CA에서 모바일 사용자를 타깃팅하는 &#39;캘리포니아 출신 모바일 방문자&#39;라는 대상을 만듭니다.&quot; |
 | **XT 활동 만들기** | &quot;다른 지역의 방문자에게 다른 영웅 배너를 표시하는 &#39;지역 Personalization&#39;라는 경험 타깃팅 활동을 만듭니다.&quot; |
 | **활동 예약** | &quot;활동 12345 일정을 6월 1일에 시작하여 6월 30일에 끝나도록 업데이트하십시오.&quot; |
 | **활성화 또는 일시 중지** | &quot;활동 12345 활성화&quot; 또는 &quot;홈 페이지 히어로 테스트 일시 중지&quot; |
-| **트래픽 분할 업데이트** | &quot;활동 변수에 대한 트래픽 분할12345 70% 제어 및 30% 변형 A로 변경합니다.&quot; |
-| **변형 추가** | &quot;오퍼 활동을 사용하여 A/B 활동에 &#39;휴일 테마&#39;라12345 새 변형을 67890.&quot; |
+| **트래픽 분할 업데이트** | &quot;활동 변수에 대한 트래픽 분할12345 제어 70% 및 변형 A 30%로 변경합니다.&quot; |
+| **변형 추가** | &quot;오퍼 테마를 사용하여 A/B 활동에 &#39;휴일 테마&#39;라12345 새 변형을 67890.&quot; |
+
+<!-- | **Recommendations review** | "List all Recommendations criteria configured in this account and summarize the algorithm types in use." | -->
 
 ## 사용 사례 연습 {#mcp-use-case-walkthroughs}
 
-다음 연습에서는 [!DNL Adobe Target] MCP 서버에서 자연어 프롬프트를 사용하여 일반적인 작업을 완료하는 방법을 보여 줍니다.
+각 연습에서는 공통 작업과 AI 도우미가 작업을 완료하는 데 사용하는 도구를 묻는 메시지를 표시합니다.
 
 +++A/B 테스트 만들기
 
 **프롬프트:**
 &quot;현재 영웅을 보여주는 &#39;제어&#39;와 새로운 여름 테마 영웅 이미지를 보여주는 &#39;변형&#39;의 두 가지 경험으로 &#39;홈 페이지 영웅 이미지 테스트&#39;라는 A/B 테스트를 만듭니다. 홈 페이지 mbox를 타깃팅합니다.&quot;
 
-AI 도우미는 `create_ab_activity` 도구를 사용하여 설명한 구성으로 활동을 만듭니다. 이 도구는 새 활동 ID와 생성된 경험에 대한 확인을 반환합니다.
+AI 도우미는 `create_ab_activity` 도구를 사용하여 설명된 구성으로 활동을 만듭니다. 이 도구는 새 활동의 ID와 생성된 경험에 대한 확인을 반환합니다.
 
 +++
 
@@ -87,7 +94,7 @@ AI 도우미는 `create_ab_activity` 도구를 사용하여 설명한 구성으�
 **프롬프트:**
 &quot;지난 30일 동안의 내 &#39;체크아웃 흐름 최적화&#39; 활동에 대한 성능 지표를 보여 줍니다.&quot;
 
-AI 도우미는 `get_ab_performance_report` 또는 `get_xt_performance_report`(활동 유형에 따라 다름)을 사용하여 지정된 기간의 전환율, 방문자 수 및 기타 지표를 검색합니다.
+AI 도우미는 활동 유형에 따라 `get_ab_performance_report` 또는 `get_xt_performance_report`을(를) 사용하여 지정된 기간의 전환율, 방문자 수 및 기타 지표를 검색합니다.
 
 +++
 
@@ -96,16 +103,16 @@ AI 도우미는 `get_ab_performance_report` 또는 `get_xt_performance_report`(�
 **프롬프트:**
 &quot;HTML 오퍼 &#39;여름 세일 배너&#39;를 &#39;모든 여름 상품 20% 할인&#39;이라는 홍보 배너와 함께 만듭니다.&quot;
 
-AI 도우미는 `create_target_offer` 도구를 사용하여 지정된 HTML 콘텐츠로 오퍼를 만들고 새 오퍼 ID로 확인을 반환합니다.
+AI 도우미는 `create_target_offer` 도구를 사용하여 지정된 HTML 콘텐츠로 오퍼를 만들고 새 오퍼의 ID로 확인을 반환합니다.
 
 +++
 
-+++대상자 만들기
++++대상자 작성
 
 **프롬프트:**
 &quot;캘리포니아에 위치한 모바일 디바이스의 사용자를 타겟팅하는 &#39;캘리포니아 출신 모바일 방문자&#39;라는 대상을 만듭니다.&quot;
 
-AI 도우미는 설명에서 파생된 적절한 타깃팅 규칙과 함께 `create_target_audience` 도구를 사용합니다.
+AI 도우미는 설명에서 파생된 타깃팅 규칙과 함께 `create_target_audience` 도구를 사용합니다.
 
 +++
 
@@ -123,7 +130,7 @@ AI 도우미는 `preview_activity` 도구를 사용하여 대상 타깃팅을 �
 **프롬프트:**
 &quot;다른 지역의 방문자에게 다른 영웅 배너를 표시하는 &#39;지역 Personalization&#39;라는 경험 타깃팅 활동을 만듭니다.&quot;
 
-AI 도우미는 `create_xt_activity`을(를) 사용하여 설명한 지역에 따라 대상 기반 경험 매핑으로 활동을 만듭니다.
+AI 도우미는 `create_xt_activity`을(를) 사용하여 설명된 영역을 따르는 대상 기반 경험 매핑으로 활동을 빌드합니다.
 
 +++
 

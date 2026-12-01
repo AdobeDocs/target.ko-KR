@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '321'
 ht-degree: 4%
@@ -43,7 +43,7 @@ ht-degree: 4%
 1. **[!UICONTROL 오퍼]** > **[!UICONTROL 코드 오퍼]**&#x200B;를 클릭합니다.
 1. **[!UICONTROL 폴더 만들기]**&#x200B;를 클릭합니다.
 
-![오퍼 페이지](assets/offers-1.png)
+   ![오퍼 페이지](assets/offers-1.png)
 
 1. 폴더를 설명하는 이름을 입력합니다.
 1. (조건부) 계정이 [Target Premium](/help/main/c-intro/intro.md#premium)이고 [작업 영역](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)을 사용하는 경우 폴더의 작업 영역을 선택하십시오.
