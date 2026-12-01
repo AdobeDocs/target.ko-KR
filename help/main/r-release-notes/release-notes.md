@@ -29,23 +29,23 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 32d9f9b0ebb37f558bce5ea327eba5c7388cfd20
+source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
 workflow-type: tm+mt
-source-wordcount: '689'
+source-wordcount: '673'
 ht-degree: 24%
 ---
 # [!DNL Target] 릴리스 정보 (현재)
 
 [!DNL Adobe Target]의 최신 기능, 개선 사항 및 수정 사항을 살펴보십시오. 이러한 릴리스 노트는 해당되는 경우 [!DNL Target]개의 API, SDK, [!DNL Adobe Experience Platform Web SDK], at.js 및 기타 플랫폼 구성 요소에 대한 업데이트도 다룹니다.
 
-[!BADGE 새로 만들기]{type=Positive}은(는) 새 기능 또는 향상된 기능을 표시합니다. TGT-12345과 같은 문제 번호는 내부 [!DNL Adobe]용입니다.
+TGT-12345과 같은 문제 번호는 내부 [!DNL Adobe]용입니다.
 
 ## [!DNL Target Standard/Premium] 26.11.1(2026년 11월 12일)
 
 <table>
 <thead>
 <tr>
-<th>[!BADGE 새 항목]{type=Positive} <strong>동료가 활동 목록에 추가됨</strong><br/></th>
+<th><strong>활동 목록에 추가된 동료 시작 지점</strong><br/></th>
 </tr>
 </thead>
 <tbody>
@@ -65,14 +65,14 @@ ht-degree: 24%
 <table>
 <thead>
 <tr>
-<th>[!BADGE New]{type=Positive} <strong>Safari 지원이 Adobe Target에 추가됨</strong><br/></th>
+<th><strong>Adobe Target에 추가된 Safari 지원</strong><br/></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>
 <!-- Image placeholder: add a screenshot or GIF of the Safari overlay in the VEC here, for example <p><img src="assets/do-not-localize/safari-support.gif"></p> -->
-<p>[!DNL Target] 은(는) 이제 [!DNL Safari] 브라우저에서 지원됩니다. 시각적 경험 작성기 및 [!DNL Enhanced Experience Composer]은(는) [!DNL Safari]에서 지원되지 않습니다. 따라서 이제 [!DNL VEC]에 오버레이가 표시되어 사용자에게 편집기를 사용하려면 [!DNL Chrome] (으)로 전환해야 함을 알립니다.</p>
+<p>[!DNL Target] 은(는) 이제 [!DNL Safari] 브라우저에서 지원됩니다. 시각적 경험 작성기 및 [!DNL Enhanced Experience Composer]은(는) [!DNL Safari]에서 지원되지 않습니다. 따라서 이제 [!DNL VEC]에 오버레이가 표시되어 사용자에게 편집기를 사용하려면 [!DNL Chrome](으)로 전환해야 함을 알립니다.</p>
 <p>자세한 내용은 <a href="../c-experiences/c-visual-experience-composer/visual-experience-composer.md#browser-requirements">브라우저 요구 사항</a>을 참조하세요.</p>
 <p>문제 참조: TGT-55853</p>
 </td>
@@ -80,7 +80,7 @@ ht-degree: 24%
 </tbody>
 </table>
 
-| 영역 | 변수 이름이 아니라, 필터링된 보고서의 머리글로 잘못 표시하는 | 문제 |
+| 영역 | 변경 | 문제 |
 |---|---|---|
 | [!UICONTROL 활동] | **활동 개요에 잘못된 목표 설정이 표시됨**<br>&#x200B;활동의 **[!UICONTROL 개요]** 페이지에 표시된 목표 설정이 올바르지 않은 문제가 해결되었습니다. 예를 들어 실제 목표 구성이 올바르지만 `https://`이(가) 페이지 URL에 추가되고 **[!UICONTROL URL 포함]** 조건이 표시되지 않습니다. | TGT-56326 |
 | [!UICONTROL 추천] | **실시간 활동에서 프로모션이 업데이트된 후 표시되는 백업 권장 사항**<br>&#x200B;실시간 [!DNL Recommendations] 활동에서 프로모션을 편집하면 [!DNL Target]에서 정의에 변경된 사항이 없음에도 불구하고 새 프로모션 및 권장 사항 단위를 만드는 문제가 해결되었습니다. | TGT-56369 |
@@ -88,7 +88,7 @@ ht-degree: 24%
 
 ## [!DNL Target Standard/Premium] 26.10.1(2026년 10월 13일)
 
-| 영역 | 변수 이름이 아니라, 필터링된 보고서의 머리글로 잘못 표시하는 | 문제 |
+| 영역 | 변경 | 문제 |
 |---|---|---|
 | [!UICONTROL Analytics for Target] | **A4T 보고에 &quot;문제가 발생했습니다&quot; 오류가 발생하여 실패했습니다.**<br>&#x200B;새로 추가된 보고서 세트를 사용하는 [!DNL A4T] 활동에서 결과가 아닌 [!DNL Target] 보고서에 &quot;문제가 발생했습니다&quot; 오류가 표시되는 문제가 해결되었습니다. **[!UICONTROL 분석에서 보기]**&#x200B;를 클릭하면 [!DNL Analytics for Target] 분류 정보가 누락된 &quot;호환되지 않는 보고서 세트&quot; 메시지도 표시됩니다. | TGT-56389 |
 | [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC) | **mbox를 통해 전달된 [!DNL Experience Fragments]의 오퍼 이름 대신 원시 HTML이 표시됨**<br>[!DNL Experience Fragment]이(가) mbox를 통해 전달된 경우 **[!UICONTROL 수정]** 패널에 오퍼 이름 대신 원시 HTML/코드가 표시되는 문제가 해결되었습니다. | TGT-56241 |
