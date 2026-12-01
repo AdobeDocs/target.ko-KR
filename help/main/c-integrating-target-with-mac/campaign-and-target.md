@@ -84,6 +84,6 @@ ht-degree: 34%
 
 ## 비디오: [!DNL Target]과(와) [!DNL Campaign] 통합
 
->[!VIDEO](https://video.tv.adobe.com/v/35149)
+>[!VIDEO](https://video.tv.adobe.com/v/3508011?captions=kor)
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-campaign-and-target.md}}
