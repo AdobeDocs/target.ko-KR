@@ -1,7 +1,7 @@
 ---
 keywords: Faq,자주 묻는 질문,Analytics For Target,세그먼트,A4T,보고서 공유
-description: '[!DNL Target]용 Analytics(A4T)를 사용할 때 지표, 대상 및 보고서 공유에 대한 FAQ를 찾으십시오. A4T를 사용하면 Adobe [!DNL Target] 활동에 대한 Analytics 보고를 사용할 수 있습니다.'
-title: A4T에서 지표, 대상 및 보고서를 공유하는 FAQ는 어디에서 찾을 수 있습니까?
+description: '[!DNL Target]용 Analytics(A4T)를 사용할 때 지표, 대상 및 보고서 공유에 대한 FAQ를 찾으십시오. A4T를 통해 [!DNL Target]개 활동에 대한 Analytics 보고를 사용할 수 있습니다.'
+title: 지표, 대상 및 보고서 공유 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User, Admin
 level: Intermediate
@@ -24,29 +24,33 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
-source-wordcount: '250'
-ht-degree: 65%
+source-wordcount: '249'
+ht-degree: 8%
 ---
-# 지표, 대상자 및 보고서 공유 - A4T FAQ
+# 지표, 대상 및 보고서 공유 - A4T FAQ {#a4t-faq-sharing-metrics-audiences-reports}
 
-이 주제에서는 Analytics를 Target(A4T)의 보고 소스로 사용할 때의 지표, 대상자 및 보고서 공유와 관련하여 자주 묻는 질문에 대한 답변을 제공합니다.
+>[!BEGINSHADEBOX]
 
-## 사용자를 위해 보고서를 어떻게 조정할 수 있습니까? {#section_24176388591A488C86F972213CD6A123}
+**이 페이지에서:** [!DNL Analytics]이(가) [!DNL Target]의 보고 소스로 사용될 때 지표, 대상 및 보고서 공유에 대해 자주 묻는 질문에 대한 답변을 알아보세요(A4T).
 
-+++답변
-사용자가 테스트 결과를 보다 쉽게 확인할 수 있도록 여러 사용자 그룹을 위해 테스트 보기를 만들어야 하는 경우가 있습니다. Analytics에서는 지표, 날짜 범위, 세그먼트 및 기타 데이터를 포함하여 현재 보고서 보기를 저장하는 책갈피를 만들 수 있습니다.
+>[!ENDSHADEBOX]
+
+이 페이지에서는 [!DNL Adobe Analytics]이(가) [!DNL Adobe Target]의 보고 소스로 사용될 때 지표, 대상 및 보고서를 공유하는 것과 관련하여 자주 묻는 질문에 대한 답변을 제공합니다(A4T).
+
++++ 다양한 사용자 그룹에 대한 보고서 조정
+
+테스트 보기는 사용자가 테스트 결과를 보다 쉽게 볼 수 있도록 여러 사용자 그룹에 대해 만들어지는 경우가 많습니다. [!DNL Analytics]에서 책갈피를 만들어 지표, 날짜 범위, 세그먼트 및 기타 데이터를 포함한 현재 보고서 보기를 저장할 수 있습니다.
 
 자세한 내용은 [책갈피 관리자](https://experienceleague.adobe.com/docs/analytics/analyze/reports-analytics/bookmarks.html?lang=ko)를 참조하십시오.
 
 +++
 
-## 최적화 팀에서 지표 및 세그먼트를 공유하고 있는지 어떻게 확인할 수 있습니까? {#section_38BCA134A2F64C21B670CBD4491B7099}
++++ 최적화 팀과 지표 및 세그먼트 공유
 
-+++답변
-테스트에 특수 지표 및 세그먼트를 사용하는 경우 최적화 팀을 위한 사용자 그룹을 만드는 것이 좋습니다. 이러한 지표 및 세그먼트를 개별 구성원이 사용하는 것보다 그룹에서 공유하여 모든 구성원이 세그먼트 및 지표에 대한 액세스 권한을 가지도록 해야 합니다. 관리자만 그룹과 공유할 수 있습니다.
+특수 지표 및 세그먼트를 테스트와 함께 사용할 경우 최적화 팀을 위한 사용자 그룹 생성을 고려해 보십시오. 개별 멤버 대신 해당 지표와 세그먼트를 그룹과 공유하여 모든 멤버가 세그먼트 및 지표에 액세스할 수 있도록 합니다. 관리자만 그룹과 공유할 수 있습니다.
 
-[세그먼트 공유](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=ko) 및 [계산된 지표 공유](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=ko)를 참조하십시오.
+자세한 내용은 [세그먼트 공유](https://experienceleague.adobe.com/docs/analytics/components/segmentation/segmentation-workflow/t-seg-share.html?lang=ko) 및 [계산된 지표 공유](https://experienceleague.adobe.com/docs/analytics/components/calculated-metrics/calcmetric-workflow/cm-sharing.html?lang=ko)를 참조하십시오.
 
 +++

@@ -3,6 +3,8 @@ keywords: 시각적 경험 작성기;vec;wysiwyg
 description: Adobe Target에서 시각적 경험 작성기(VEC) 사용의 기본 사항에 대해 알아봅니다. VEC는 개인화된 경험을 쉽게 만들 수 있는 WYSIWYG 편집기입니다.
 title: 시각적 경험 작성기(VEC)를 사용하려면 어떻게 해야 합니까?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: 51650f2a-1f24-40c7-8692-77f55656b4f6
 TQID: 'https://experienceleague.adobe.com/X4nfYuOtD3TVusnVIIEZhXwUdCZ-dMvbZeJlrkmI9Hs'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -114,3 +116,5 @@ VEC에서 페이지 로드를 취소하면 페이지 로드가 완료될 때까�
 페이지 로드를 중지하려면 페이지를 로드하는 동안 **[!UICONTROL 로드 취소]**&#x200B;를 클릭합니다. 다시 로드되지 않는 한 현재 편집 세션 중에 이 활동에 대해 페이지가 언로드된 상태로 유지됩니다.
 
 현재 활동에서 환경 관리를 다시 시작하거나 새로운 수정 사항을 추가하려면 **[!UICONTROL 다시 로드]**&#x200B;를 클릭하세요.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-visual-experience-composer.md}}

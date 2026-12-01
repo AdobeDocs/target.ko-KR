@@ -4,6 +4,8 @@ description: '[!DNL Adobe Target]에서 수집하고 사용하여 해당 머신 
 title: 머신 러닝 알고리즘을 구축하기 위해 수집되는 데이터는 무엇입니까?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Automated Personalization
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 7114a6d6-4779-471e-9b91-646aa49e102a
 TQID: 'https://experienceleague.adobe.com/eXEeFKovZmtYqcIe0dNda7f0J-nWgfW5mB1Mxv9Zp6U'
 product_v2:
@@ -32,7 +34,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: ddd4fa83540294ee229b87f041bc2245ba9a3464
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2038'
 ht-degree: 48%
@@ -156,3 +158,5 @@ ht-degree: 48%
 | 방문자 프로필 - 활동에 대한 총 방문 횟수 | 특정 활동에 대한 방문 횟수를 지정합니다. 이전 방문이 없는 경우 0을 반환합니다. | 더블(정수 양수만) 1, 2, 3 등. | SES_PREVIOUS_VISIT_COUNT |
 | 방문자 프로필 - 전환이 있는 활동에 대한 총 방문 횟수 | 방문 중에 전환이 하나 이상 있었던 경우 특정 활동에 대한 방문/세션 횟수를 지정합니다. | 이중 | SES_CUMULATIVE_SUCCESS |
 | 방문자 프로필 - 전환이 없는 활동에 대한 방문 횟수 | 전환이 없는 특정 활동에 대한 방문/세션 횟수입니다. 이 값은 전환 후 0으로 재설정되거나, 전환이 발생하지 않는 경우 -1로 재설정됩니다. | 더블(정수 양수만) 1, 2, 3 등. | SES_SUCCESS_RECENCY |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-data.md}}

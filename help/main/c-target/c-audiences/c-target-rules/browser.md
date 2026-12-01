@@ -1,8 +1,10 @@
 ---
 keywords: 브라우저 선택 사항;유형;브라우저 유형;브라우저 언어;언어;버전;브라우저 버전
-description: 페이지를 방문할 때 특정 브라우저나 특정 브라우저 옵션을 사용하는 사용자를 타깃팅하기 위해  [!DNL Adobe Target] 에서 대상을 만드는 방법에 대해 알아봅니다.
+description: '[!DNL Adobe Target]에서 페이지를 방문할 때 특정 브라우저나 특정 브라우저 옵션을 사용하는 타겟 사용자에 대한 대상을 만드는 방법을 알아봅니다.'
 title: 브라우저 유형에 따라 방문자를 타깃팅할 수 있습니까?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 8420bbe3-b58a-4ddb-89bb-0265dab6b5fc
 TQID: https://experienceleague.adobe.com/D7cLw1OVT61u8SgkjpzEvWylcX1uz14Ia4rf8jAJyXs
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1116
+source-wordcount: '1117'
 ht-degree: 35%
-
 ---
-
 # [!UICONTROL 브라우저]
 
 페이지를 방문할 때 특정 브라우저나 특정 브라우저 선택 사항을 사용하는 사용자를 타깃팅할 수 있습니다.
@@ -48,28 +48,28 @@ ht-degree: 35%
 
 * **사전에 만들어진 대상:**&#x200B;특정 브라우저를 사용하여 사이트를 방문하는 방문자만 타깃팅하려는 경우 사전에 만들어진 대상을 사용하십시오. 예를 들어 [!DNL Chrome] 확장을 제공하는 경우 [!DNL Chrome]명의 사용자만 대상으로 합니다.
 
-   1. 활동을 설정할 때 드롭다운 목록에서 브라우저를 선택합니다.
+  1. 활동을 설정할 때 드롭다운 목록에서 브라우저를 선택합니다.
 
-      이 선택 사항은 활동을 지정된 브라우저를 사용하는 방문자에게만 타깃팅합니다.
+     이 선택 사항은 활동을 지정된 브라우저를 사용하는 방문자에게만 타깃팅합니다.
 
-      ![Chrome 사용자 타깃팅](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
+     ![Chrome 사용자 타깃팅](/help/main/c-target/c-audiences/c-target-rules/assets/target-chrome.png)
 
 * **사용자 지정된 브라우저 대상 규칙:** 사용자 지정된 대상을 사용하면 여러 브라우저를 대상으로 하거나 특정 브라우저, 브라우저 버전 또는 브라우저 언어에 대한 규칙 또는 제외를 설정할 수 있습니다. 이 기능은 브라우저 속성을 기반으로 활동을 타깃팅할 때 상당한 유연성을 제공합니다.
 
-   1. [!DNL Target] 인터페이스에서 **[!UICONTROL 대상]** > **[!UICONTROL 대상 만들기]**&#x200B;를 클릭합니다.
-   1. 대상자의 이름을 지정하고 선택적 설명을 추가합니다.
-   1. **[!UICONTROL 브라우저]**&#x200B;를 대상 빌더로 끌어서 놓습니다.
+  1. [!DNL Target] 인터페이스에서 **[!UICONTROL 대상]** > **[!UICONTROL 대상 만들기]**&#x200B;를 클릭합니다.
+  1. 대상자의 이름을 지정하고 선택적 설명을 추가합니다.
+  1. **[!UICONTROL 브라우저]**&#x200B;를 대상 빌더로 끌어서 놓습니다.
 
-      ![규칙 > 브라우저](assets/target_browser.png)
+     ![규칙 > 브라우저](assets/target_browser.png)
 
-   1. **[!UICONTROL 선택]**&#x200B;을 클릭한 후, 다음 선택 사항 중 하나를 선택합니다.
+  1. **[!UICONTROL 선택]**&#x200B;을 클릭한 후, 다음 선택 사항 중 하나를 선택합니다.
 
-      * **유형:** 특정 브라우저를 타깃팅하거나 제외합니다. [유형](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56)을 참조하십시오.
-      * **언어:** 특정 언어를 사용하도록 설정된 특정 브라우저를 타깃팅하거나 제외합니다. [언어](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1)를 참조하십시오.
-      * **버전:** 특정 브라우저 버전을 타깃팅하거나 제외합니다. [버전](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF)을 참조하십시오.
+     * **유형:** 특정 브라우저를 타깃팅하거나 제외합니다. [유형](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_6ADC758F23F145B3A310151546D83D56)을 참조하십시오.
+     * **언어:** 특정 언어를 사용하도록 설정된 특정 브라우저를 타깃팅하거나 제외합니다. [언어](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_7520D1AA464A45A6843EABE2D2B431A1)를 참조하십시오.
+     * **버전:** 특정 브라우저 버전을 타깃팅하거나 제외합니다. [버전](/help/main/c-target/c-audiences/c-target-rules/browser.md#section_37CC8CE45DA04E8682AE6388321BA6EF)을 참조하십시오.
 
-   1. (선택 사항) 대상에 대한 추가 규칙을 설정합니다.
-   1. **[!UICONTROL 완료를 클릭합니다]**.
+  1. (선택 사항) 대상에 대한 추가 규칙을 설정합니다.
+  1. **[!UICONTROL 완료를 클릭합니다]**.
 
   다음 예제는 버전 91 또는 92에서 [!DNL Microsoft Edge]명의 사용자를 포함하는 대상을 보여줍니다.
 
@@ -230,3 +230,5 @@ JavaScript 대상은 [!DNL Target Classic] UI에서 더 이상 사용되지 않�
   포함:
 
   `profile.mobile.deviceVendor != "Apple" || !profile.mobile.isTablet`
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-browser.md}}

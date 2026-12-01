@@ -1,8 +1,10 @@
 ---
 keywords: 타깃팅;트래픽 소스;트래픽 소스 타깃팅;검색 엔진 타깃팅;검색 엔진;랜딩 페이지;랜딩 페이지 타깃팅;참조 랜딩 페이지
-description: Adobe [!DNL Target] 에서 사이트를 안내하는 검색 엔진 또는 랜딩 페이지에 따라 방문자를 타깃팅하는 대상을 만드는 방법을 알아봅니다.
+description: Adobe [!DNL Target]에서 사이트를 안내하는 검색 엔진 또는 랜딩 페이지에 따라 방문자를 타깃팅할 대상을 만드는 방법을 알아봅니다.
 title: 검색 엔진 또는 참조 사이트를 기반으로 방문자를 타깃팅할 수 있습니까?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 61902d29-36ea-4d9a-8650-f6f6690a545b
 TQID: https://experienceleague.adobe.com/rRGb2gG1f43Y3lapuZlQMdVYx7cc-fe1IMCjLS2km5I
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 267
+source-wordcount: '268'
 ht-degree: 51%
-
 ---
-
 # 트래픽 소스
 
 사이트를 참조하는 검색 엔진 또는 랜딩 페이지에 따라 방문자를 타깃팅할 대상을 [!DNL Adobe Target]에서 만듭니다.
@@ -61,3 +61,5 @@ ht-degree: 51%
 * 대상 카테고리 정의
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-traffic-sources.md}}

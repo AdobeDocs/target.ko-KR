@@ -3,6 +3,8 @@ keywords: A/B 만들기;A/B 테스트;A/B 활동;새 a/b 활동;a/b 만들기
 description: '[!UICONTROL 시각적 경험 작성기] (VEC)를 사용하여 [!DNL Target]이 활성화된 페이지에서 직접 A/B 테스트 활동을 만듭니다.'
 title: A/B 테스트를 만들려면 어떻게 해야 합니까?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 76002873-0b7c-44a8-8e89-8ad28b63eccb
 TQID: 'https://experienceleague.adobe.com/3oJeJ1q8KeFLZhUJseG6hOe6xJqH4CKILIUglcL7E3M'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 10%
@@ -168,3 +170,5 @@ ht-degree: 10%
 1. **[!UICONTROL 저장 및 닫기]** 또는 **[!UICONTROL 저장]**&#x200B;을 클릭합니다.
 
 활동을 만든 후 **[!UICONTROL 개요]** 탭에는 활동의 다이어그램을 포함하여 활동에 대한 정보가 표시됩니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-test-create-ab.md}}

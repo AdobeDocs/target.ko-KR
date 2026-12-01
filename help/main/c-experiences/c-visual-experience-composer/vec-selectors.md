@@ -3,6 +3,8 @@ keywords: 경험 타깃팅;랜딩 페이지 테스트
 description: 요소 선택기는 하나 이상의 요소를 식별할 수 있는 CSS 표현식입니다. Adobe [!DNL Target] VEC(시각적 경험 작성기)에서 요소 선택기를 사용하는 방법을 알아봅니다.
 title: VEC(시각적 경험 작성기)에서 요소 선택기를 사용할 수 있습니까?
 feature: Visual Experience Composer (VEC)
+role: Admin, Developer
+level: Experienced
 exl-id: f4ddb30a-f599-4fe5-861c-2deeeb9a70dd
 TQID: 'https://experienceleague.adobe.com/sqvUyLFddt7HPHH62jwpOZmwTIMSg-hyLIUr8w-x7vg'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '478'
 ht-degree: 4%
@@ -113,3 +115,5 @@ CSS 선택기를 사용할 시점과 고유한 ID를 사용할 시점에 대해�
 * CSS 선택기는 DOM에서 요소를 고유하게 식별하는 한 사용할 수 있습니다.
 * 위의 접근 방식은 [!DNL Target]에서 사용하는 방식입니다. [!DNL Target]은(는) 이 접근 방식을 의무화하지 않습니다. 요소를 고유하게 식별하는 한 모든 선택기를 추가할 수 있습니다.
 * 선택기에서 모든 속성을 사용할 수 있습니다. 이 문서에서는 클래스 이름만 예로 사용합니다.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-selectors.md}}

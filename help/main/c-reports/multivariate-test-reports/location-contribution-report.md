@@ -3,6 +3,8 @@ keywords: mvt;다변량 테스트;위치 기여도 보고서
 description: 각 요소 및 각 오퍼의 성과를 보여 주는 Adobe [!DNL Target] [!UICONTROL 경험 타깃팅] 활동에 대한 위치 기여도 보고서를 사용하는 방법에 대해 알아봅니다.
 title: '[!UICONTROL 다변량 테스트] 활동에 대해 [!UICONTROL 위치 기여도] 보고서를 사용하려면 어떻게 해야 합니까?'
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 2fb7d2b3-d981-44fd-9bb2-021903605a09
 TQID: 'https://experienceleague.adobe.com/oS9GtjO8wG2bcAWQWj3IWtwAgtfGHnHMYwPd-8u0zjc'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '285'
 ht-degree: 35%
@@ -48,3 +50,5 @@ ht-degree: 35%
 이 비디오에서는 안내가 있는 [!DNL Target] 3단계 워크플로우를 사용하여 다변량 테스트를 만드는 방법을 보여 줍니다. 위치 기여도 보고서는 8:45부터 설명됩니다.
 
 >[!VIDEO](https://video.tv.adobe.com/v/30528?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-multivariate-test-reports-location-contribution-report.md}}

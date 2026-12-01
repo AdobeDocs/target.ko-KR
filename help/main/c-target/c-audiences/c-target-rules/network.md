@@ -1,8 +1,10 @@
 ---
 keywords: 타깃팅;네트워크;타겟 네트워크;isp;도메인 이름;연결 속도;타겟 isp;타겟 도메인 이름;타겟 연결 속도
-description: 네트워크 세부 정보를 기반으로  [!DNL Adobe Target] 에서 대상자를 만드는 방법을 알아봅니다.
+description: 네트워크 세부 정보를 기반으로 하여 [!DNL Adobe Target]에서 대상자를 만드는 방법을 알아봅니다.
 title: 네트워크 옵션에 따라 방문자를 타깃팅할 수 있습니까?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 0a479d6d-ca17-43b8-9a42-8e68f31d4d54
 TQID: https://experienceleague.adobe.com/x6w2aeBu4enUJGJOFRIMidl2RaXRf-ZEwUErbB95yrY
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 69%
-
 ---
-
 # 네트워크
 
 ISP, 도메인 이름 및 연결 속도 등 네트워크 세부 사항을 기준으로 [!DNL Adobe Target]에서 대상을 만들 수 있습니다.
@@ -76,3 +76,5 @@ ISP, 도메인 이름 및 연결 속도 등 네트워크 세부 사항을 기준
 * 대상 카테고리 정의
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-network.md}}

@@ -3,6 +3,8 @@ keywords: 프로필 스크립트;프로필 스크립트 속성;프로필 스크�
 description: 방문자의 프로필에 저장되어 Adobe [!DNL Target] 활동에서 사용할 수 있는 정보를 제공하는 방문자별 특성에 대해 알아봅니다.
 title: 프로필 속성이란?
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: 6c689629-bbd3-461e-9a68-5b16d4eb4250
 TQID: https://experienceleague.adobe.com/jW4BCxf12N2GRN4ZsxNR1xBd0upkEc-FjuTEQ4KvKis
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '2523'
 ht-degree: 86%
@@ -302,3 +304,5 @@ else if (mbox.param("adobeQA"))
 * 프로필 스크립트 활성화 및 비활성화
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507912?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-profile-parameters.md}}

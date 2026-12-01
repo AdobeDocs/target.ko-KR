@@ -3,6 +3,8 @@ keywords: 시작 키트;대상 환영 키트;소개;소개;시작
 description: Adobe Target을 자세히 살펴보십시오. 사용 가능한 활동, 채널, 구현, 통합 등에 대해 알아보십시오.
 title: Target에 대한 높은 수준의 소개는 어디에서 찾을 수 있습니까?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 19238d4c-b7e1-418d-96e5-c46a3769f7bf
 TQID: 'https://experienceleague.adobe.com/nPXW07lMjkfeUeuElqoTVYd7-JG7N7uVVZ-m9cOKE8w'
 product_v2:
@@ -49,7 +51,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
 source-wordcount: '2620'
 ht-degree: 72%
@@ -138,7 +140,7 @@ ht-degree: 72%
 
 | 통합 | 세부 사항 |
 | --- | --- |
-| Adobe Experience Cloud | [!DNL Target] 은 다른 [!DNL Adobe Experience Cloud] 솔루션과 함께 임베드된 기능을 통해 규모에 맞게 경험을 개인화할 수 있습니다. . [!DNL Target] 의 강력한 기능을 [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md), [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md), [Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md), [Adobe Audience Manager(AAM)](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) 및 [Adobe Experience Manager(AEM)](/help/main/c-experiences/c-manage-content/aem-experience-fragments.md) 와 함께 활용하십시오. |
+| Adobe Experience Cloud | [!DNL Target] 은 다른 [!DNL Adobe Experience Cloud] 솔루션과 함께 임베드된 기능을 통해 규모에 맞게 경험을 개인화할 수 있습니다. . [!DNL Target] 의 강력한 기능을 [Adobe Analytics](/help/main/c-integrating-target-with-mac/a4t/a4t.md), [Experience Cloud Audiences](/help/main/c-integrating-target-with-mac/mmp.md), [Adobe Campaign](/help/main/c-integrating-target-with-mac/campaign-and-target.md), [Adobe Audience Manager(AAM)](/help/main/c-integrating-target-with-mac/audience-manager-target-integration.md) 및 [Adobe Experience Manager(AEM)](/help/main/c-integrating-target-with-mac/aem/aem-experience-and-content-fragments.md) 와 함께 활용하십시오. |
 | Target API(Premium) | [!UICONTROL Target]은(는) Adobe Target을 퍼스트, 세컨드 및 서드파티 시스템과 통합하는 데 사용할 수 있는 API를 40개 이상 제공합니다. [자세히 알아보기](/help/main/api/api-overview.md) |
 
 ## 다음 사항에 주의하십시오.
@@ -165,3 +167,5 @@ ht-degree: 72%
 * 무언가가 작동하거나 작동하지 않는 이유를 알고 있다고 가정합니다. 무언가를 테스트할 필요가 없다고 가정합니다. 예를 들어 우리는 항상 기본적으로 호텔 객실을 최고 가격에서 최저 가격 순으로 나열합니다.
 * 가정에 따라 행동하고 있습니까? 테스트할 필요가 없습니다. 분석을 확인했습니다. (네, 하지만 분석 결과 드러난 것보다 더 많은 내용이 있을 수 있습니다.)
 * 아니면 최적화 마인드를 가지고 계십니까? 우리는 모든 것을 테스트합니다.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-2.md}}

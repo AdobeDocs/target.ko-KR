@@ -4,6 +4,8 @@ description: Automated Personalization(AP) 및 자동 타겟(AT) 활동용 전�
 title: Personalization 인사이트 보고서는 어떻게 사용합니까?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Reports
+role: User
+level: Intermediate
 exl-id: 89295d95-f179-4277-ae63-453350e1bba8
 TQID: 'https://experienceleague.adobe.com/qDaIhyfV-m3oHJArqg8TKMAe-k5QwjEUjGzhZrPSTEI'
 product_v2:
@@ -30,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1027'
 ht-degree: 27%
@@ -126,3 +128,5 @@ AP 또는 자동 Target 모델에 사용되는 [!UICONTROL 개인화 인사이�
 * 1부: [AI 기반 Personalization의 마법에서 미스터리 제거](https://theblog.adobe.com/taking-mystery-magic-ai-driven-personalization-part-1/)
 * 2부: [Adobe Target의 Personalization에서 AI의 장막 뒤에서 살펴보기](https://theblog.adobe.com/a-peek-behind-the-curtain-of-ai-for-personalization-in-adobe-target/)
 * 3부: [MAGIX — AI 기반 Personalization의 블랙박스 문제에 대한 솔루션](https://theblog.adobe.com/magix-the-solution-to-the-black-box-issue-of-ai-driven-personalization/)
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-personalization-insights-reports.md}}

@@ -3,6 +3,8 @@ keywords: Adobe Experience Platform Web SDK;aep web sdk;aep sdk;검색 엔진 �
 description: JavaScript 라이브러리(AEP Web SDK at.js), 서버 호출 사용 전략, 사용, Adobe 데이터 센터, SEO 테스트 및 봇에 대한 정보를 포함하여 [!DNL Adobe Target]의 작동 방식에 대해 알아봅니다.
 title: '[!DNL Target]은(는) 어떻게 작동합니까?'
 feature: Overview
+role: User, Developer
+level: Intermediate
 exl-id: 8a93e061-0be7-4ecc-b511-2210094547f2
 TQID: 'https://experienceleague.adobe.com/KZR3HivCPj0FVhB7fmt-WEjsniUsupTK1-52UqwtbKE'
 product_v2:
@@ -47,7 +49,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2289'
 ht-degree: 20%
@@ -290,3 +292,5 @@ Google은 테스트의 변형이 검색 결과 코드 조각 또는 페이지 �
 `client_side` 로깅을 사용할 때 알려진 봇 트래픽의 경우 [!DNL Target]이(가) 다음을 반환하지 않습니다.
 
 * `tnta payload`
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-how-target-works.md}}

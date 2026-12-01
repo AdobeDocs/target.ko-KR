@@ -3,6 +3,8 @@ keywords: 활동 설정;A/B 목표 및 설정;보고 설정;목표 지표;성공
 description: '[!UICONTROL 목표 및 설정] 페이지를 사용하여 A/B 활동 목표를 정의하는 방법을 알아봅니다.'
 title: '[!DNL Target] A/B 활동에서 목표와 설정을 지정하는 방법'
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: 6c970289-a897-46bc-a8d2-ba8c045abe12
 TQID: 'https://experienceleague.adobe.com/X3JDvfXDHM2rAOodEY5N9TVO-tBpz4vNDUvhOpC0XZ4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -227,3 +229,5 @@ A/B 활동에만 사용할 수 있는 [통계 방법](#section_statistical-metho
 ## 기타 메타데이터 {#section_2E8917BEFB954480A4206B9E9E917F80}
 
 **[!UICONTROL 목표 및 설정]** 페이지의 **[!UICONTROL 기타 메타데이터]** 섹션을 통해 귀하 또는 다른 팀원을 위해 유용한 활동에 대한 정보를 지정할 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-goals-and-settings.md}}

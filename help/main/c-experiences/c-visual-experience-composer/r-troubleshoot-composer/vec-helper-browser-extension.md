@@ -3,6 +3,8 @@ keywords: vec;시각적 경험 작성기; vec;iframe;확장 기능;브라우저
 description: '[!UICONTROL 시각적 경험 작성기] (VEC)에서 일부 웹 사이트가 안정적으로 열리지 않는 이유를 알아보십시오. VEC Helper 브라우저 확장 프로그램을 사용하면 VEC에서 웹 사이트를 안정적으로 로드할 수 있습니다.'
 title: '[!UICONTROL VEC(시각적 경험 작성기) Helper 확장 프로그램을 사용하려면 어떻게 해야 합니까?]'
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: 3f38db69-046d-42c9-8c09-eca11d404b12
 TQID: 'https://experienceleague.adobe.com/lqZGGWG1NVtKDzNGPq5k2bDPzxDfNWqPtJ-bYfLCr3Q'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -118,3 +120,5 @@ SW는 웹 페이지 자체, JS, CSS, IMG 및 AJAX 요청과 같은 정적 리소
   * 웹 사이트가 VEC에서 로드되지 않습니다. VEC Helper 브라우저 확장 프로그램 설치를 제안하는 메시지입니다.
   * at.js는 아직 웹 사이트에 구현되지 않았습니다. 메시지에 확장 설치를 제안합니다.
   * 확장이 활성화되고 로드를 켭니다. 이 메시지는 확장 프로그램이 at.js 라이브러리를 주입하거나, 필요한 경우 VEC에서 웹 사이트를 안정적으로 열 때 표시됩니다.
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-vec-helper-browser-extension.md}}

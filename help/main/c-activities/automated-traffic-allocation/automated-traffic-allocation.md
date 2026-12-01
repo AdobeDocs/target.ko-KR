@@ -3,6 +3,8 @@ keywords: 자동화된 트래픽 할당;타깃팅;증분 카운트 및 사용자
 description: 두 개 이상의 경험에서 승자를 식별하고 더 많은 트래픽을 승자에게 자동으로 재할당하는 [!DNL Adobe Target]의 [!UICONTROL 자동 할당] 활동을 사용하는 방법을 알아봅니다.
 title: '[!UICONTROL 자동 할당] 활동이란 무엇입니까?'
 feature: Auto-Allocate
+role: User
+level: Intermediate, Experienced
 exl-id: 2d1ddd71-2ca6-4f00-9d0c-eb25ede8fdb8
 TQID: 'https://experienceleague.adobe.com/V5ZS2vBGVilH0-4bacB4x7iQi8M6qroLe3R9LNMoVEc'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '3662'
 ht-degree: 15%
@@ -307,3 +309,5 @@ multi-armed bandit 접근 방식은 성과가 좋은 경험을 활용하는 동�
 * 수동 분할 또는 자동 트래픽 할당을 사용한 트래픽 할당
 
 >[!VIDEO](https://video.tv.adobe.com/v/30529?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-automated-traffic-allocation.md}}

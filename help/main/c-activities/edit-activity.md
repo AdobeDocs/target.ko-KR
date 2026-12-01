@@ -3,6 +3,8 @@ keywords: 활동;활동;활동 유형;활동 편집;편집;복사
 description: 기존 활동을 편집할 수 있는 다양한 방법에 대해 알아봅니다.
 title: 활동을 편집하려면 어떻게 해야 합니까?
 feature: Activities
+role: User
+level: Beginner
 exl-id: 5f2a930a-9950-430e-a898-50af1f917ec1
 TQID: 'https://experienceleague.adobe.com/joqYeCK6Zy6Xz27eRKodA4M1kfPMi-AJu84wNXsGgQA'
 product_v2:
@@ -16,7 +18,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '952'
 ht-degree: 14%
@@ -125,3 +127,5 @@ ht-degree: 14%
 * **[!UICONTROL 삭제]**
 
 [!DNL Recommendations] 활동은 직접 편집할 수 없습니다. 편집하려면 [!DNL Target Premium]을(를) 사용하여 활동 복사본을 만들고 새 활동을 저장하십시오. 그런 다음 필요에 따라 편집할 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-edit-activity.md}}

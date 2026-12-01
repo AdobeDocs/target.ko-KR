@@ -3,6 +3,8 @@ keywords: 타기팅;대상자;보고;성공 지표
 description: '[!DNL Adobe Target]에서 사용자를 보고 대상이 될 수 있는 성공 지표를 선택하는 방법을 알아봅니다.'
 title: 성공 지표에 보고 대상을 적용할 수 있습니까?
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 6b2f6669-6178-4da4-850d-8b1ce796a50d
 TQID: 'https://experienceleague.adobe.com/n3iyCzlY5oDOrCEqvo6nO51PvknlySPCMasQZ0JfIEM'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c87804d95464cc31658be23bc7de051c6e1bc12e
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '407'
 ht-degree: 43%
@@ -73,3 +75,5 @@ ht-degree: 43%
 | --- | --- | --- | --- | --- | --- |
 | Audience1 | 적용됨 | 적용됨 | 적용됨 | 적용됨 | 적용됨 |
 | Audience2 | 적용되지 않음 | 적용되지 않음 | 적용됨 | 적용됨 | 적용됨 |
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-apply-reporting-audience-success-metric.md}}

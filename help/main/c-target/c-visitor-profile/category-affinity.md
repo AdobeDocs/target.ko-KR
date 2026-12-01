@@ -1,8 +1,10 @@
 ---
 keywords: 친화성;카테고리 친화성
-description: ' [!DNL Adobe Target] 에서 사용자가 방문하는 카테고리를 자동으로 캡처하고 카테고리에 대한 사용자의 친화성을 계산하여 카테고리를 타깃팅하고 세그먼트화할 수 있는 카테고리 친화성에 대해 알아봅니다.'
+description: '[!DNL Adobe Target]에서 사용자가 방문하는 카테고리를 자동으로 캡처한 다음 카테고리에 대한 사용자의 친화성을 계산하여 카테고리를 타깃팅하고 세그먼트화할 수 있는 카테고리 친화성에 대해 알아봅니다.'
 title: 카테고리 친화성이란?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: 9478a7fb-e4b5-46d9-be73-b72cb99c3e5e
 TQID: https://experienceleague.adobe.com/B5H-MhD005gmDbRErDOmfifwk-WIsOubWUYpQagRKgU
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 880
+source-wordcount: '881'
 ht-degree: 57%
-
 ---
-
 # 범주 친화성
 
 [!DNL Adobe Target]의 카테고리 친화성 기능은 사용자가 방문하는 사이트의 카테고리를 자동으로 캡처한 다음 각 카테고리에 대한 사용자의 친화성을 계산하여 카테고리를 타깃팅하고 세그먼트화할 수 있도록 합니다. 카테고리 관심도는 해당 정보에 대해 행동할 가능성이 가장 높은 방문자를 대상으로 콘텐츠를 지정합니다.
@@ -153,3 +153,5 @@ ht-degree: 57%
 ### 활동에서 카테고리 친화성 대상 사용 {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
 모든 활동에서 카테고리 친화성 대상을 사용할 수 있습니다. 안내가 있는 3단계 워크플로우 동안 [!UICONTROL Target] 단계에서 원하는 대상을 선택합니다.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

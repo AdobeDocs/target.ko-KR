@@ -3,6 +3,8 @@ keywords: 타깃팅;경험 타깃팅;xt;랜딩 페이지;랜딩 페이지 캠페
 description: '[!DNL Adobe Target]의 [!UICONTROL 경험 타깃팅] (XT) 활동을 사용하여 마케터가 정의한 규칙 및 기준에 따라 특정 대상에게 콘텐츠를 전달하는 방법을 알아봅니다.'
 title: '[!UICONTROL 경험 타깃팅] (XT) 활동이란 무엇입니까?'
 feature: Experience Targeting
+role: User
+level: Beginner
 exl-id: 416d8941-d4de-487f-8fd2-27806b73a63c
 TQID: 'https://experienceleague.adobe.com/PCTBCP2tGaNZSIAScWLR84B6an42E-2PJ1Ijm0tHrn4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '416'
 ht-degree: 2%
@@ -57,3 +59,5 @@ ht-degree: 2%
 >[!VIDEO](https://video.tv.adobe.com/v/30948?captions=kor)
 
 비디오를 시청한 후 [경험 타깃팅 활동 만들기](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)를 계속 진행합니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-experience-target.md}}

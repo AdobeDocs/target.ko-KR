@@ -1,9 +1,11 @@
 ---
 keywords: 최적화;개인화;adobe 여정 최적화 도구;ajo;사용 사례;시나리오;콘텐츠 추가;콘텐츠 숨기기;구성 요소 추가;구성 요소 숨기기
-description: ' [!DNL Adobe Journey Optimizer]을(를) 사용하여 웹 페이지에서 구성 요소를 추가하거나 숨기는 방법에 대해 알아봅니다.'
-title: ' [!DNL Adobe Journey Optimizer]에서 웹 페이지에 구성 요소 추가 또는 숨기기'
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#beta newtab=true" tooltip=" [!DNL Adobe Target]의 Beta 기능"
+description: '[!DNL Adobe Journey Optimizer]을(를) 사용하여 웹 페이지에서 구성 요소를 추가하거나 숨기는 방법에 대해 알아봅니다.'
+title: '[!DNL Adobe Journey Optimizer]에서 웹 페이지에 구성 요소 추가 또는 숨기기'
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#beta newtab=true" tooltip="[!DNL Adobe Target]의 Beta 기능은 무엇입니까?"
 feature: Integrations
+role: User
+level: Intermediate
 hide: true
 hidefromtoc: true
 exl-id: 8c4fba88-908e-4742-ac4b-bdf7f4c882db
@@ -23,13 +25,11 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 687
+source-wordcount: '697'
 ht-degree: 2%
-
 ---
-
 # 웹 페이지에 구성 요소 추가 또는 숨기기
 
 이 사용 사례는 [!DNL Adobe Journey Optimizer]에서 효과적인 A/B 테스트 콘텐츠 변경 내용에 대한 비밀을 잠금 해제하는 데 도움이 됩니다.
@@ -111,5 +111,7 @@ ht-degree: 2%
 
 >[!MORELIKETHIS]
 >
->*Journey Optimizer 설명서*&#x200B;에서 [웹 디자이너와 작업](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}
->*Journey Optimizer 자습서*&#x200B;에서 >[캠페인 만들기](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank}
+>*Journey Optimizer 설명서에서 [웹 디자이너와 작업](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}*
+>[*Journey Optimizer 자습서*&#x200B;에서 캠페인 만들기](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-add-hide-content-using-ajo.md}}

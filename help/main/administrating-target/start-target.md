@@ -4,6 +4,7 @@ description: Adobe Target 관리자가 Adobe Experience Cloud에 대한 이메�
 title: '[!DNL Target] 관리를 시작하려면 어디서 시작해야 합니까?'
 feature: Administration & Configuration
 role: Admin
+level: Beginner
 exl-id: b60236da-20ae-4bab-b261-6a33d2f70e23
 TQID: 'https://experienceleague.adobe.com/GfadY-knTwzXCB-n1AZ9u3PtoAyJokn1OXu3elRhgXk'
 product_v2:
@@ -22,7 +23,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 553aa8fb523a62f72f0e2be7d7fd1b4eb663da6b
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '556'
 ht-degree: 9%
@@ -93,3 +94,5 @@ ht-degree: 9%
 **2025년 4월 22일 시행**: [!UICONTROL 제품] 및 [!UICONTROL 솔루션] 관리자만 [!DNL Target] 작업 영역의 역할에 관계없이 [[!UICONTROL 관리]](/help/main/administrating-target/administrating-target.md) 섹션에서 설정을 업데이트할 수 있습니다. 이 권한이 없는 사용자는 [!UICONTROL 관리] 섹션에 대한 읽기 전용 액세스 권한을 갖습니다.
 
 이 변경 사항은 [!DNL Target] 인스턴스 구성에 대한 조직의 제어를 개선하고 테스트 및 개인화 팀 간의 활동 전달에 영향을 줄 수 있는 우발적인 업데이트를 방지하는 데 도움이 됩니다.
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-start-target.md}}

@@ -3,6 +3,8 @@ keywords: css 선택기;사용자 지정 코드;코드 편집기;모바일 웹 �
 description: Adobe [!DNL Target]의 수정 사항 패널을 사용하여 페이지 수정 사항을 보고 추가 수정 사항(CSS 선택기, Mbox 및 사용자 지정 코드)을 추가하는 방법에 대해 알아봅니다.
 title: 내 페이지를 어떻게 수정할 수 있습니까?
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Experienced
 exl-id: 23456a4b-9457-4f05-989e-a7c39ce17cc2
 TQID: 'https://experienceleague.adobe.com/sOgNlejLNcnSwKf46-AHRXTLkM5Y6laB7QMLu5oYBUU'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -295,3 +297,5 @@ VEC의 사용자 정의 코드 오퍼는 `triggerView()` 가 `{page: false}` 를
 [!DNL Target]은(는) 더 이상 Internet Explorer 8을 지원하지 않습니다.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-c-vec-code-editor-vec-code-editor.md}}

@@ -3,6 +3,8 @@ keywords: 템플릿 테스트;템플릿;유사한 페이지의 동일한 경험;
 description: Adobe [!DNL Target] VEC(시각적 경험 작성기)를 사용하여 구조가 유사하거나 동일한 템플릿 요소를 포함하는 여러 페이지에 동일한 경험을 포함하는 방법에 대해 알아봅니다.
 title: 유사한 페이지에 동일한 경험을 포함할 수 있습니까?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 4ea95794-496c-4eff-96ec-8a9d1f732c4a
 TQID: 'https://experienceleague.adobe.com/zk7U6g7gk7XkpWsEFQbwuCm7xbpIb1lCaZefxjn-39g'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -104,3 +106,5 @@ ht-degree: 17%
 1. **[!UICONTROL 평가기 선택]** 드롭다운에서 **[!UICONTROL 포함]**&#x200B;을 선택한 다음 도메인을 지정합니다.
 
    ![활동](assets/vec_edit_3.png)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-temtest.md}}

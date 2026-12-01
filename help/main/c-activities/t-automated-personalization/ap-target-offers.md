@@ -4,6 +4,8 @@ description: '[!UICONTROL Automated Personalization] (AP) 활동을 사용하여
 title: '[!UICONTROL Automated Personalization] 오퍼를 타깃팅하려면 어떻게 해야 합니까?'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Automated Personalization
+role: User
+level: Intermediate
 solution: Target,Analytics
 exl-id: 633308dd-437b-4525-a7f8-69656c7d89be
 TQID: 'https://experienceleague.adobe.com/AVqyD-Von-gzuVXC09N9qHY5hEe1QLQwSavCE0mp7Ok'
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '494'
 ht-degree: 8%
@@ -83,3 +85,5 @@ ht-degree: 8%
 1. **[!UICONTROL 완료를 클릭합니다]**.
 
 이제 타겟팅 규칙이 선택한 오퍼에 적용되므로 할당된 대상에 속하는 방문자만 볼 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-ap-target-offers.md}}

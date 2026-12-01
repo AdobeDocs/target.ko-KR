@@ -3,6 +3,8 @@ keywords: AB;A/B;AB...n;실수;위험;실수;위험;유의성;우승자;통계�
 description: '[!DNL Adobe Target] 및 기타 테스트 솔루션에서 A/B 테스트를 수행할 때 기업에서 발생하는 가장 일반적인 위험 및 실수를 방지하는 방법에 대해 알아봅니다.'
 title: 일반적인 A/B 테스트 실수를 방지하려면 어떻게 해야 합니까?
 feature: A/B Tests
+role: User
+level: Intermediate, Experienced
 exl-id: db085819-1a85-4936-bdc9-7501cf9b26ce
 TQID: 'https://experienceleague.adobe.com/w5ICZthuuhm1Czd2-xKv6Ud4CZR9rhSKNPCBgchB-QQ'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '4341'
 ht-degree: 75%
@@ -222,3 +224,5 @@ A/B 테스트에서 마케터는 종종 95%의 신뢰 수준을 사용합니다.
 * 테스트를 시작하기 전에 샘플 크기(방문자 수)를 계산합니다.
 * 테스트를 중지하려면 먼저 계산된 샘플 크기에 도달할 때까지 기다립니다.
 * 테스트 후 세분화를 수행하거나 둘 이상의 대안 오퍼를 평가할 때 Bonferroni 보정과 같은 방법을 사용하여 신뢰 수준을 조정합니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-common-ab-testing-pitfalls.md}}

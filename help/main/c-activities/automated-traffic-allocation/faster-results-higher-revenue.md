@@ -3,6 +3,8 @@ keywords: 자동화된 트래픽 할당;타깃팅;자동 할당;자동 할당
 description: '[!DNL Adobe Target]의 [!UICONTROL 자동 할당] 활동이 둘 이상의 경험에서 승자를 식별하고 더 많은 트래픽을 승자에게 자동으로 재할당하는 방법에 대해 알아봅니다.'
 title: '[!UICONTROL 자동 할당] 활동이 더 빠른 결과와 더 높은 매출을 얻을 수 있습니까?'
 feature: Auto-Allocate
+role: User
+level: Beginner
 exl-id: 104ad88f-044b-4c2f-bdaf-f023fd1787a5
 TQID: 'https://experienceleague.adobe.com/aSxZ0Zp3cm0x-fVBXHWW4OiXd3Riz-tuhBiw0f8m4lk'
 product_v2:
@@ -17,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 878df20c7fb08c893239135c20f358b5606d0c6f
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '580'
 ht-degree: 0%
@@ -63,3 +65,5 @@ ht-degree: 0%
 ## 시작하기 {#get-started}
 
 첫 번째 **[!UICONTROL 자동 할당]** 활동을 시작할 준비가 되셨습니까? [자동 할당 활동 만들기](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md) 및 [자동 할당 개요](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)를 참조하십시오.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-faster-results-higher-revenue.md}}

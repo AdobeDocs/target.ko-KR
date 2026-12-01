@@ -4,6 +4,7 @@ description: 일반 설정, 모바일 뷰포트 구성 및 CSS 선택기를 지�
 title: 시각적 경험 작성기(VEC)를 구성하려면 어떻게 해야 합니까?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate
 exl-id: cf6c9ece-6745-477e-81ac-a3e9a9fddb09
 TQID: https://experienceleague.adobe.com/E1ck4-aG4txqaFLs3t3-8bN-BQIoY8stRASTRJfhZMY
 product_v2:
@@ -35,7 +36,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 553aa8fb523a62f72f0e2be7d7fd1b4eb663da6b
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
 source-wordcount: '777'
 ht-degree: 32%
@@ -142,3 +143,5 @@ ht-degree: 32%
 * [!DNL Target Standard]에서 사용할 수 있는 계정 설정을 설명합니다.
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507630?captions=kor)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-visual-experience-composer-set-up.md}}

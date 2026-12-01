@@ -1,8 +1,10 @@
 ---
 keywords: 사용자 지정 매개 변수;타겟 사용자 지정 매개 변수;targetpageparams;타깃팅 mbox 매개 변수
-description: 대상자에서 사용할 수 있도록  [!DNL Adobe Target] 에 사용자 지정 매개 변수를 전달하는 방법을 알아봅니다.
+description: 대상자에서 사용할 수 있도록 사용자 지정 매개 변수를 [!DNL Adobe Target]에 전달하는 방법을 알아봅니다.
 title: 사용자 지정 매개 변수를 기반으로 하여 방문자를 타깃팅할 수 있습니까?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 exl-id: f0669888-6b9e-4738-9ed4-0418ea56fffa
 TQID: https://experienceleague.adobe.com/IiMsTLXIYWfd8vXInIfyQtFZ4RDNTe28bPfvqFgi77U
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 507
+source-wordcount: '508'
 ht-degree: 39%
-
 ---
-
 # 사용자 지정 매개 변수
 
 사용자 지정 매개 변수는 [!DNL Adobe Target]의 mbox 매개 변수입니다. mbox 매개 변수를 mbox에 전달하거나 `targetPageParams` 함수를 사용하는 경우 해당 매개 변수가 여기에 표시되어 대상에 사용됩니다.
@@ -89,3 +89,5 @@ mbox 매개 변수를 기반으로 하여 사용자 지정 대상자를 작성�
 * 대상 카테고리 정의
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}

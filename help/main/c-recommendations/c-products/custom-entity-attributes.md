@@ -4,6 +4,8 @@ description: 단일 및 다중 값 사용자 지정 엔티티 특성을 사용�
 title: 사용자 지정 엔티티 속성을 사용하는 방법
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: Developer, User
+level: Intermediate, Experienced
 mini-toc-levels: 3
 exl-id: d7d0b04a-0f50-4d30-9cbe-c0347a3d3715
 TQID: 'https://experienceleague.adobe.com/eFeg78-PswBCwtpzMR7j5c8FJ03MyQVcSdzo6ctZt3Q'
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 5ed511322cc9f04c349471f8ad84a17526d4925f
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1347'
 ht-degree: 54%
@@ -200,3 +202,5 @@ mbox 매개 변수의 배달 API를 이스케이프 처리된 JSON 배열을 포
 ## 관련 항목
 
 * [엔티티 속성](/help/main/c-recommendations/c-products/entity-attributes.md#entity-attributes)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-custom-entity-attributes.md}}

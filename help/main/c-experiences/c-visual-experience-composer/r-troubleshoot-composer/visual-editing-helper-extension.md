@@ -3,6 +3,8 @@ keywords: vec;시각적 경험 작성기; vec;iframe;확장 프로그램;브라�
 description: '[!UICONTROL 시각적 경험 작성기] (VEC)에서 일부 웹 사이트가 안정적으로 열리지 않는 이유를 알아보십시오. [!UICONTROL Visual Editing Helper] 브라우저 확장 기능을 사용하면 VEC에서 웹 사이트를 안정적으로 로드할 수 있습니다.'
 title: '[!UICONTROL Visual Editing Helper] 확장 기능을 사용하려면 어떻게 해야 합니까?'
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: e5aeb8b9-fab5-4ad4-882e-2106d2c9daab
 TQID: 'https://experienceleague.adobe.com/wUWUT-FvVIAo52PDaBMfmT7vxv8VOR71hSGhxFvylus'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -107,3 +109,5 @@ ht-degree: 4%
 웹 사이트가 [!DNL Adobe] 제품([!DNL Target], [!DNL AJO])의 iFrame 내부에 로드되면 확장 기능이 확장 기능과 함께 번들로 제공되는 코드를 웹 사이트에 삽입하고 [!DNL Adobe] CDN에서 Helper 파일을 다운로드하여 시각적 저작을 가능하게 합니다.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-visual-editing-helper-extension.md}}

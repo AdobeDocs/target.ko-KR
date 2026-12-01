@@ -4,6 +4,8 @@ description: '[!DNL Target Recommendations] 활동에 대해 자주 묻는 질�
 title: '[!DNL Recommendations]에 대한 질문과 대답은 어디에서 찾을 수 있습니까?'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: User, Developer
+level: Intermediate
 exl-id: aaa52923-1c2d-44ae-bd89-671329222077
 TQID: 'https://experienceleague.adobe.com/Hz37Dp21q-25Pj6mmbiaGqONY14eImVB9Ebz8VH9hMA'
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -355,3 +357,5 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 * 피드나 API를 통해 업데이트를 받지 못한 후 60일이 지나면 만료된 엔티티가 올바르게 만료됩니다. 그러나 만료된 엔터티는 만료 후 **[!UICONTROL 카탈로그 검색]** 인덱스에서 제거되지 않습니다. 피드 또는 API를 통해 삭제된 엔터티도 현재 **[!UICONTROL 카탈로그 검색]** 색인에서 제거되지 않습니다. (IRI-857)
 * A/B 및 Experience 타기팅 활동의 [!DNL Recommendations]개 오퍼는 [!DNL Recommendations] 트레이의 시각적 미리 보기를 표시하지 않습니다. (TGT-33426)
 * 기준 목록(카드) 보기에 표시된 사용자 지정 기준 피드 상태는 10분마다 새로 고침되며 특수한 상황에서 10분 이상 걸릴 수 있습니다. 사용자 정의 기준 편집 보기에 표시된 상태를 실시간으로 가져오며 상태는 항상 최신입니다. (TGT-35896, TGT-36173)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-recommendations-faq.md}}

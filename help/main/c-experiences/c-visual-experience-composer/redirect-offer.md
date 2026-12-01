@@ -3,6 +3,8 @@ keywords: 리디렉션;리디렉션 url;다른 페이지로 보내기
 description: 방문자를 동일한 페이지에 콘텐츠를 표시하지 않고 다른 페이지로 보내려는 경우 Adobe [!DNL Target]에서 URL로 리디렉션 옵션을 사용하는 방법에 대해 알아봅니다.
 title: 페이지를 다른 URL로 리디렉션할 수 있습니까?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Intermediate
 exl-id: bd448482-0079-4689-aa24-65ecbb31b8ae
 TQID: 'https://experienceleague.adobe.com/8Bh5z7SRWw3QqKQMHZck01GKVBtMufwLbw9JxLsSACU'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '433'
 ht-degree: 2%
@@ -72,3 +74,5 @@ ht-degree: 2%
 ## 알려진 문제
 
 at.js 구현의 리디렉션 활동으로 인해 오퍼가 반복적으로 전달되는 경우 미리보기 URL이 루프로 들어갈 수 있습니다. 대신 [QA 모드](/help/main/c-activities/c-activity-qa/activity-qa.md)를 사용하여 활동을 미리 보고 테스트하십시오. 이 문제는 오퍼의 실제 게재에는 영향을 주지 않습니다. (TGT-23019)
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-redirect-offer.md}}

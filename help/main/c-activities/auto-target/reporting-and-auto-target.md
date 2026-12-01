@@ -4,6 +4,8 @@ description: '[!DNL Target]에서 [!UICONTROL 자동 타겟] 활동 보고서를
 title: '[!UICONTROL 자동 타겟] 보고서를 어떻게 해석합니까?'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: df3f2d91-13f8-4acb-ba31-68f91500610b
 TQID: 'https://experienceleague.adobe.com/kULapGCJA-c5IUDhu-2opyah6rRuU4l91KetAJ-oHYs'
 product_v2:
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 90943644c64269a8f34b79cf1b6dac35ffd57bb2
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '247'
 ht-degree: 5%
@@ -48,3 +50,5 @@ ht-degree: 5%
 | [중요 속성 보고서](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md) | **[!UICONTROL 중요 특성]** 보고서는 다른 활동에서 다른 특성이 모델이 개인화를 결정하는 방법에 대해 더(또는 덜) 중요한 방법을 보여줍니다. 모형에 영향을 미친 상위 속성과 그 상대적 중요도를 보여준다. |
 
 일반적인 보고 정보는 [보고서](/help/main/c-reports/reports.md)를 참조하십시오.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-reporting-and-auto-target.md}}

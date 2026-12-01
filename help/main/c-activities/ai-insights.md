@@ -3,8 +3,10 @@ keywords: AI 인사이트;Experimentation Accelerator;기회;활동 개요
 description: Adobe Target 활동 개요에서 Experimentation Accelerator에서 AI가 생성한 인사이트 및 최적화 기회를 사용하는 방법을 알아봅니다.
 title: 활동 개요의 AI 인사이트
 feature: Activities
+role: User
+level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '788'
 ht-degree: 35%
@@ -142,3 +144,4 @@ AI가 생성한 인사이트 및 기회에 액세스하려면 먼저 기본 지�
 
    ![](assets/ai-insights-6.png)
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-ai-insights.md}}

@@ -3,6 +3,8 @@ keywords: 시작 키트, 대상 환영 키트, 소개, 소개, 시작
 description: 테스트 및 개인화 작업의 일부로 Adobe [!DNL Target]을(를) 사용하는 방법에 대한 전문가 패널의 팁을 읽어 보십시오.
 title: Target을 사용하기 위한 팁과 요령은 어디에서 찾을 수 있습니까?
 feature: Overview
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 86437ad1-83ea-4670-b503-6c3c1fff0c16
 TQID: 'https://experienceleague.adobe.com/c7wWYsy-0l8BCAlmPxtqthYjD1R6CiCsHEBrTYCjOR0'
 product_v2:
@@ -37,7 +39,7 @@ topic_v2:
     internal-label: Administration
   - id: ff2b9b37-92e0-45fc-b853-379d44c08c89
     internal-label: Audience segmentation
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2987'
 ht-degree: 71%
@@ -228,3 +230,5 @@ QA 매개 변수를 사용하도록 활동을 설정할 때 얻을 수 있는 �
 * 전환 동기를 고려하십시오.
 * 전환 결과를 처리하십시오.
 * CTA가 보이는지 확인하십시오!
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-4.md}}

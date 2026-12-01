@@ -1,9 +1,10 @@
 ---
 keywords: 응답 토큰;토큰;플러그인;플러그인;at.js;응답;platform web sdk;google analytics
-description: 디버깅하고 타사 도구와 통합하기 위해  [!DNL Adobe Target] 에서 응답 토큰을 사용하여 특정 정보를 출력하는 방법에 대해 알아봅니다.
+description: 디버깅하고 타사 도구와 통합하기 위해 [!DNL Adobe Target]에서 응답 토큰을 사용하여 특정 정보를 출력하는 방법에 대해 알아봅니다.
 title: 응답 토큰이란 무엇이며 어떻게 사용해야 합니까?
 feature: Administration & Configuration
 role: Admin
+level: Intermediate, Experienced
 exl-id: d0c1e914-3172-466d-9721-fe0690abd30b
 TQID: https://experienceleague.adobe.com/Fm2VW0HmAPjf0ZCDawI-s1nPl3c-wjU-evhq-tSAKqA
 product_v2:
@@ -43,13 +44,11 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 3c19f1871b617d86c6ba2ce7842db3aa6e03edab
 workflow-type: tm+mt
-source-wordcount: 1767
+source-wordcount: '1768'
 ht-degree: 22%
-
 ---
-
 # 응답 토큰
 
 응답 토큰을 사용하면 [!DNL Adobe Target]과(와) 관련된 정보를 브랜드 웹 페이지에 자동으로 출력할 수 있습니다. 이 정보에는 활동, 오퍼, 경험, 사용자 프로필, 지역 정보 등에 대한 세부 사항이 포함될 수 있습니다. 이러한 세부 정보는 내부 또는 타사 도구와 공유하거나 디버깅에 사용할 추가 응답 데이터를 제공합니다.
@@ -465,3 +464,5 @@ at.js를 통해 HTML 페이지에 다음 코드를 추가하여 Google 애널리
 >비디오에는 각각 `offer.name` 및 `offer.id`(으)로 바뀐 `option.name` 및 `option.id`이(가) 언급되어 있습니다.
 
 >[!VIDEO](https://video.tv.adobe.com/v/33347?captions=kor)
+
+{{$include /help/_includes/do-not-localize/administrating-target/ai-augmented-response-tokens.md}}

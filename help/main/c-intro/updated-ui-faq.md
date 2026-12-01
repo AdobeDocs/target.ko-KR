@@ -3,6 +3,8 @@ keywords: target 사용자 인터페이스;사용자 인터페이스;ui;자주 �
 description: 업데이트된 [!DNL Target]t 사용자 인터페이스에 대한 질문과 대답입니다.
 title: 업데이트된 [!DNL Target] UI에 대한 FAQ는 어디에서 찾을 수 있습니까?
 feature: Overview
+role: User, Admin, Developer
+level: Intermediate
 exl-id: 75db4791-ca51-472d-99dd-583f7a74b222
 TQID: 'https://experienceleague.adobe.com/yMMNq7GL-lvpzJL9nw9mPm8QHmp0A0hgDK3spB1Z2r0'
 product_v2:
@@ -33,7 +35,7 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '2022'
 ht-degree: 1%
@@ -268,3 +270,5 @@ UI 버전 토글을 사용하는 데에는 새 활동의 가시성, 기존 활�
 * 데이터 수집 및 속성 설정 유효성 검사
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-updated-ui-faq.md}}

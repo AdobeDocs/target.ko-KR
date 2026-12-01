@@ -3,6 +3,8 @@ keywords: 시작 키트, 대상 환영 키트, 소개, 소개, 시작
 description: Adobe Target을 사용하여 최적화 및 개인화 프로그램을 시작하십시오. Adobe [!DNL Target] 시작 키트는 좋은 출발점입니다.
 title: Target을 시작하려면 어떻게 합니까?
 feature: Overview
+role: User, Leader
+level: Beginner
 exl-id: c7943c6d-03c9-439c-9e1a-1ad805c18073
 TQID: 'https://experienceleague.adobe.com/trqV5-1-Fi8MRkvcnjDJPCgWnYXKP48JzzMpW8IpF44'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '387'
 ht-degree: 71%
@@ -43,3 +45,5 @@ ht-degree: 71%
 이제 여러분이 올바른 방법으로 바로 사용하기 시작했는지 확인하고 싶습니다.
 
 여러분을 지원하기 위해 첫 번째 [!DNL Target] 활동을 준비하고 시작하는 데 도움이 되는 주요 정보, 도구 및 리소스가 포함된 이 시작 키트를 만들었습니다. 장기적으로 이러한 콘텐츠는 또한 성공적인 최적화 및 개인화 프로그램을 구축할 수 있는 기반을 제공합니다.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-1.md}}

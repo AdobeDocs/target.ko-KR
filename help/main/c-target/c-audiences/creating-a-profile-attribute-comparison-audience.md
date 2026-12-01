@@ -3,6 +3,8 @@ keywords: 대상자;성향;프로필 속성;비교하기;비교;대상자 만들
 description: 두 프로필 속성을 비교할 대상을 정의하는 방법을 알아봅니다.
 title: 대상에서 사용할 두 프로필 속성을 비교할 수 있습니까?
 feature: Audiences
+role: User
+level: Intermediate
 exl-id: 033e90f1-5a05-4fce-a520-68826860a908
 TQID: https://experienceleague.adobe.com/ri17ME4xHa-HoBjcwOg4fnG7QwIoy2r9Pa3-tB-ECJ8
 product_v2:
@@ -18,13 +20,11 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 444
+source-wordcount: '444'
 ht-degree: 55%
-
 ---
-
 # 프로필 속성 비교 대상자 만들기
 
 [!DNL Adobe Target]에서 대상을 정의하여 [대상 라이브러리](/help/main/c-target/c-audiences/audiences.md) 또는 [활동 전용 대상](/help/main/c-target/creating-activity-only-audience.md)의 두 프로필 특성을 비교합니다. 보다 큼, 보다 작음 또는 같음 등의 연산자를 사용하여 두 개 다른 프로필 속성 값을 동적으로 비교하는 대상자를 정의합니다.
@@ -80,3 +80,5 @@ ht-degree: 55%
 이 기능을 사용할 수 있는 시나리오 및 자세한 내용은 비디오를 참조하십시오.
 
 >[!VIDEO](https://video.tv.adobe.com/v/30947?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

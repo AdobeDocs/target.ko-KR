@@ -3,6 +3,8 @@ keywords: 자동 할당 만들기;A/B 테스트;자동 할당 활동;새 a/b 활
 description: '[!UICONTROL 시각적 경험 작성기] (VEC)를 사용하여 [!UICONTROL 자동 할당] A/B 테스트 활동을 만드는 방법을 알아봅니다.'
 title: '[!UICONTROL 자동 할당] 활동을 만들려면 어떻게 합니까?'
 feature: Auto-Allocate
+role: User
+level: Intermediate
 exl-id: 30bc95e0-4f5e-4d1f-bad2-7b20b8f3c7d2
 TQID: 'https://experienceleague.adobe.com/dInypDH72qyoj5UygbEt-BWpq1gZkbxJiSXSheNPO54'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1172'
 ht-degree: 10%
@@ -172,3 +174,5 @@ ht-degree: 10%
 1. **[!UICONTROL 저장 및 닫기]** 또는 **[!UICONTROL 저장]**&#x200B;을 클릭합니다.
 
 활동을 만든 후 **[!UICONTROL 개요]** 탭에는 활동의 다이어그램을 포함하여 활동에 대한 정보가 표시됩니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-automated-traffic-allocation-create-auto-allocate-activity.md}}

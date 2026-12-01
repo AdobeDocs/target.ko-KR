@@ -4,6 +4,8 @@ description: '[!DNL Target Recommendations]에서 제품 또는 항목의 컬렉
 title: Recommendations 활동에서 컬렉션을 사용하는 방법은 무엇입니까?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: e62f501b-3521-4456-9ea1-e4b8a2b478c6
 TQID: 'https://experienceleague.adobe.com/kdjl2cpjaRWYZRqHFqARHvbTaTuu0iAH7ZWbD2Lrs7o'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '710'
 ht-degree: 8%
@@ -103,3 +105,5 @@ After creating a search using "id > contains," for example, you can then click [
 1. 기준 및 디자인을 선택한 후 **[!UICONTROL 옵션]** 페이지에서 원하는 컬렉션을 선택하십시오.
 
 1. (조건부) 기존 활동의 컬렉션을 변경하려면 **[!UICONTROL 경험]** 페이지에서 권장 사항 위치를 클릭하고 **[!UICONTROL 컬렉션 변경]**&#x200B;을 클릭한 다음 원하는 컬렉션을 선택하십시오.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-collections.md}}

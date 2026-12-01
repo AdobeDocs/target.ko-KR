@@ -3,6 +3,8 @@ keywords: 부분 데이터;부분 데이터;A4T;불일치;Analytics for Target;�
 description: Analytics for [!DNL Target] (A4t)을(를) 사용할 때 부풀려진 방문 및 방문자 카운트의 효과를 최소화하는 방법에 대해 알아봅니다. “부분 데이터”의 의미와 이를 줄이는 방법에 대해 알아봅니다.
 title: A4T에서 부풀려진 방문 및 방문자 카운트 최소화를 최소화 하려면 어떻게 해야 합니까?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate, Experienced
 exl-id: 308711f7-e630-4f6b-8a6d-a1f36ed7902d
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
 workflow-type: tm+mt
 source-wordcount: '1366'
 ht-degree: 90%
@@ -47,8 +49,8 @@ Adobe는 [!DNL Analytics]에서 높은 비율의 부분 데이터를 가지고 �
 * **잘못 정렬된 보고서 세트 ID(구현):** 활동 설정 동안 지정된 보고서 세트가 테스트가 전달된 페이지의 보고서 세트와 일치하지 않습니다. [!DNL Analytics] 서버에서는 데이터를 조정할 수 없으므로 해당 데이터는 부분 데이터처럼 보이게 됩니다.
 * **느린 페이지:** [!DNL Target] 호출은 페이지 상단에 있으며 [!DNL Analytics] 호출은 일반적으로 페이지 하단에 있습니다. 페이지가 느리게 로드되면 [!DNL Target] 호출이 실행된 후 [!DNL Analytics] 호출이 실행되기 전 방문자가 페이지를 떠나게 될 가능성이 증가합니다. 느린 페이지는 특히 연결 속도가 느린 모바일 웹 사이트에서 문제가 될 수 있습니다.
 * **페이지 오류:** JavaScript 오류 또는 각 터치 포인트가 실행되지 않는 다른 상황(Experience Cloud ID 서비스, Target 및 Analytics)이 발생할 경우 부분 데이터가 발생합니다.
-* **[!DNL Target] 활동의 리디렉션 오퍼:** A4T를 사용하는 활동의 리디렉션 오퍼의 경우 구현은 특정 최소 요구 사항을 충족해야 합니다. 이외에도 반드시 알아야 할 중요한 정보가 있습니다. 자세한 내용은 [리디렉션 오퍼 - A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#section_FA9384C2AA9D41EDBCE263FFFD1D9B58)를 참조하십시오.
-* **라이브러리 이전 버전:** 지난 1년 동안 Adobe에서는 데이터를 최대한 효율적을 전송하도록 하기 위해 JavaScript 라이브러리([!DNL appMeasurement.js], `at.js` 및 `visitorAPI.js`)에 대한 몇 가지 개선 사항이 이루어졌습니다. 구현 요구 사항에 대해 자세히 알려면 [구현하기 전에](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#concept_046BC89C03044417A30B63CE34C22543)를 참조하십시오.
+* **[!DNL Target] 활동의 리디렉션 오퍼:** A4T를 사용하는 활동의 리디렉션 오퍼의 경우 구현은 특정 최소 요구 사항을 충족해야 합니다. 이외에도 반드시 알아야 할 중요한 정보가 있습니다. 자세한 내용은 [리디렉션 오퍼 - A4T FAQ](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md#a4t-faq-redirect-offers)를 참조하십시오.
+* **라이브러리 이전 버전:** 지난 1년 동안 Adobe에서는 데이터를 최대한 효율적을 전송하도록 하기 위해 JavaScript 라이브러리([!DNL appMeasurement.js], `at.js` 및 `visitorAPI.js`)에 대한 몇 가지 개선 사항이 이루어졌습니다. 구현 요구 사항에 대해 자세히 알려면 [구현하기 전에](/help/main/c-integrating-target-with-mac/a4t/before-implement.md#before-implement-a4t)를 참조하십시오.
 
 ## 부분 데이터를 줄이는 데 도움이 되는 모범 사례는 무엇입니까? {#section_065C38501527451C8058278054A1818D}
 
@@ -101,3 +103,5 @@ Adobe는 [!DNL Analytics]에서 높은 비율의 부분 데이터를 가지고 �
 ## 이는 내 [!DNL Target] 보고에 어떤 의미가 있습니까? {#section_AAD354C722BE46D4875507F0FCBA5E36}
 
 [!DNL Adobe]는 수신 부분 데이터를 처리하지 않으므로 이러한 변경이 발생하면 라이브 테스트로의 신규 방문자 및 방문 횟수가 감소할 수 있습니다. 다른 [!DNL Analytics] 지표에 대한 전환 및 히트는 변경되지 않습니다.
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-c-a4t-troubleshooting-minimizing-inflated-visit-and-visitor-counts-a4t.md}}

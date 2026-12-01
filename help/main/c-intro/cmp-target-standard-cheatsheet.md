@@ -3,6 +3,8 @@ keywords: Target Standard;faq;자주 묻는 질문;치트 시트;치트시트
 description: 자세한 정보를 보려면 정보 및 링크와 함께 [!DNL Target]의 기능 사용에 대한 자주 묻는 질문 목록을 살펴보십시오.
 title: 최적화 및 개인화 질문에 대한 답변은 어디에서 찾을 수 있습니까?
 feature: Overview
+role: User
+level: Beginner, Intermediate
 exl-id: 75e29d2a-78e7-40aa-b134-36a7cc8b3ed8
 TQID: 'https://experienceleague.adobe.com/ZLjNWdMjyDhOM4i7SzNGKZ5izqeusWmDLLNWG1HBaFg'
 product_v2:
@@ -45,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '2918'
 ht-degree: 48%
@@ -215,7 +217,7 @@ QA를 수행하려면 [강력한 QA 모드 기능](/help/main/c-activities/c-act
 **SPA(단일 페이지 애플리케이션) 또는 서버측 통합에 사용할 수 있는 경험/오퍼를 받으려면 [!DNL Target]의 의사 결정 능력을 어떻게 사용할 수 있습니까?**
 
 +++세부 정보 보기
-[JSON 오퍼](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) 가 있는 [양식 기반 활동](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) 의 기능을 사용하여 목표를 달성할 수 있습니다.
+[JSON 오퍼](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) 가 있는 [양식 기반 활동](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) 의 기능을 사용하여 목표를 달성할 수 있습니다.
 
 +++
 
@@ -273,7 +275,7 @@ Target의 안내가 있는 3가지 부분 워크플로의 [2단계(타깃팅 페
 +++ 세부 정보 보기
 제품의 다음 측면을 확인하십시오.
 
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
+* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
 * [고객 속성](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ko)
 * [대상자](/help/main/c-integrating-target-with-mac/mmp.md)
 
@@ -309,7 +311,7 @@ Target의 안내가 있는 3가지 부분 워크플로의 [2단계(타깃팅 페
 +++세부 정보 보기
 도움말 페이지에 설명된 [문제 해결 정보](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshoot-composer.md#troubleshoot-composer) 를 사용해 보십시오. 이 접근 방식 중 어느 것으로도 문제가 해결하지 않으면 [Adobe 지원 센터](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C) 에 문의하십시오.
 
-차단을 해제할 수 있는 [양식 기반 접근 방식](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) 도 있습니다.
+차단을 해제할 수 있는 [양식 기반 접근 방식](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) 도 있습니다.
 
 또한 [고급 경험 작성기](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)가 유용한 경우와 그 이유도 읽어 보십시오. IT 부서에 연락하여 [Adobe의 프록시 서버](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#vec-best-practices)도 연결해야 할 수 있습니다.
 
@@ -371,7 +373,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션을 사용하여 약간 �
 **이전 [!DNL Target Classic] 사용자입니다. 특정 사용 사례에 내 mbox를 활용할 수 있습니까?**
 
 +++세부 사항 보기
-활성을 만들려면 [양식 기반 접근 방법](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) 을 사용하십시오.
+활성을 만들려면 [양식 기반 접근 방법](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) 을 사용하십시오.
 
 +++
 
@@ -388,7 +390,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션을 사용하여 약간 �
 
 
 +++세부 정보 보기
-사용자를 선택한 페이지로 리디렉션할 수 있는 [리디렉션 URL 기능](/help/main/c-experiences/c-manage-content/offer-redirect.md#task_33C80CD722564303B687948261484F94) 이 있습니다(현재 쿼리 매개 변수를 사용하거나 사용하지 않음).
+사용자를 선택한 페이지로 리디렉션할 수 있는 [리디렉션 URL 기능](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers) 이 있습니다(현재 쿼리 매개 변수를 사용하거나 사용하지 않음).
 
 +++
 
@@ -409,7 +411,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션을 사용하여 약간 �
 **SPA(단일 페이지 애플리케이션) 또는 서버측 통합에 사용할 수 있는 경험/오퍼를 받기 위해 [!UICONTROL Target]의 의사 결정 능력을 사용할 수 있습니까?**
 
 +++세부 정보 보기
-[JSON 오퍼](/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D) 가 있는 [양식 기반 활동](/help/main/c-experiences/form-experience-composer.md#task_FAC842A6535045B68B4C1AD3E657E56E) 의 기능을 사용하여 목표를 달성할 수 있습니다.
+[JSON 오퍼](/help/main/c-experiences/c-manage-content/create-json-offer.md#create-json-offers) 가 있는 [양식 기반 활동](/help/main/c-experiences/form-experience-composer.md#form-experience-composer) 의 기능을 사용하여 목표를 달성할 수 있습니다.
 
 +++
 
@@ -420,7 +422,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션을 사용하여 약간 �
 +++세부 정보 보기
 제품의 다음 측면을 확인하십시오.
 
-* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)
+* [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
 * [고객 속성](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ko)
 * [대상자](/help/main/c-integrating-target-with-mac/mmp.md)
 
@@ -440,7 +442,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션을 사용하여 약간 �
 **활동을 실행하기 전에 대상자를 정의할 수 없습니다. [!DNL Target] 활동 제한에서 보고 대상의 이러한 측면을 발견했습니다. 이 프로세스를 더 쉽게 수행하려면 어떻게 해야 합니까?**
 
 +++세부 정보 보기
-[A4T(타겟 분석)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) 가 편리한 위치입니다. [!DNL Adobe Analytics]이(가) 있는 경우 소스를 [!DNL Analytics]&#x200B;(으)로 선택하면 이 제한이 제거됩니다. 이제 언제든지 대상에 대해 분석을 수행할 수 있으며 보고 대상을 미리 정의할 필요가 없습니다.
+[A4T(타겟 분석)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) 가 편리한 위치입니다. [!DNL Adobe Analytics]이(가) 있는 경우 소스를 [!DNL Analytics]&#x200B;(으)로 선택하면 이 제한이 제거됩니다. 이제 언제든지 대상에 대해 분석을 수행할 수 있으며 보고 대상을 미리 정의할 필요가 없습니다.
 
 +++
 
@@ -461,7 +463,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션을 사용하여 약간 �
 **보고서를 어떻게 해석해야 합니까?**
 
 +++세부 정보 보기
-[!DNL Target] 팀은 강력하면서도 쉬운 보고서 분석을 위해 [신뢰 구간 막대, 상승도 한계, 중요도/신뢰도 및 다중 지표 선택, 테이블 및 그래프 보기, 평균 실행 등과 같은 기능을 사용하여 보고서를 가능한 한 직관적으로 만들려고 했습니다.](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA) 대상에 대한 추가 분석을 위해 [Analytics for Target(A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE) 활동을 사용하는 경우 [!DNL Analytics]을(를) 살펴볼 수 있습니다.
+[!DNL Target] 팀은 강력하면서도 쉬운 보고서 분석을 위해 [신뢰 구간 막대, 상승도 한계, 중요도/신뢰도 및 다중 지표 선택, 테이블 및 그래프 보기, 평균 실행 등과 같은 기능을 사용하여 보고서를 가능한 한 직관적으로 만들려고 했습니다.](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA) 대상에 대한 추가 분석을 위해 [Analytics for Target(A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t) 활동을 사용하는 경우 [!DNL Analytics]을(를) 살펴볼 수 있습니다.
 
 +++
 
@@ -498,3 +500,5 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션을 사용하여 약간 �
 API에 대한 완전한 설명서가 있습니다. [배달 API, NodeJS SDK 및 추천 API 설명서](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=ko){target=_blank}를 참조하십시오.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-cmp-target-standard-cheatsheet.md}}

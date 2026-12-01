@@ -4,6 +4,8 @@ description: '[!UICONTROL Adobe Target]의 [!UICONTROL Automated Personalization
 title: '[!UICONTROL Automated Personalization] 활동에 대한 FAQ를 찾으려면 어떻게 해야 합니까?'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Automated Personalization
+role: User
+level: Intermediate, Experienced
 exl-id: 2bf62cc1-1781-4021-a400-2884e0bae893
 TQID: 'https://experienceleague.adobe.com/cYdFwvkJDlfGYdcxql9iWGwNiTed4Lb2kC7JdN7xgdo'
 product_v2:
@@ -30,7 +32,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 44c6bdd4ab818226e76477782d7e4238b49d5cdc
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2088'
 ht-degree: 6%
@@ -204,3 +206,5 @@ AP([**[!UICONTROL Automated Personalization]**](/help/main/c-activities/t-automa
 **[!UICONTROL Automated Personalization]** 활동은 세션당 한 번씩 평가됩니다. 특정 경험에 적합한 활성 세션이 있고 그 후에 새 오퍼가 이 경험에 추가된 경우 방문자는 이전에 표시된 오퍼와 함께 새 콘텐츠를 볼 수 있습니다. 이러한 방문자는 이전에 해당 경험에 대한 자격이 있었으므로 세션 중에 이러한 경험을 계속 볼 수 있습니다. 모든 페이지 방문 시 활동을 평가하려면 **[!UICONTROL 경험 타깃팅]**(XT) 활동 유형으로 변경하십시오.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization-faq.md}}

@@ -3,6 +3,8 @@ keywords: 시각적 경험 작성기;시각적 경험 작성기 우수 사례;�
 description: '[!UICONTROL 시각적 경험 작성기] (VEC)를 사용할 때 경험이 예상대로 작동하도록 하는 모범 사례에 대해 알아봅니다.'
 title: '[!UICONTROL 시각적 경험 작성기] 모범 사례 및 제한 사항은 무엇입니까?'
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: cf51bfec-d7fa-4ec1-a5dc-35edefefd3e4
 TQID: 'https://experienceleague.adobe.com/upZDSyuS9VqUmYskNXrlYazhwRHmZGBpSR-cR-qliRs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '2420'
 ht-degree: 8%
@@ -447,3 +449,5 @@ VEC에서 클릭 추적에 **[!UICONTROL 찾아보기]** 모드를 사용할 수
 예: 비디오, 오디오 태그, embed, iFrames 및 프레임
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-experience-composer-best-practices.md}}

@@ -4,6 +4,8 @@ description: 프로모션된 항목을 추가하고 Adobe [!DNL Target] 권장 �
 title: 권장 사항 디자인에서 프로모션을 추가하려면 어떻게 합니까?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: bd5e5e12-a712-4c4c-9cf8-6b0f4834067b
 TQID: 'https://experienceleague.adobe.com/tAfKOzwjnUJgypDh-4LdVukNlTVwMS4UkvcNmCaCV0E'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '695'
 ht-degree: 3%
@@ -87,3 +89,5 @@ ht-degree: 3%
 * **[!UICONTROL 속성별 승격]** 및 **[!UICONTROL 컬렉션 승격]**: 기본 순서는 `entity.value` 특성을 기반으로 합니다(내림차순). 순서 무작위 지정은 적용할 수 없습니다.
 
 엔터티에 `entity.value` 특성이 없는 경우(예: 회사에서 제품을 판매하지 않는 경우) 게시 날짜와 같은 숫자 값을 `entity.value` 특성에 전달할 수 있습니다. 그런 다음 홍보된 항목은 가장 최근 게시 날짜까지 내림차순으로 정렬됩니다. `entity.value` 특성은 double 형식이며 문자열을 허용하지 않습니다.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-adding-promotions.md}}

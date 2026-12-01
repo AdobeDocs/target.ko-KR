@@ -3,6 +3,8 @@ keywords: 시간대;시작 날짜;종료 날짜;시작/종료 날짜;시간대;�
 description: 시작 및 종료 날짜 및 시간을 사용하여 특정 시간대 동안 사이트를 방문하는 사용자를 타겟팅하는 방법에 대해 알아봅니다.
 title: 특정 시간에 내 사이트를 방문하는 방문자를 타겟팅할 수 있습니까?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 814d545d-baee-4f8b-a2ed-ed68fceaeb7f
 TQID: https://experienceleague.adobe.com/EilEXJtLuzmytW8OmhGbhOTfsVxx4WuTKfT6zgmFYdc
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 454
-ht-degree: 24%
-
+source-wordcount: '456'
+ht-degree: 26%
 ---
-
 # [!UICONTROL 시간대]
 
 [!DNL Adobe Target]의 시작 및 종료 날짜 및 시간을 특정 시간대 동안 사이트를 방문하는 타겟 사용자에 추가할 수 있습니다. 또한 주/요일 분할 선택 사항을 설정하여 대상 타깃팅을 위한 반복 패턴을 만들 수도 있습니다.
@@ -43,7 +43,7 @@ ht-degree: 24%
    >
    >다음 사항을 고려하십시오.
    >
-   >* 시작/종료 날짜의 시간대는 GMT +/- NN:NN(으)로 표시됩니다. 여기서 NN:NN은(는) GMT로부터의 오프셋으로서, 방문자의 시간대가 아닌 계정 수준 시간대를 반영합니다. 예를 들어, 캘리포니아 시간대는 GMT -08:00(으)로 표시됩니다.
+   >* 시작/종료 날짜의 시간대는 GMT +/- NN:NN(으)로 표시됩니다. 여기서 NN:NN은(는) GMT로부터의 오프셋으로서, 방문자의 시간대가 아닌 계정 수준 시간대를 반영합니다. 예를 들어, 캘리포니아 시간대는 GMT -08:00로 표시됩니다.
    >
    >* [!DNL Target] 시간 대상은 일광 절약 시간제(DST) 변경을 고려하지 않습니다. 일광 절약 시간 변경 사항을 고려하려면 대상을 수동으로 다시 저장해야 합니다.
 
@@ -57,7 +57,7 @@ ht-degree: 24%
 
    >[!NOTE]
    >
-   >[!UICONTROL 주/요일 분할]에 대한 시간대는 GMT +/- NN:NN(으)로 표시됩니다. 여기서 NN:NN은(는) GMT로부터의 오프셋으로서, 방문자의 시간대가 아닌 계정 수준 시간대를 반영합니다. 예를 들어 태평양 일광 절약 시간제에 대한 캘리포니아 시간대는 GMT -07:00(으)로 표시됩니다.
+   >[!UICONTROL 주/요일 분할]에 대한 시간대는 GMT +/- NN:NN(으)로 표시됩니다. 여기서 NN:NN은(는) GMT로부터의 오프셋으로서, 방문자의 시간대가 아닌 계정 수준 시간대를 반영합니다. 예를 들어 태평양 일광 절약 시간제에 대한 캘리포니아 시간대는 GMT -07:00로 표시됩니다.
 
 1. (선택 사항) 대상에 대한 추가 규칙을 설정합니다.
 
@@ -73,3 +73,5 @@ ht-degree: 24%
 * 대상 카테고리 정의
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

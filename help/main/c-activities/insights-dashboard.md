@@ -3,6 +3,8 @@ keywords: 활동;활동;통찰력 대시보드
 description: '[!UICONTROL Adobe Target 대시보드]를 통해 조직에서 시간이 지남에 따라 [!DNL Target]을(를) 사용하는 방식을 한눈에 표시하여 살펴볼 수 있습니다.'
 title: Adobe Target 통찰력 대시보드
 feature: Activities
+role: User, Leader
+level: Beginner
 exl-id: 042befcd-025b-4592-a6b2-5dc0b952b031
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 6efa6b7a-8062-5c41-aef4-b4853cc306ae
     internal-label: Activities
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '858'
 ht-degree: 1%
@@ -122,3 +124,4 @@ ht-degree: 1%
 
 **[!UICONTROL 시간 경과에 따른 활동]** 그래프는 실험 프로그램에서 트렌드, 스파이크 또는 조용한 기간을 식별할 수 있도록 선택한 시간 범위에서 만들어지고 수정되고 게시된 활동의 수를 추적합니다.
 
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-insights-dashboard.md}}

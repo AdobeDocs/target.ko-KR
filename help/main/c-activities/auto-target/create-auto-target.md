@@ -4,6 +4,8 @@ description: '[!UICONTROL 시각적 경험 작성기] (VEC)를 사용하여 [!UI
 title: '[!UICONTROL 자동 타겟] 활동을 만드는 방법'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: 5521740c-eee2-4ba2-8931-cf56d56a4561
 TQID: 'https://experienceleague.adobe.com/qbt-h-4C4uVz6r6xmwKmSeU-RuBdWikmtDQq40dBq9k'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 5f78680bff6489e51d7f0afb6db1c9360f5cb6d1
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1168'
 ht-degree: 12%
@@ -173,3 +175,5 @@ ht-degree: 12%
 1. **[!UICONTROL 저장 및 닫기]** 또는 **[!UICONTROL 저장]**&#x200B;을 클릭합니다.
 
 활동을 만든 후 **[!UICONTROL 개요]** 탭에는 활동의 다이어그램을 포함하여 활동에 대한 정보가 표시됩니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-create-auto-target.md}}

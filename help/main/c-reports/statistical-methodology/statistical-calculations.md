@@ -3,6 +3,8 @@ keywords: 보고서;통계 방법론;통계 계산;통계;평균;전환율;방�
 description: '[!DNL Adobe Target]의 수동 [!UICONTROL A/B 테스트] 활동에 사용되는 통계 계산에 대해 알아봅니다.'
 title: '[!UICONTROL A/B 테스트] 활동에 사용된 통계 계산에 대해 어떻게 알 수 있습니까?'
 feature: Reports
+role: User
+level: Experienced
 exl-id: 5f7377b9-0567-4b6f-8968-4696b2088d0a
 TQID: 'https://experienceleague.adobe.com/LEFFg6KjhxYM0jMRGOPcHwLzZ07SOBh-Faf3JK3Pfn4'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e62cab5f2a4ac7d18bdb6847784a06b37513624a
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1506'
 ht-degree: 1%
@@ -182,3 +184,5 @@ Welch&#39;s t-test의 경우, 자유도는 다음과 같이 계산된다.
 [다운로드한 CSV 보고서](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)는 원시 데이터만 포함하며 A/B 테스트에 사용되는 방문자당 수입, 상승도 또는 신뢰도와 같이 계산된 지표는 포함하지 않습니다.
 
 이러한 통계 수량을 계산하려면 [!DNL Target] [Complete Confidence Calculator](/help/main/assets/complete_confidence_calculator.xlsx) Excel 파일을 다운로드하여 활동의 값을 입력하십시오.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-statistical-methodology-statistical-calculations.md}}

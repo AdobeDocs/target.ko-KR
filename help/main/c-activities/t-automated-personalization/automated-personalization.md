@@ -4,6 +4,8 @@ description: 고급 머신 러닝을 사용하여 각 방문자에게 다양한 
 title: AP([!UICONTROL Automated Personalization]) 활동이란 무엇입니까?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Automated Personalization
+role: User
+level: Beginner, Intermediate
 exl-id: 3654dce4-0d6c-42a3-8be7-e081ec478075
 TQID: 'https://experienceleague.adobe.com/BBtKgNRTlqNFFoAjr1LQkhHyZeAlXG2h8D7bsndh4kQ'
 product_v2:
@@ -38,7 +40,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '908'
 ht-degree: 15%
@@ -94,3 +96,5 @@ ht-degree: 15%
 * 모든 활동 유형에 적용되는 3단계 안내가 있는 워크플로 설명
 
 >[!VIDEO](https://video.tv.adobe.com/v/30520?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-automated-personalization-automated-personalization.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: 타깃팅;a4t;지역;지리 기반의 타깃팅;지리 기반의 타깃팅 정확도;국가;주/시/도;도시;우편 번호;dma;이동통신사;도시 코드;지역 코드;국가 코드;대도시 코드;프로필 스크립트;지리 기반의 타깃팅 프로필 스크립트;지리 기반의 타깃팅 모바일
-description: ' [!DNL Adobe Target] 에서 지리적 위치에 따라 사용자를 타깃팅하는 대상을 만드는 방법을 알아봅니다.'
+description: 지리적 위치에 따라 사용자를 타깃팅하기 위해 [!DNL Adobe Target]에서 대상을 만드는 방법을 알아봅니다.
 title: 위치에 따라 방문자를 타깃팅할 수 있습니까?
 feature: Audiences
+role: User, Developer
+level: Intermediate
 solution: Target,Analytics
 exl-id: e4a71a4d-e8f3-4f94-a1a7-fd250f4d5095
 TQID: https://experienceleague.adobe.com/1ksd0-jtTMia-wqAfr6SxPqGVgd9t17dKSEyYrfYp1U
@@ -19,13 +21,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1078
+source-wordcount: '1079'
 ht-degree: 40%
-
 ---
-
 # 지역
 
 지리적 위치에 따라 사용자를 타깃팅하려면 [!DNL Adobe Target]의 대상을 사용하십시오.
@@ -197,3 +197,5 @@ AOL이 트래픽을 프록싱하는 방식으로 인해 [!DNL Target]은(는) �
 * 대상 카테고리 정의
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

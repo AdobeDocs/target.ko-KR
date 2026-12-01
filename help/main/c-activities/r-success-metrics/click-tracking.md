@@ -3,6 +3,8 @@ keywords: 클릭 추적;클릭 수 추적;클릭 수;AppMeasurement
 description: '[!DNL Adobe Target]을(를) 통해 요소에 대한 클릭 수를 성공 지표로 추적하는 방법에 대해 알아봅니다.'
 title: 클릭 추적이란?
 feature: Success Metrics
+role: User
+level: Intermediate
 exl-id: 9181424b-179e-49fc-b760-b764a0c3458a
 TQID: 'https://experienceleague.adobe.com/Nk1MANDrtYMHmUQfcJi-gT-HoW1j--sikurxSloM2LU'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1004'
 ht-degree: 40%
@@ -151,3 +153,5 @@ ht-degree: 40%
 * 클릭 추적 지표 빌드
 
 >[!VIDEO](https://video.tv.adobe.com/v/3507820?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-click-tracking.md}}

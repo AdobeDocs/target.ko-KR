@@ -4,6 +4,8 @@ description: CSV 파일을 업로드하여 Adobe [!DNL Target] 권장 사항에�
 title: 사용자 지정 기준 업로드
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: User, Developer
+level: Experienced
 exl-id: 33434121-e0ae-4b82-b1dd-78b9738026cb
 TQID: 'https://experienceleague.adobe.com/8gSKOQxHGB5TPe6vdhjgy5sAFxN8O7dodITo7wgrR50'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '671'
 ht-degree: 14%
@@ -91,3 +93,5 @@ ht-degree: 14%
   | 자격 증명 오류 | 서버의 활성 계정에 대한 유효한 사용자 및 암호를 제공합니다. |
   | 디렉토리를 찾을 수 없음 | 서버에 존재하는 디렉토리를 지정합니다. |
   | 파일을 찾을 수 없음 | 지정한 디렉터리의 서버에 있는 파일의 이름을 입력하십시오. |
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-csv.md}}

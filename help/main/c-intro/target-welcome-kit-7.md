@@ -3,6 +3,8 @@ keywords: 시작 키트, 대상 환영 키트, 소개, 소개, 시작
 description: 이제 Adobe [!DNL Target]에서 첫 번째 활동을 시작하여 투자 대비 ROI를 얻을 수 있습니다.
 title: Target에서 내 첫 번째 활동을 만들어야 합니다. 무엇부터 시작합니까?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 4d07b088-a577-4c82-b35f-18d0be8428d8
 TQID: 'https://experienceleague.adobe.com/q9wWzcT6SV-CjcPBnxGmf4Nqwh8hIFBclxBo5O8nQ-M'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1754'
 ht-degree: 69%
@@ -127,3 +129,5 @@ A/B 테스트 설정 워크플로의 두 번째 단계에서 [자동 타겟](/he
 ## [!DNL Target]을 열고 활동 만들기 및 시작
 
 Activity Planner를 작성했습니다. 이제 솔루션을 시작하고 활동을 구축해야 합니다. [!DNL Target]을(를) 사용하면 [!UICONTROL 시각적 경험 작성기]에서 웹 페이지를 쉽게 수정할 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-7.md}}

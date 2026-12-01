@@ -3,6 +3,8 @@ keywords: Target;보고서;보고서 설정;사전 설정;target 사전 설정;�
 description: 지표, 대상, 날짜 범위 등을 포함하여 Adobe Target에서 보고서 설정을 구성하는 방법에 대해 알아봅니다.
 title: 보고서 설정을 구성하는 방법
 feature: Reports
+role: User
+level: Beginner, Intermediate
 exl-id: 337579d1-c678-43b6-9e80-b5abe159c2d3
 TQID: 'https://experienceleague.adobe.com/Nz7EFST7BeVE2FqfFkbWnp-hRJug7HPlOodak73H-Uo'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '1937'
 ht-degree: 43%
@@ -271,3 +273,5 @@ MVT(다변량 테스트) 활동에 대한 위치별 기여도를 표시하도록
 회색으로 처리된 경험 중 하나를 마우스로 가리키면 그 경험에 해당하는 새로운 회색 그래프 선이 그래프에 임시로 표시됩니다.
 
 경험 R에 대한 플롯 라인을 표시하고 경험 P에 대한 라인을 표시하지 않으려 한다고 가정합니다. Experience P의 이름을 클릭하여 선택을 취소한 다음, 아래와 같이 Experience R의 이름을 클릭하여 선택할 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-report-settings.md}}

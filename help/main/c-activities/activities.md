@@ -3,6 +3,8 @@ keywords: 활동 목록;활동;활동;활동 유형;활동 편집;활동 작업;
 description: '[!DNL Adobe Target] 활동을 통해 특정 대상자에 대한 콘텐츠를 개인화하고 페이지 디자인을 테스트합니다.'
 title: '[!DNL Target]을(를) 사용하여 콘텐츠를 개인화하고 페이지 디자인을 테스트하려면 어떻게 해야 합니까?'
 feature: Activities
+role: User
+level: Beginner
 exl-id: 7e61525d-b2db-44f6-a7c2-df5a8d28eca2
 TQID: 'https://experienceleague.adobe.com/q3-Z8r2eEWTISBkZBBJTJ8XarLi-lTa2qsqj961hhEQ'
 product_v2:
@@ -28,7 +30,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2762'
 ht-degree: 21%
@@ -186,3 +188,5 @@ ht-degree: 21%
 활동에서 이러한 항목의 수를 늘리면 [!DNL Target]에서 활동을 동기화하는 데 걸리는 시간도 늘어납니다.
 
 **[!UICONTROL 시각적 경험 작성기]**(VEC)의 추가 제한에 대해서는 [시각적 경험 작성기 제한 사항](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#section_F33C2EA27F2E417AA036BC199DD6C721)을 참조하십시오.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-activities.md}}

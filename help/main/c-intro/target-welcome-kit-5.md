@@ -3,6 +3,8 @@ keywords: 시작 키트, 대상 환영 키트, 소개, 소개, 시작
 description: Adobe Target을 사용하여 테스트 및 개인화 활동에 대한 아이디어와 영감을 어디서 찾을 수 있습니까?
 title: 테스트 및 개인화 노력에 대한 영감을 어디에서 찾을 수 있습니까?
 feature: Overview
+role: User
+level: Beginner
 exl-id: ac4eb710-3f8b-417f-ad8a-ebe48771170d
 TQID: 'https://experienceleague.adobe.com/8pCTZy1NR9Pt-TEWZFDinlS66fxhlYybFe69QrpMyT4'
 product_v2:
@@ -25,7 +27,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1077'
 ht-degree: 91%
@@ -96,3 +98,5 @@ A/B 테스트를 실행할 때 선택의 역설에 대해 생각해 보고 다�
 * 최소 결과 신뢰 수준: 결과가 90% 이상의 신뢰도에 도달할 때까지 테스트 활동을 실행합니다.
 * 경험당 최소 전환 수: 경험당 최소 500개의 전환이 있을 때까지 테스트 활동을 실행합니다.
 * 결과의 일관성: [!DNL Target]의 그래프 보기에서 결과를 보고 일관되고 안정적인지 확인합니다.
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-5.md}}

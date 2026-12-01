@@ -1,9 +1,11 @@
 ---
 keywords: 최적화;개인화;adobe 여정 최적화 프로그램;ajo;사용 사례;시나리오;콘텐츠 변경/ab 테스트;프로필 속성;이미지 변경;이미지 교체
 description: Adobe Journey Optimizer의 효과적인 A/B 테스트 콘텐츠 변경 사항 비밀 잠금 해제
-title: ' [!DNL Adobe Journey Optimizer]의 A/B 테스트를 통한 콘텐츠 변경'
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#beta newtab=true" tooltip=" [!DNL Adobe Target]의 Beta 기능"
+title: '[!DNL Adobe Journey Optimizer]에서 A/B 테스트를 통한 콘텐츠 변경'
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#beta newtab=true" tooltip="[!DNL Adobe Target]의 Beta 기능은 무엇입니까?"
 feature: Integrations
+role: User
+level: Intermediate
 hide: true
 hidefromtoc: true
 exl-id: e5aed7cd-7701-4133-ac7c-98e528c8a763
@@ -27,13 +29,11 @@ topic_v2:
     internal-label: Personalization
   - id: fc314d1d-7cb9-4a38-8dbd-8f9b6478f40d
     internal-label: Content strategy
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 0a5bc47bcf8c00d3652a321e2b5d5f71cefb7a68
 workflow-type: tm+mt
-source-wordcount: 954
+source-wordcount: '964'
 ht-degree: 1%
-
 ---
-
 # [!DNL Adobe Journey Optimizer]에서 A/B 테스트를 통한 콘텐츠 변경
 
 이 사용 사례는 [!DNL Adobe Journey Optimizer]에서 효과적인 A/B 테스트 콘텐츠 변경 내용에 대한 비밀을 잠금 해제하는 데 도움이 됩니다.
@@ -145,5 +145,7 @@ ht-degree: 1%
 
 >[!MORELIKETHIS]
 >
->*Journey Optimizer 설명서*&#x200B;에서 [웹 디자이너와 작업](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}
->*Journey Optimizer 자습서*&#x200B;에서 >[캠페인 만들기](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank}
+>*Journey Optimizer 설명서에서 [웹 디자이너와 작업](https://experienceleague.adobe.com/ko/docs/journey-optimizer/using/channels/web/author-web-pages/web-visual-editor){target=_blank}*
+>[*Journey Optimizer 자습서*&#x200B;에서 캠페인 만들기](https://experienceleague.adobe.com/ko/docs/journey-optimizer-learn/tutorials/create-campaigns/create-a-campaign){target=_blank}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-ajo-content-change-using-ajo.md}}

@@ -3,6 +3,8 @@ keywords: 대상자;대상자 규칙;대상자 만들기;대상자 작성;대상
 description: '[!DNL Adobe Target]에서 대상을 사용하는 방법을 알아봅니다.'
 title: 대상 목록은 어떻게 사용합니까?
 feature: Audiences
+role: User
+level: Beginner, Intermediate
 exl-id: 7af7f101-f550-4fdc-bcd9-90e4107b0415
 TQID: https://experienceleague.adobe.com/nILXQc8jdwte7CL1S0v7NDmyeh72N8yeI-gwBP2wz8g
 product_v2:
@@ -20,7 +22,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '847'
 ht-degree: 27%
@@ -140,3 +142,5 @@ Keep the following points in mind as you work with imported audiences:
 * 활동에서 수동 보고에 대상 사용
 
 >[!VIDEO](https://video.tv.adobe.com/v/30527?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-audiences.md}}

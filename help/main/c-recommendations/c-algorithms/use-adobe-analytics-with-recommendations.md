@@ -4,6 +4,8 @@ description: '[!DNL Target Recommendations]에서 동작 데이터 원본으로 
 title: 추천와 함께 Adobe Analytics 사용
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: d2b7e840-9546-4a8e-bec4-1ebea5a79672
 TQID: 'https://experienceleague.adobe.com/2ryixOT-YoKjDlMbqs8g2DJElNVmlCUFhbdZzpfSnNs'
 product_v2:
@@ -24,7 +26,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 374d176c5c40826d958a8b87d220422466433690
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '736'
 ht-degree: 1%
@@ -100,3 +102,5 @@ ht-degree: 1%
 1. **[!UICONTROL 저장]**&#x200B;을 클릭합니다.
 
 피드 만들기에 대한 자세한 내용은 [피드 만들기](/help/main/c-recommendations/c-products/feeds.md#steps)를 참조하십시오.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-use-adobe-analytics-with-recommendations.md}}

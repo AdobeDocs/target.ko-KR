@@ -3,6 +3,8 @@ keywords: 권장 사항;오퍼;미리 보기;시작;상태;기준;알고리즘
 description: 활동을 시작하기 전에 결과를 사용할 수 있도록 Adobe [!DNL Target] 권장 사항 활동을 미리 보는 방법에 대해 알아봅니다.
 title: 권장 사항 활동을 미리 보고 시작하려면 어떻게 합니까?
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: 60391778-4d48-4c41-a7c5-fedcfabf2530
 TQID: 'https://experienceleague.adobe.com/21swhpZie0QN09m0LB7VwVO-9U6GWxQ0kbthPlnns18'
 product_v2:
@@ -21,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -157,3 +159,5 @@ CSV 다운로드 파일은 백엔드 기준 실행 후 생성된 결과를 일�
 1. 수정된 활동을 일시 중지하고(활동 2), 설정 및 기준을 원래 활동(활동 1)으로 전환합니다.
 1. 원래 활동(활동 1)을 미리 보고 결과가 원하는 대로 표시되는지 확인합니다.
 1. 원래 활동을 다시 활성화합니다(활동 1).
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-previewing-and-launching-your-recommendations-activity.md}}

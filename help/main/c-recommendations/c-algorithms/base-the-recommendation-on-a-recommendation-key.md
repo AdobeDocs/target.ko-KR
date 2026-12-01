@@ -3,6 +3,8 @@ keywords: 권장 사항 키;권장 사항 논리;현재 범주;사용자 지정 
 description: 방문자 행동 컨텍스트를 사용하여 [!UICONTROL 권장 사항] 활동에서 관련 결과를 표시하는 키를 기반으로 권장 사항을 사용하는 방법에 대해 알아봅니다.
 title: '[!UICONTROL 권장 사항 키]를 기반으로 [!UICONTROL 권장 사항]을(를) 만들려면 어떻게 합니까?'
 feature: Recommendations
+role: User
+level: Intermediate
 mini-toc-levels: 2
 exl-id: 49764f18-88fb-41be-b2a0-e7ced9de742c
 TQID: 'https://experienceleague.adobe.com/1gI3rMMf9s5ogc4BvBz4fMUqxed1Nqad0XoaR8SlU58'
@@ -26,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -243,3 +245,5 @@ if (tier) return tier;
 사이트 친화성이 낮으면 다양한 제품 컬렉션과 다양한 사이트 동작을 보유한 고객에게 최상의 결과를 제공할 수 있습니다.
 
 이 논리는 권장 사항 키 **[!UICONTROL 현재 항목]**, **[!UICONTROL 마지막으로 구매한 항목]**, **[!UICONTROL 마지막으로 본 항목]**, **[!UICONTROL 가장 많이 본 항목]**&#x200B;과 함께 사용할 수 있습니다.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-base-the-recommendation-on-a-recommendation-key.md}}

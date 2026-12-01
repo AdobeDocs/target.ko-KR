@@ -1,8 +1,10 @@
 ---
 keywords: 변수;프로필;매개 변수;내장 프로필;메서드;URL 변수;지역 프로필;타사 프로필;mbox 변수;캠페인 변수;고객 속성
 description: Adobe Target의 프로필 스크립트에 유용한 다양한 프로필, 변수 및 매개 변수 목록을 봅니다.
-title: ' [!DNL Target]에 사용되는 프로필, 변수 및 매개 변수는 무엇입니까?'
+title: '[!DNL Target]에서 사용할 프로필, 변수 및 매개 변수는 무엇입니까?'
 feature: Audiences
+role: User, Developer
+level: Experienced
 exl-id: 96ef9a56-fe76-428e-a164-c01829fdf45d
 TQID: https://experienceleague.adobe.com/YMF4eXnu758kloK--c2mBzP-rwLBNRO2jLoV6s-P5JM
 product_v2:
@@ -25,13 +27,11 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 699
+source-wordcount: '699'
 ht-degree: 59%
-
 ---
-
 # 프로필 및 변수 용어집
 
 이 페이지에는 프로필 스크립트에 유용한 프로필, 변수 및 매개 변수가 나열됩니다.
@@ -116,3 +116,5 @@ ht-degree: 59%
 고객 속성이 `crs.get('<Datasource Name>.<Attribute name>')`.
 
 이러한 속성이 프로필 스크립트에서 토큰으로 사용되거나 프로필 스크립트가 없어도 오퍼에서 직접 토큰으로 사용될 수도 있습니다. 토큰은 `${crs.datasourceName.attributeName}` 형식이어야 합니다. `datasourceName`의 공백은 API 호출에서 제거됩니다.
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-variables-profiles-parameters-methods.md}}

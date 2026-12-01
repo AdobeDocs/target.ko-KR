@@ -3,6 +3,8 @@ keywords: 시작 키트, 대상 환영 키트, 소개, 소개, 시작
 description: 테스트 및 개인화 전략의 일부로 Adobe [!DNL Target]을(를) 사용할 때 같은 실수를 하지 않도록 다른 사람의 실수를 통해 배우십시오.
 title: '[!DNL Target]을(를) 사용할 때 흔히 저지르는 실수는 무엇이며 어떻게 피할 수 있습니까?'
 feature: Overview
+role: User
+level: Beginner
 exl-id: 17f379bd-81d7-4f4e-b08d-aee42fe5e81f
 TQID: 'https://experienceleague.adobe.com/AKPsKnKLbro9zbfYTwUXvSq9MJ0ObQoWWHkPH6PYGos'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '404'
 ht-degree: 80%
@@ -50,3 +52,5 @@ ht-degree: 80%
 | [!DNL Target] 활동으로부터 부정적 또는 평범한 결과를 받음. | 활동이 테스트할 가치가 있는지 확인하십시오. |
 | 우수성이 검증된 경험을 하드 코딩하지 않음. | 활동 데이터를 사용하여 하드 코딩을 위한 승인을 얻으십시오. |
 | 테스트 팀 이외에는 결과를 공유하지 않음. | 런치앤런(Lunch &amp; Learn)을 포함하고 프로그램 대시보드를 개발하며, 이해 당사자 미팅을 예약하도록 커뮤니케이션을 확장하십시오. |
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-6.md}}

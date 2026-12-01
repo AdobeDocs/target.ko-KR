@@ -3,6 +3,8 @@ keywords: mvt;다변량 테스트;오퍼;조합
 description: Adobe [!DNL Target]의 [!UICONTROL VEC(시각적 경험 작성기)를 사용하여 [!UICONTROL 다변량 테스트] (MVT)에 포함할 오퍼를 만드는 방법을 알아봅니다.]
 title: MVT([!UICONTROL 다변량 테스트])에서 조합을 만들려면 어떻게 합니까?
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: 8b5883de-de76-403d-ae20-c933a8665555
 TQID: 'https://experienceleague.adobe.com/3vxuP07ZViE1etmmvBdYVHIOrtZqRZfL3nE5RMHo9rU'
 product_v2:
@@ -16,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '347'
 ht-degree: 29%
@@ -74,3 +76,5 @@ VEC를 사용하여 오퍼를 만들고 편집하는 방법에 대한 자세한 
 각 HTML 오퍼가 해당 위치에서 별도의 경험이 됩니다.
 
 테스트를 시작하기 전에 포함할 조합 수와 조합 검토 방법에 대한 권장 사항은 [다변량 테스트 모범 사례](/help/main/c-activities/c-multivariate-testing/best-practices.md#create)를 참조하십시오.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-t-create-multivariate-test-add-offers.md}}

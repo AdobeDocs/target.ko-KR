@@ -4,6 +4,8 @@ description: 모델 교육 및 모델 서비스를 포함하여 [!DNL Target Rec
 title: Target의 추천 알고리즘에 숨겨진 과학
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: User
+level: Experienced
 mini-toc-levels: 2
 exl-id: c156952b-8eda-491d-a68e-d3d09846f640
 TQID: 'https://experienceleague.adobe.com/goYsorjFUweT4Aw0XvzQSeiqON7orDcLntZaJliqGl4'
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -209,3 +211,5 @@ ht-degree: 0%
 ## 사용자 지정 기준
 
 사용자 지정 기준을 통해 고객은 [자신의 권장 사항을 Target에 업로드](/help/main/c-recommendations/c-algorithms/recommendations-csv.md)할 수 있습니다. 이렇게 하면 유연성을 제공하고 &quot;나만의 모델을 가져옴&quot; 기능을 사용할 수 있습니다. 사용자 지정 기준이 **[!UICONTROL 항목 기반]** 권장 사항의 오프라인 교육 부분을 대체합니다. 온라인 콘텐츠 게재 중에는 항목 기반 알고리즘처럼 동작합니다. 권장 사항을 검색하는 데 단일 키를 사용하고 비즈니스 규칙 및 필터가 적용됩니다.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-recommendations-algorithms.md}}

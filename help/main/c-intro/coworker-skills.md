@@ -3,10 +3,12 @@ keywords: Adobe Target;동료;AI;스킬;실험;권장 사항
 title: Adobe Target을 위한 동료 기술
 description: 활동 검색, 테스트 만들기, 분석, 대상 구성 및 권장 사항 문제 해결 등 Adobe Target에서 사용할 수 있는 동료 기술에 대해 알아봅니다.
 feature: Overview
+role: User
+level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '799'
 ht-degree: 2%
@@ -212,3 +214,5 @@ ht-degree: 2%
 * &quot;게재 또는 구성 문제가 내 권장 사항에 영향을 줍니까?&quot;
 
 >[!ENDSHADEBOX]
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-coworker-skills.md}}

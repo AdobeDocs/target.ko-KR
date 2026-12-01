@@ -3,6 +3,8 @@ keywords: 타깃팅;시각적 경험 작성기;vec;시각적 경험 작성기 �
 description: '[!UICONTROL 시각적 경험 작성기] (VEC)에서 문제를 해결하는 방법을 알아봅니다.'
 title: '[!UICONTROL 시각적 경험 작성기]와 관련된 문제를 해결하려면 어떻게 합니까?'
 feature: Visual Experience Composer (VEC)
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: ca251025-25e8-4e56-9b59-81310fc763c1
 TQID: 'https://experienceleague.adobe.com/VNkydzzU-WRRAL0pqQPOs-sKrY8a6DS5Go764UGh0Hs'
 product_v2:
@@ -27,7 +29,7 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '1150'
 ht-degree: 4%
@@ -165,3 +167,5 @@ VEC가 `<iframe>`에 웹 페이지를 로드하고 브라우저의 현재 보안
 편집기에서 페이지가 로드되는 동안 CSS 파일이 가시성에 영향을 주는지 확인하십시오. 예를 들어 페이지 본문의 `overflow: hidden` 속성은 스크롤 문제를 일으키거나 작성 메뉴를 방해하는 클릭 이벤트를 트리거할 수 있습니다.
 
 +++
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-r-troubleshoot-composer-troubleshooting-issues-related-to-the-visual-experience-composer-vec.md}}

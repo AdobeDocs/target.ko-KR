@@ -4,6 +4,8 @@ description: 항목(엔터티)을 사용자 프로필의 값과 비교하여 [!D
 title: 프로필 속성 일치
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: User
+level: Intermediate
 exl-id: d4b837af-771b-41b4-982b-f9f08e4753f2
 TQID: 'https://experienceleague.adobe.com/Gm91Mww5ylvNjUcmzp6KwxIG6LTibvI44LnW67KFzqk'
 product_v2:
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e8a9b6be04169ea3024673babb62085667fe8990
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '503'
 ht-degree: 5%
@@ -79,3 +81,5 @@ jobCity - equals - the value/text stored in - profile.usersCity
 웹 사이트에서 더 많은 대형 팬을 보는 것을 기반으로 하는 추천:
 
 ![대규모 팬 추천](/help/main/c-recommendations/c-algorithms/assets/large-fans.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-algorithms-profile-attribute-matching.md}}

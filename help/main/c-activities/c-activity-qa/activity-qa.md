@@ -3,6 +3,8 @@ keywords: qa;qa 모드; 활동 qa;qa url;qa url;미리 보기 url;미리 보기 
 description: Adobe [!DNL Target] QA URL을 사용하여, 변경되지 않는 미리 보기 링크를 통한 간편한 엔드 투 엔드 활동 QA, 선택적 대상 타깃팅, 라이브 활동 데이터에서 세그멘테이션된 상태를 유지하는 QA 보고를 수행하는 방법에 대해 알아봅니다.
 title: 활동을 QA하려면 어떻게 합니까?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: 5c606d61-6d13-4a9b-9a23-4840f1754d3c
 TQID: 'https://experienceleague.adobe.com/glE1Kx2xhqagq9v-SgSkdwr6lYwpioe4DlSkLRFQ0jI'
 product_v2:
@@ -29,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: ec6df29fa12dab229b89c061a9db3374e38c2152
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -219,3 +221,5 @@ Safari를 사용하거나 서드파티 쿠키를 차단하는 다른 브라우�
 | [!UICONTROL 경험 타기팅] (XT) | 예 | 예 | 예 |
 | [!UICONTROL 다변량 테스트] (MVT) | 예 | 예 | 예 |
 | [!UICONTROL 추천] | 예 | 예 | 예 |
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

@@ -1,8 +1,10 @@
 ---
 keywords: 프로필 스크립트;프로필 스크립트 속성;함께 수행할 수 없는 활동
-description: 프로필 속성을 사용하여 여러 활동을 비교하지만 동일한 방문자가 각 활동에 참여하지 않도록 하는 Adobe [!DNL Target] 의 테스트를 설정하는 방법에 대해 알아봅니다.
+description: 프로필 특성을 사용하여 여러 활동을 비교하지만 동일한 방문자가 각 활동에 참여하지 않도록 하는 테스트를 Adobe [!DNL Target]에서 설정하는 방법에 대해 알아봅니다.
 title: 함께 수행할 수 없는 활동을 테스트하는 데 프로필 스크립트를 사용할 수 있습니까?
 feature: Audiences
+role: User, Developer
+level: Intermediate, Experienced
 exl-id: b0b23887-3339-411e-9f5c-64f9d1ba778c
 TQID: https://experienceleague.adobe.com/9BA1U7UXUyrBWjUohZpXj-v-O-DepEISMFgkaDnVuPU
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 708
+source-wordcount: '709'
 ht-degree: 66%
-
 ---
-
 # 함께 수행할 수 없는 활동을 테스트하는 프로필 스크립트 사용
 
 [!DNL Adobe Target]의 프로필 특성을 사용하여 두 개 이상의 활동을 비교하지만 동일한 방문자가 각 활동에 참여하도록 허용하지 않는 테스트를 설정할 수 있습니다.
@@ -108,3 +108,5 @@ if (!user.get('threegroups')) {
     } 
 }
 ```
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-use-profile-scripts-to-test-mutually-exclusive-activities.md}}

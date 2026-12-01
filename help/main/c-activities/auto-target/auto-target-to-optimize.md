@@ -4,6 +4,8 @@ description: '[!UICONTROL 자동 타겟] 활동이 고객 프로필 및 유사�
 title: '[!UICONTROL 자동 타겟] 활동이란?'
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Auto-Target
+role: User
+level: Intermediate
 exl-id: 59ca30dc-45a0-4129-b832-84e1132d3b69
 TQID: 'https://experienceleague.adobe.com/uKmfIlOcT-tZgOjuvERXuif-Y5-2Jw3prtPbuBjv1is'
 product_v2:
@@ -36,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -168,3 +170,5 @@ A/B 활동 흐름 내의 이 선택 사항을 사용하면 머신 러닝을 사�
 **[!UICONTROL 자동 타겟]**&#x200B;에서도 광범위한 온라인 테스트 프레임워크를 제공합니다. multi-armed bandit는 [!DNL Adobe] 데이터 과학자와 연구원이 실제 환경에서 지속적으로 개선되는 이점을 이해할 수 있도록 하는 대규모 온라인 테스트 프레임워크의 일부입니다. 앞으로 이 테스트 베드를 통해 [!DNL Adobe]이(가) 데이터를 많이 사용하는 클라이언트에 머신 러닝 플랫폼을 열어 [!DNL Target] 모델을 늘릴 수 있습니다.
 
 보고에 대한 자세한 내용은 [보고 및 자동 타겟](/help/main/c-activities/auto-target/reporting-and-auto-target.md)을 참조하세요.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-auto-target-auto-target-to-optimize.md}}

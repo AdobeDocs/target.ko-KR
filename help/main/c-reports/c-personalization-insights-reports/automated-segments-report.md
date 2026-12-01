@@ -4,6 +4,8 @@ description: Adobe [!DNL Target] 개인화 모델로 정의되는 서로 다른 
 title: 자동화된 세그먼트 보고서란 무엇입니까?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Reports
+role: User
+level: Intermediate
 exl-id: d21517b7-770b-4618-9899-7ac4948c2a8b
 TQID: 'https://experienceleague.adobe.com/ZC68Nd--YErTUrEfPs3GOVUsG03-QiTjos81TPRr2Yg'
 product_v2:
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 3acd51a37f38ba67e60304fce606df948ecdd1f4
+source-git-commit: 9e4196027195539cbd7ececa1ebc02f463636c4f
 workflow-type: tm+mt
 source-wordcount: '2351'
 ht-degree: 56%
@@ -194,3 +196,5 @@ Personalization Insights 보고([!UICONTROL 자동화된 세그먼트] 및 [!UIC
 **세그먼트 카드에 속성이 표시되는 순서에 논리가 있습니까?**
 
 아니요, 카드 순서는 위에서 설명한 순위만 기준으로 합니다. 카드 내의 속성 순서는 논리를 기반으로 하지 않습니다.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-personalization-insights-reports-automated-segments-report.md}}

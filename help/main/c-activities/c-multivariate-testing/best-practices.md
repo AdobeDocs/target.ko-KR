@@ -3,6 +3,8 @@ keywords: mvt;다변량 테스트;다변량 테스트 모범 사례;mvt 모범 �
 description: '[!DNL Adobe Target]에서 [!UICONTROL 다변량 테스트] 활동을 만들고 실행할 때 발생할 수 있는 알려진 문제를 수정하고, 문제를 방지하고, 성능을 개선하는 방법을 알아봅니다.'
 title: '[!UICONTROL 다변량 테스트] 활동에 대한 모범 사례는 무엇입니까?'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: bcd15517-1b5f-4425-9404-1d7dd0689e28
 TQID: 'https://experienceleague.adobe.com/nQEf5GZ8-zVZakygPtMAYWk-xoJPdcycFbzCNKTqJ-k'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0ae6991a6a86854bd64a632070a1fcbe544cc606
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '868'
 ht-degree: 30%
@@ -104,3 +106,5 @@ ht-degree: 30%
 * **[!DNL Analytics] 기반 지표(회전자가 표시됨)를 사용하는 활동을 편집할 때 보고서 세트가 로드되지 않으면** 지표를 [!DNL Target] 지표로 전환한 다음 [!DNL Analytics] 기반 지표로 다시 전환합니다. 이제 보고서 세트가 로드됩니다.
 
 * **하나 이상의 A/B 테스트로 MVT 테스트를 실행합니다**. 원하는 결과에 가장 적합한 콘텐츠를 결정합니다. 목표 달성에 가장 유용한 위치 및 콘텐츠를 파악한 후에는 A/B 테스트를 실행하여 결과를 세분화할 수 있습니다. 예를 들어 어떤 위치가 가장 중요한지 알고 있는 경우 두 개의 특정 이미지를 서로 테스트하거나 call to action의 단어 또는 색상을 비교합니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-best-practices.md}}

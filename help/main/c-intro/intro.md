@@ -5,6 +5,8 @@ landing-page-description: 고객의 경험을 개인화하여 웹 및 모바일 
 short-description: 고객의 경험을 개인화하여 웹 및 모바일 사이트, 앱, 소셜 미디어 및 기타 디지털 채널에서 매출을 극대화할 수 있습니다.
 title: Target은 무슨 프로그램입니까?
 feature: Overview
+role: User, Leader
+level: Beginner
 exl-id: 0e729c71-618b-4ab8-93a3-d37e73ec2740
 TQID: 'https://experienceleague.adobe.com/Mr8fwY1FNfJShSezC50YX1QeBagmuovUySsQUO8jPqo'
 product_v2:
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
 workflow-type: tm+mt
 source-wordcount: '1510'
 ht-degree: 68%
@@ -203,3 +205,4 @@ Beta 기능을 설명하는 [!DNL Target] 가이드의 문서에는 각 페이�
 >[!VIDEO](https://video.tv.adobe.com/v/30520?captions=kor)
 
 
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}

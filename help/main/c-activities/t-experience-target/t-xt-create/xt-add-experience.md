@@ -3,6 +3,8 @@ keywords: 경험 만들기;경험 생성;우선순위;대상자;경험;시각적
 description: '[!DNL Adobe Target] [!UICONTROL 시각적 경험 작성기] (VEC)를 사용하여 [!UICONTROL 경험 타깃팅] (XT) 활동에서 페이지에서 경험을 만들고 편집하는 방법에 대해 알아봅니다.'
 title: '[!UICONTROL 경험 타깃팅] 활동에서 경험을 만들려면 어떻게 해야 합니까?'
 feature: Experience Targeting
+role: User
+level: Intermediate
 exl-id: ec3fcd93-5557-4f69-8f9c-4d00569188ad
 TQID: 'https://experienceleague.adobe.com/neRp-1hK4qnksT5dJA-A3HD-ShbbpuL2bjkB4He8qPQ'
 product_v2:
@@ -19,7 +21,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '900'
 ht-degree: 16%
@@ -123,3 +125,5 @@ ht-degree: 16%
 * 페이지 레이아웃 변경
 
 >[!VIDEO](https://video.tv.adobe.com/v/17399)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-experience-target-t-xt-create-xt-add-experience.md}}

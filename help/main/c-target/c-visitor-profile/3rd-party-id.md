@@ -3,6 +3,8 @@ keywords: mbox;mbox 타사 Id;프로필 동기화;프로파일 동기화;PCID
 description: 조직의 멤버십 ID 또는 충성도 프로그램과 같은 조직의 방문자 ID인 mbox3rdPartyID를 사용하는 방법에 대해 알아봅니다.
 title: mbox3rdPartyId에 대한 실시간 프로필 동기화를 사용하는 방법은 무엇입니까?
 feature: Audiences
+role: Developer
+level: Intermediate, Experienced
 exl-id: ed409225-fa35-49da-87d1-1770221f2ae0
 TQID: https://experienceleague.adobe.com/72tenrUdLD52p36hO1O70-zhr1Cg0jTVLfKXUR7iNhU
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
 source-wordcount: '742'
 ht-degree: 18%
@@ -80,3 +82,4 @@ ht-degree: 18%
   >
   >두 접근 방식을 서로 바꿔서 사용해야 하는 경우 `setCustomerID`/`customerIds`에서 사용하는 목록의 첫 번째 ID가 `thirdPartyId`/`mbox3rdPartyId`에서 사용하는 ID인지 또는 그 반대의 ID인지 확인하십시오.
 
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-3rd-party-id.md}}

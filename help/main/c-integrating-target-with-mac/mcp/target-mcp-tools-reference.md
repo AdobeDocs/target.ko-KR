@@ -23,18 +23,24 @@ level_v2:
     internal-label: Intermediate
   - id: d378ca77-2da1-4f39-ad92-1917fe974a38
     internal-label: Experienced
-source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
+source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
 workflow-type: tm+mt
-source-wordcount: '3804'
+source-wordcount: '3829'
 ht-degree: 14%
 ---
 # [!DNL Adobe Target] MCP 서버 도구 참조 {#target-mcp-tools-reference}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!DNL Adobe Target] MCP 서버가 노출하는 도구를 매개 변수, 반환 값 및 각 도구에 대한 예제 프롬프트와 함께 알아봅니다.
+
+>[!ENDSHADEBOX]
 
 >[!AVAILABILITY]
 >
 >[!DNL Adobe Target] MCP 서버는 **공개 Beta**&#x200B;의 모든 고객이 사용할 수 있습니다. 현재 **클라우드 웹**, **클라우드 데스크톱**, **클라우드 코드**, **커서** 및 **ChatGPT**&#x200B;에서 지원됩니다.
 
-이 페이지는 [!DNL Adobe Target] MCP 서버에서 노출된 모든 도구에 대한 전체 참조입니다. 각 도구에 대해 설명, 매개변수 세부 정보, 반환 값 및 예제 자연어 프롬프트를 찾을 수 있습니다. 설치 지침 및 사용 사례는 [시작하기](target-mcp-get-started.md) 및 [사용 사례 및 연습](target-mcp-use-cases.md)을 참조하세요.
+이 참조는 [!DNL Adobe Target] MCP 서버에서 노출된 모든 도구에 대해 설명합니다. 각 도구에는 설명, 매개변수, 반환 값 및 예제 자연어 프롬프트가 있습니다. 설치 지침 및 사용 사례는 [시작하기](target-mcp-get-started.md) 및 [사용 사례 및 연습](target-mcp-use-cases.md)을 참조하세요.
 
 >[!IMPORTANT]
 >
@@ -46,11 +52,11 @@ ht-degree: 14%
 
 ## 사전 요구 사항 {#tools-prerequisites}
 
-[!DNL Adobe Target] 역할에 따라 사용 가능한 도구가 결정됩니다.
+사용자의 [!DNL Adobe Target] 역할에 따라 사용 가능한 도구가 결정됩니다.
 
 * **관찰자** 역할 이상: 모든 읽기 전용 도구에 액세스
-* **편집기** 역할 이상: 읽기 도구 및 쓰기 도구(만들기, 업데이트)에 액세스
-* **승인자** 역할: 활성화 및 비활성화를 포함한 모든 도구에 액세스
+* **편집기** 역할 이상: 읽기 도구 및 쓰기 도구에 액세스(만들기, 업데이트)
+* **승인자** 역할: 활성화 및 비활성화를 포함한 모든 도구에 대한 액세스
 
 전체 설치 지침은 [시작](target-mcp-get-started.md)을 참조하세요.
 
@@ -183,7 +189,7 @@ ht-degree: 14%
 
 기존 A/B 테스트, 경험 타기팅 또는 Automated Personalization 활동을 업데이트합니다.
 
-읽기-수정-쓰기 패턴 사용: 현재 상태를 가져오고, 변경 사항을 병합하고, 유효성을 검사하고, 업데이트를 전송합니다. A/B 테스트, 경험 타기팅 및 Automated Personalization 활동을 지원합니다. 자동 할당, 다변량 테스트 및 권장 사항 활동은 읽기 전용입니다. 구조화된 `goal`, `audience_ids` 및 `additional_metrics` 매개 변수는 A/B 테스트 및 경험 타깃팅에 대해서만 지원됩니다. Automated Personalization 활동에는 일반 필드 병합 업데이트가 허용됩니다.
+읽기-수정-쓰기 패턴 사용: 현재 상태를 가져오고 요청된 변경 사항을 병합하고 유효성을 검사한 다음 업데이트를 보냅니다. A/B 테스트, 경험 타기팅 및 Automated Personalization 활동을 지원합니다. 자동 할당, 다변량 테스트 및 권장 사항 활동은 읽기 전용입니다. 구조화된 `goal`, `audience_ids` 및 `additional_metrics` 매개 변수는 A/B 테스트 및 경험 타깃팅에 대해서만 지원됩니다. Automated Personalization 활동에는 일반 필드 병합 업데이트가 허용됩니다.
 
 | 매개 변수 | 유형 | 필수 | 설명 |
 |---|---|---|---|
@@ -623,7 +629,7 @@ A/B 테스트, 경험 타깃팅, Automated Personalization, 자동 할당, 다�
 
 이름으로 활동을 검색하고 성과 보고서를 가져옵니다.
 
-활동 이름은 알지만 ID는 알지 못하는 경우 유용합니다.
+활동 이름은 알려져 있지만 ID는 알려져 있지 않은 경우에 유용합니다.
 
 | 매개 변수 | 유형 | 필수 | 설명 |
 |---|---|---|---|
@@ -792,7 +798,7 @@ ID별로 특정 엔티티의 모든 수정 사항을 가져옵니다.
 | `key` | string | 예(만들기/업데이트, 대부분의 유형) | 권장 사항 키(예: `CURRENT`, `LAST_VIEWED`, `LAST_PURCHASED`, `MOST_VIEWED`, `PROFILE_ATTRIBUTE`) |
 | `type` | string | 예(만들기/업데이트, 대부분의 유형) | 권장 사항 논리(예: `VIEWED_BOUGHT`, `BOUGHT_CF`, `VIEWED_CF`, `SITE_AFFINITY`, `SIMILARITY`) |
 | `configuration` | 오브젝트 | 예(만들기/업데이트) | 포함 규칙, 속성 가중치, 가격 필터 및 기타 제품군별 설정 |
-| `daysCount` | string | 다양함 | 이전 시간 범위를 고려했습니다(예: `ONE_DAY`에서 `TWO_MONTHS`). |
+| `daysCount` | string | 다양함 | 이전 시간 범위 고려(예: `ONE_DAY`에서 `TWO_MONTHS`) |
 
 `list_target_criteria` 및 `get_target_criteria`이(가) 최소 제품군 간 기준 메타데이터(`id`, `name`, `criteriaTitle`, `criteriaGroup`)를 반환합니다. `criteria_type`과(와) 함께 `list_target_criteria_by_type`/`get_target_criteria_by_type`(또는 `create_target_criteria`/`update_target_criteria`)을(를) 사용하여 유형별 전체 구성으로 작업하십시오. 필드 요구 사항은 제품군마다 다릅니다. 전체 유형별 스키마는 [!DNL Adobe] [Recommendations API 참조](https://developer.adobe.com/target/administer/recommendations-api/){target="_blank"}를 참조하십시오.
 
@@ -925,7 +931,7 @@ ID별로 특정 엔티티의 모든 수정 사항을 가져옵니다.
 
 ## 관련 리소스 {#tools-related}
 
-* [MCP 클라이언트 작업](target-mcp.md)
+* [개요](target-mcp.md)
 * [[!DNL Adobe Target] 관리 API 참조](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-tools-reference.md}}

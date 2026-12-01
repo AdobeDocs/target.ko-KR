@@ -1,8 +1,10 @@
 ---
 keywords: 고객 관계 관리;고객 레코드 서비스;crs;crm;mbox3rdpartyid;고객 속성;타깃팅;csv;crm;adobe experience cloud 사람
-description: ' [!DNL Adobe Target]의 콘텐츠 타겟팅을 위해 CRM(고객 관계 관리) 데이터베이스에서 엔터프라이즈 고객 데이터를 사용하는 방법을 알아봅니다.'
+description: '[!DNL Adobe Target]에서 콘텐츠 타겟팅을 위해 CRM(고객 관계 관리) 데이터베이스에서 엔터프라이즈 고객 데이터를 사용하는 방법을 알아봅니다.'
 title: 고객 속성이란 무엇이며 어떻게 사용해야 합니까?
 feature: Audiences
+role: User, Admin, Developer
+level: Intermediate, Experienced
 exl-id: 4a36230a-ae86-42a2-b6fe-60e7ab45e1a8
 TQID: https://experienceleague.adobe.com/Ahg5FSw4ugzcnpccVs6s5r5JMe37Oet4lEbC8CS21u4
 product_v2:
@@ -26,13 +28,11 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
 workflow-type: tm+mt
-source-wordcount: 1617
+source-wordcount: '1617'
 ht-degree: 29%
-
 ---
-
 # 고객 속성
 
 [!DNL Adobe Experience Cloud People] 서비스에서 고객 특성을 사용하여 [!DNL Adobe Target]의 콘텐츠 타겟팅을 위해 고객 관계 관리(CRM) 데이터베이스의 엔터프라이즈 고객 데이터를 사용하는 방법에 대한 정보입니다.
@@ -52,8 +52,8 @@ ht-degree: 29%
 * [!DNL People] 서비스에서 [!UICONTROL 고객 특성] 기능을 사용하기 전에 충족해야 하는 몇 가지 필수 요구 사항이 있습니다. 자세한 내용은 *Experience Cloud 인터페이스 및 관리* 안내서의 [고객 특성](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=ko#section_BD38693AFBF34926BA28E964963B4EA0)에서 &quot;고객 특성을 업로드하기 위한 사전 요구 사항&quot;을 참조하십시오.
 * *Experience Cloud 인터페이스 및 관리* 안내서의 [고객 특성 데이터 파일 및 소스](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ko-KR)에 설명된 대로 파일 업로드에 대한 제한 사항을 숙지하십시오. 모범 사례:
 
-   * 하나의 대용량 파일을 업로드합니다([지정된 제한](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ko-KR) 내). 작은 여러 파일보다 큰 단일 파일이 선호됩니다.
-   * 업로드를 여러 파일로 분할해야 하는 경우 새 파일을 제출하기 전에 파일이 완전히 처리되었는지 확인하십시오. 배치에서 다음 파일을 제출하기 전에 배치의 각 파일이 완전히 처리되었는지 확인합니다.
+  * 하나의 대용량 파일을 업로드합니다([지정된 제한](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ko-KR) 내). 작은 여러 파일보다 큰 단일 파일이 선호됩니다.
+  * 업로드를 여러 파일로 분할해야 하는 경우 새 파일을 제출하기 전에 파일이 완전히 처리되었는지 확인하십시오. 배치에서 다음 파일을 제출하기 전에 배치의 각 파일이 완전히 처리되었는지 확인합니다.
 
 * [!DNL Adobe]은(는) CRM 데이터베이스의 고객 특성(방문자 프로필) 데이터 100%가 [!DNL Experience Cloud]에 온보딩되어 [!DNL Target]에서 타깃팅에 사용될 수 있다고 보장하지 않습니다. 현재 설계에서는 적은 비율의 데이터(대규모 프로덕션 배치의 최대 0.1%)가 온보딩되지 않을 수 있습니다.
 * [!DNL Experience Cloud]에서 [!DNL Target]&#x200B;(으)로 가져온 고객 특성 데이터의 수명은 기본적으로 14일인 방문자 프로필의 수명에 따라 다릅니다. 자세한 내용은 [방문자 프로필 라이프타임](/help/main/c-target/c-visitor-profile/visitor-profile-lifetime.md#concept_D9F21B416F1F49159F03036BA2DD54FD)을 참조하세요.
@@ -209,3 +209,5 @@ Target에서 고객 특성 데이터를 찾을 수 없는 경우 지난 *x*&#x20
 이 비디오는 오프라인 CRM, 헬프 데스크, POS 및 기타 마케팅 데이터를 [!DNL Experience Cloud People] 서비스로 가져와서 알려진 ID를 사용하여 방문자와 연결하는 방법을 보여 줍니다.
 
 >[!VIDEO](https://video.tv.adobe.com/v/17802t1/)
+
+{{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-working-with-customer-attributes.md}}

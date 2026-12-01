@@ -3,8 +3,10 @@ keywords: 샘플 크기 계산기;A/B;자동 할당;통계적 중요도;트래�
 description: Adobe Target 샘플 크기 계산기 를 사용하여 실험 기간, 트래픽 볼륨 또는 최소 감지 가능한 효과를 추정하십시오.
 title: 샘플 크기 계산기
 feature: Activities
+role: User
+level: Intermediate, Experienced
 badge: label="Beta" type="Informative"
-source-git-commit: 39876928cad809220f39c0ffe104edf9422e2773
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1632'
 ht-degree: 34%
@@ -180,3 +182,5 @@ Adobe Analytics 또는 Customer Journey Analytics 데이터에 의존하는 A/B 
 ![](assets/calculator-cja-analytics-4.png)
 
 계산기는 실험을 계획하기 위한 추정치를 제공한다. 활동 실행 시간을 결정할 때 실험 설계, 예상 트래픽, 기준 성능 및 통계 요구 사항과 함께 결과를 사용합니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-sample-size-calculator.md}}

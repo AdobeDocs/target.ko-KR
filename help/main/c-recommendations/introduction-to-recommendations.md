@@ -4,6 +4,8 @@ description: 이전 사용자 활동이나 기타 알고리즘을 기반으로 �
 title: 추천 활동이란 무엇입니까?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: User
+level: Beginner
 exl-id: bc4d9a46-ea21-4687-b8a0-7f2e1dc33ebf
 TQID: 'https://experienceleague.adobe.com/6jmXI9CsdCnyyQrQXKzq5WF8OQPQSCbE2Zb8AnpUvks'
 product_v2:
@@ -32,7 +34,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 4f38c80880eedd9b966cdb2f178f408bb529b60c
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1633'
 ht-degree: 9%
@@ -147,3 +149,5 @@ ht-degree: 9%
 마지막 단계는 온라인 비즈니스 규칙을 적용하는 것입니다. 이 규칙은 방문자가 디지털 속성에 대해 수행하는 작업을 기반으로 도메인 지식과 현재 컨텍스트를 통해 알고리즘을 향상시킵니다.
 
 ![온라인 비즈니스 규칙 그림. 콘텐츠: 이전에 시청한 영화를 제외하고, 동일한 감독의 영화를 보여주고, 동일한 장르의 영화를 활성화합니다. 제품: 재고 제품을 제외하고 5달러에서 500달러 사이의 가격인 항목을 표시하며 동일한 브랜드의 항목을 늘릴 수 있습니다.](/help/main/c-recommendations/assets/intro-18.png)
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-introduction-to-recommendations.md}}

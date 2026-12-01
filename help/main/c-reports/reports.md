@@ -3,6 +3,8 @@ keywords: 보고서;IP 주소 차단;IP 주소에서 방문자 차단;보고서 
 description: '[!DNL Adobe Target]의 보고 기능을 마스터하여 활동을 최적화하여 의사 결정을 높이고 ROI를 높일 수 있습니다.'
 title: 보고서를 보려면 어떻게 해야 합니까?
 feature: Reports
+role: User, Admin
+level: Beginner
 exl-id: c5710eb3-0c72-47f8-870d-df50453ecf08
 TQID: 'https://experienceleague.adobe.com/aRp-t-Z-Hfu5O01RqfxnKyHHL2suM2ahkteDQJShGQI'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
 workflow-type: tm+mt
 source-wordcount: '951'
 ht-degree: 24%
@@ -96,4 +98,6 @@ ht-degree: 24%
 
 지정된 IP 주소의 방문자가 보고서에서 계산되지 않도록 차단할 수 있습니다. 이 옵션은 예를 들어 내부 방문자의 보고 데이터를 차단하는 데 유용합니다.
 
-IP 필터를 설정하려면 [Client Care에 문의](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)하십시오. 이 필터링은 [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#concept_7540C8C04259434AB6EE33B09F47A1DE)(A4T)을 보고 소스로 사용하는 경우에는 적용되지 않습니다.
+IP 필터를 설정하려면 [Client Care에 문의](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)하십시오. 이 필터링은 [Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)(A4T)을 보고 소스로 사용하는 경우에는 적용되지 않습니다.
+
+{{$include /help/_includes/do-not-localize/c-reports/ai-augmented-reports.md}}

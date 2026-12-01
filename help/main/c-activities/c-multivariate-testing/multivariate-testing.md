@@ -3,6 +3,8 @@ keywords: 다변량 테스트;mvt;전체 계승;mvt 또는 a/b;다변량 a/b;트
 description: '[!DNL Adobe Target]에서 MVT([!UICONTROL Multivariate Test])를 사용하여 페이지의 요소 간에 오퍼 조합을 비교하여 성과가 가장 좋은 조합을 결정하는 방법을 알아봅니다.'
 title: '[!UICONTROL 다변량 테스트]란?'
 feature: Multivariate Tests
+role: User
+level: Intermediate
 exl-id: c8b60011-cb3a-4e28-b84f-06910687b14b
 TQID: 'https://experienceleague.adobe.com/JKmjIHJuRxAXlhvUOrrmLMVLnJFhA3T4xkahgH-ozHE'
 product_v2:
@@ -18,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 7eede3484d524e87127de9147aa786484fc87c7d
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 24%
@@ -107,3 +109,5 @@ ht-degree: 24%
 * 다변량 테스트를 만듭니다.
 
 >[!VIDEO](https://video.tv.adobe.com/v/30528?captions=kor)
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-multivariate-testing-multivariate-testing.md}}

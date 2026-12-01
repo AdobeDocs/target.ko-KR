@@ -3,6 +3,8 @@ keywords: qa;미리 보기;북마클릿;미리 보기 링크
 description: Adobe [!DNL Target] QA 북마클릿을 사용하여 [!DNL Target]에서 QA 모드를 해제하도록 하는 방법에 대해 알아봅니다.
 title: 활동 QA 북마클릿을 사용하려면 어떻게 해야 합니까?
 feature: Activities
+role: User, Developer
+level: Intermediate
 exl-id: dbfe59eb-6853-4909-abf1-e5630e979a98
 TQID: 'https://experienceleague.adobe.com/kOQcdF2WgiAGkOS3rrLWfDSFTvRJX8jb-IeaahWnM0c'
 product_v2:
@@ -14,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 0a683f6e68bb7481b9e45c91a275a46b84a1ffd8
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '356'
 ht-degree: 6%
@@ -87,3 +89,5 @@ at.js 버전과 일치하는 북마클릿을 브라우저에 추가한 후 QA �
 1. QA 모드에 있는 동안 사이트의 페이지를 엽니다.
 1. 브라우저의 책갈피 도구 모음에서 북마클릿을 클릭합니다.
 1. 사이트의 페이지를 로드합니다. [!DNL Target]은(는) QA 모드에서 세션을 해제하고 사이트는 일반 방문자의 경우처럼 표시됩니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa-bookmark.md}}

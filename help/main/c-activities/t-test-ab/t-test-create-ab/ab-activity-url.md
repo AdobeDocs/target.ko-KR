@@ -3,6 +3,8 @@ keywords: 활동 url;url;다른 url
 description: A/B, 경험 타기팅 또는 다변량 테스트 활동에서 [!UICONTROL 활동 URL]을 설정하여 테스트 페이지를 정의하고 정확한 테스트 디자인을 보장하는 방법을 알아봅니다.
 title: A/B, 경험 타기팅 또는 다변량 테스트 활동의 활동 URL이란 무엇입니까?
 feature: A/B Tests
+role: User
+level: Beginner, Intermediate
 exl-id: 7f1b8364-790d-4767-bff3-4217ced1a77b
 reason: republish
 TQID: 'https://experienceleague.adobe.com/arQWsSfBKYtrayq9AI8ejU1T-Uor-oL5j2Sp2JKKXZE'
@@ -18,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: aad553690f1f399177214c94a2276d038f46d9cb
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -76,3 +78,5 @@ VEC가 열린 후 다른 페이지를 표시하려면 다음을 수행하십시�
 * 사용자 정의
 
 추가 규칙은 AND 또는 OR로 활동 URL에 조인할 수 있습니다. 추가하는 모든 규칙은 AND를 사용하여 서로 평가됩니다.
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-t-test-ab-t-test-create-ab-ab-activity-url.md}}

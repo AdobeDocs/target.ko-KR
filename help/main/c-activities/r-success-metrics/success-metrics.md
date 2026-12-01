@@ -3,6 +3,8 @@ keywords: 타깃팅;성공;전환 지표;페이지 점수 지표;페이지 보�
 description: 활동의 성공을 결정하는 데 도움이 되는 성공 지표에 대해 알아봅니다. 성공 지표에는 전환, 매출, 페이지 보기 수, 사용자 지정 점수 및 사이트에서 보낸 시간이 포함됩니다.
 title: 성공 지표란 무엇입니까?
 feature: Success Metrics
+role: User
+level: Beginner, Intermediate
 exl-id: 38d5314d-4950-4106-a058-0d221faf5a24
 TQID: 'https://experienceleague.adobe.com/utsuikYtBrKHv0bbdIu1KmlFyjXMgoC-2yaOP3-QJr8'
 product_v2:
@@ -31,7 +33,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b30d6606502e330e939782253e2170ea285e3883
+source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
 workflow-type: tm+mt
 source-wordcount: '1507'
 ht-degree: 16%
@@ -162,3 +164,5 @@ ht-degree: 16%
 * 응모자마다 한 번
 * 노출 시마다(페이지 새로 고침 제외)
 * 노출 시마다
+
+{{$include /help/_includes/do-not-localize/c-activities/ai-augmented-r-success-metrics-success-metrics.md}}

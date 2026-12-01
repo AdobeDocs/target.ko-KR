@@ -3,6 +3,8 @@ keywords: 경험;시각적 경험 작성기;고급 경험 작성기;양식 기�
 description: Adobe 경험 작성기 - 시각적 경험 작성기(VEC), 양식 기반 경험 작성기 및 단일 페이지 시각적 경험 작성기에 대해 자세히 알아보십시오.
 title: '[!DNL Target]에서 제공하는 경험 작성기는 무엇입니까?'
 feature: Experiences and Offers
+role: User
+level: Beginner
 exl-id: 83daca9f-c154-487e-83cd-e458d50cece2
 TQID: 'https://experienceleague.adobe.com/M6qSdXMgnhZjKOwvH6dMI35uetwpnt7oa9GmlrMkMjw'
 product_v2:
@@ -23,7 +25,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5eb9c52c66c309a3db66cf01e01f6a3f09dc2ac5
+source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
 workflow-type: tm+mt
 source-wordcount: '396'
 ht-degree: 28%
@@ -49,3 +51,5 @@ ht-degree: 28%
 | [VEC(시각적 경험 작성기)](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md) | VEC는 [!DNL Adobe Target]의 주요 기능 중 하나입니다. 마케터와 디자이너가 시각적 인터페이스를 사용하여 콘텐츠를 만들고 변경할 수 있도록 하는 편집기입니다. 코드를 직접 편집하지 않고도 다양한 디자인 선택을 할 수 있습니다. 작성기에서 사용할 수 있는 편집 옵션을 사용하여 HTML 및 JavaScript을 편집할 수도 있습니다. |
 | [양식 기반 경험 작성기](/help/main/c-experiences/form-experience-composer.md) | 양식 기반 경험 작성기는 시각적이지 않은 경험 생성 방식을 제공합니다. [!DNL Target Standard] A/B 테스트, 경험 타깃팅, Automated Personalization 및 [!DNL Recommendations] 활동을 이메일, 키오스크 및 시각적 경험 작성기에서 작동하지 않는 기타 위치로 전달할 수 있습니다. |
 | [SPA(단일 페이지 애플리케이션) VEC(시각적 경험 작성기)](/help/main/c-experiences/spa-visual-experience-composer.md) | SPA용 VEC를 사용하면 마케터가 지속적인 개발에 의존하지 않고 독립적으로 SPA에 대한 테스트를 만들고 콘텐츠를 개인화할 수 있습니다. React 및 Angular과 같이 인기 있는 프레임워크의 A/B 테스트 및 경험 타깃팅(XT) 활동을 만드는 데 사용할 수 있습니다. |
+
+{{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-experiences.md}}

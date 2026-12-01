@@ -4,6 +4,8 @@ description: '[!DNL Target] 배달 API, rawbox 템플릿 및 다운로드 전용
 title: 추천를 이메일과 통합하려면 어떻게 합니까?
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
+role: Developer
+level: Experienced
 exl-id: 08fcb507-2c91-444a-b8ac-26165e359f6f
 TQID: 'https://experienceleague.adobe.com/ZyeOl6ysM03a0mMiNgHuicOLPfgpXnrdqXJE1gHRRvE'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1ca30ccbd1acc115980ffe3780ba6c0dbb343806
+source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
 workflow-type: tm+mt
 source-wordcount: '1741'
 ht-degree: 26%
@@ -188,3 +190,5 @@ https://client_code.tt.omtrdc.net/m2/client_code/ubox/raw?mbox=mbox_name&mboxSes
 이 옵션을 사용하면 권장 사항 서버가 권장 사항의 성능을 직접 추적하거나 여러 알고리즘 및 템플릿 조합 간에 트래픽을 분할할 수 없습니다. 또한 권장 사항은 방문자 프로필에 연결되지 않습니다.
 
 다운로드 API에 대한 자세한 내용은 [이전 API > 다운로드](/help/main/assets/adobe-recommendations-classic.pdf)를 참조하십시오.
+
+{{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-recommendations-faq-integrating-recs-email.md}}
