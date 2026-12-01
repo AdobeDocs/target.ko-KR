@@ -1,9 +1,11 @@
 ---
 keywords: 최적화;개인화;adobe 여정 최적화 프로그램;ajo;사용 사례;시나리오;웹;코드 기반
 description: Adobe Journey Optimizer에서 최대의 효과를 얻기 위한 최고의 최적화 사용 사례를 구현하는 방법에 대해 알아봅니다.
-title: ' [!DNL Adobe Journey Optimizer]  웹 및 코드 기반 채널의 주요 최적화 사용 사례'
-badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#beta newtab=true" tooltip=" [!DNL Adobe Target]의 Beta 기능"
+title: '[!DNL Adobe Journey Optimizer]의 주요 최적화 사용 사례 - 웹 및 코드 기반 채널'
+badgeBeta: label="Beta" type="Informative" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#beta newtab=true" tooltip="[!DNL Adobe Target]의 Beta 기능은 무엇입니까?"
 feature: Integrations
+role: User
+level: Beginner, Intermediate
 hide: true
 hidefromtoc: true
 exl-id: a00b4732-2740-4b35-a1c5-1ef2d78fecff
@@ -21,13 +23,11 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 16fb7a1902ea76cab56a93fa141a32a3c6bc4467
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 198
-ht-degree: 9%
-
+source-wordcount: '198'
+ht-degree: 7%
 ---
-
 # [!DNL Adobe Journey Optimizer] - 웹 및 코드 기반 채널의 주요 최적화 사용 사례
 
 웹 및 코드 기반 채널에서 최대 영향을 제공하기 위해 [!DNL Adobe Journey Optimizer]에서 최상위 최적화 사용 사례를 구현하는 방법을 알아봅니다. 디지털 마케팅 노력을 향상시킬 수 있는 실행 가능한 전략 및 모범 사례를 살펴보십시오.

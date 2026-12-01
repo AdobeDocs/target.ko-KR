@@ -4,6 +4,7 @@ description: 관리, 게재, 보고 및 프로필 API를 포함한 Adobe [!DNL T
 title: '[!DNL Target] API 및 SDK 설명서는 어디에서 찾을 수 있습니까?'
 feature: APIs/SDKs
 role: Developer
+level: Intermediate
 exl-id: 2a0232cc-9a6a-42f4-afb6-4b3e2b13939c
 TQID: 'https://experienceleague.adobe.com/rMCbMps-rUEzRuGXFTejWKnFhWqH11t7YQE3JYlqje4'
 product_v2:
@@ -27,7 +28,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '186'
 ht-degree: 3%

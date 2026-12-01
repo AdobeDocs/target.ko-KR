@@ -5,7 +5,6 @@ title: Adobe Target MCP 서버 — 사용 사례 및 연습
 description: Adobe Target MCP 서버에 대한 일반적인 사용 사례와 단계별 프롬프트 연습을 살펴봅니다.
 feature: Integrations
 topic: Experimentation, Personalization, Artificial Intelligence
-badge: label="Beta" type="Informative"
 role: User, Developer
 level: Beginner, Intermediate
 product_v2:
@@ -24,9 +23,9 @@ level_v2:
     internal-label: Beginner
   - id: b5a62a22-46f7-4f0d-b151-3fc640bef588
     internal-label: Intermediate
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: e40476928a33591d0812ff466314bc714cfe131b
 workflow-type: tm+mt
-source-wordcount: '896'
+source-wordcount: '895'
 ht-degree: 0%
 ---
 # [!DNL Adobe Target] MCP 서버 — 사용 사례 및 연습 {#target-mcp-use-cases}
@@ -144,3 +143,5 @@ AI 도우미는 `update_activity_schedule` 도구를 사용하여 새 시작 날
 * [MCP 서버 도구 참조](target-mcp-tools-reference.md)
 * [모델 컨텍스트 프로토콜 설명서](https://modelcontextprotocol.io/introduction){target="_blank"}
 * [[!DNL Adobe Target] 관리 API 참조](https://developers.adobe.com/target/administer/admin-api/){target="_blank"}
+
+{{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-mcp-target-mcp-use-cases.md}}

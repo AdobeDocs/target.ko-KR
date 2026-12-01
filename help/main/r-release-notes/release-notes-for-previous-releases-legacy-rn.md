@@ -3,7 +3,7 @@ keywords: 릴리스 노트;프리릴리스 노트;향후 개선 사항;향후 �
 description: Adobe Target의 이전 릴리스에 포함된 기능, 개선 사항 및 수정 사항 목록을 봅니다.
 title: 이전 릴리스에는 어떤 기능이 포함됩니까?
 feature: Release Notes
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: d3be5a0b3925c78cf468c89aa3fc3ee82c32b7c1
 workflow-type: tm+mt
 source-wordcount: '72491'
 ht-degree: 47%
@@ -2936,7 +2936,7 @@ at.js 릴리스에 대한 자세한 내용은 *Adobe Target 개발자 안내서*
 
 | 기능 | 세부 사항 |
 | --- | --- |
-| [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC) | [웹 구성 요소](https://developer.mozilla.org/en-US/docs/Web/Web_Components)에 대한 지원이 추가되었습니다. 맞춤형 요소 및 맞춤형 요소 내부의 요소에 대해 개인화된 경험과 오퍼를 만들고 테스트할 수 있습니다.<br>자세한 내용은 [시각적 경험 작성기 선택 사항](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#custom)을 참조하십시오. |
+| [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC) | [웹 구성 요소](https://developer.mozilla.org/en-US/docs/Web/Web_Components)에 대한 지원이 추가되었습니다. 맞춤형 요소 및 맞춤형 요소 내부의 요소에 대해 개인화된 경험과 오퍼를 만들고 테스트할 수 있습니다.<br>자세한 내용은 [시각적 경험 작성기 선택 사항](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)을 참조하십시오. |
 
 ### [!DNL Target Standard/Premium] 21.10.4 (2021년 10월 21일)
 
@@ -3546,7 +3546,7 @@ at.js 유지 관리 릴리스이며, 다음과 같은 개선 기능 및 수정 �
 
 | 기능/향상 | 설명 |
 | --- | --- |
-| 시각적 경험 작성기(VEC) | **새 VEC 메뉴 옵션**: VEC에서 페이지 요소를 클릭하면 메뉴에 해당 요소 유형에 사용할 수 있는 옵션이 표시됩니다.<ul><li>이제 [!UICONTROL 스타일 > 배경] 옵션을 사용하여 선택한 요소의 배경 이미지와 색상을 변경할 수 있습니다. (TGT-15001)</li></ul>[시각적 경험 옵션](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#styles)의 *스타일*&#x200B;을(를) 참조하십시오.<br>**클릭 추적 개선 사항**: VEC 및 SPA(단일 페이지 애플리케이션) VEC 내에서 클릭 추적을 구성하는 프로세스를 개선했습니다.<ul><li>클릭 추적에서 사용할 요소를 선택할 때 사용 가능한 모든 요소의 이름이 오른쪽의 수정 패널에 표시되므로 원하는 요소를 빠르고 쉽게 선택할 수 있습니다.</li><li>세 부분으로 구성된 안내 활동 워크플로의 [!UICONTROL 목표 및 설정] 페이지에 클릭 추적에 대해 선택한 요소의 수를 나타내는 숫자가 표시됩니다. 이 숫자를 마우스로 가리키면 선택한 모든 요소의 이름이 표시됩니다. (TGT-33878)</li></ul>다음 [클릭 추적](/help/main/c-activities/r-success-metrics/click-tracking.md)을 참조하십시오. |
+| 시각적 경험 작성기(VEC) | **새 VEC 메뉴 옵션**: VEC에서 페이지 요소를 클릭하면 메뉴에 해당 요소 유형에 사용할 수 있는 옵션이 표시됩니다.<ul><li>이제 [!UICONTROL 스타일 > 배경] 옵션을 사용하여 선택한 요소의 배경 이미지와 색상을 변경할 수 있습니다. (TGT-15001)</li></ul>[시각적 경험 옵션](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options)의 *스타일*&#x200B;을(를) 참조하십시오.<br>**클릭 추적 개선 사항**: VEC 및 SPA(단일 페이지 애플리케이션) VEC 내에서 클릭 추적을 구성하는 프로세스를 개선했습니다.<ul><li>클릭 추적에서 사용할 요소를 선택할 때 사용 가능한 모든 요소의 이름이 오른쪽의 수정 패널에 표시되므로 원하는 요소를 빠르고 쉽게 선택할 수 있습니다.</li><li>세 부분으로 구성된 안내 활동 워크플로의 [!UICONTROL 목표 및 설정] 페이지에 클릭 추적에 대해 선택한 요소의 수를 나타내는 숫자가 표시됩니다. 이 숫자를 마우스로 가리키면 선택한 모든 요소의 이름이 표시됩니다. (TGT-33878)</li></ul>다음 [클릭 추적](/help/main/c-activities/r-success-metrics/click-tracking.md)을 참조하십시오. |
 | SPA VEC(Single Page App Visual Experience Composer) | **안내 워크플로**: 새로운 안내 워크플로를 통해 페이지 전달 규칙 설정을 실행하도록 구성하는 방법을 이해하고 단일 페이지 앱에 대한 활동을 성공적으로 실행할 수 있습니다. (TGT-33718)<br> [SPA(단일 페이지 앱) 시각적 경험 작성기](/help/main/c-experiences/spa-visual-experience-composer.md#page-delivery-settings)를 참조하십시오.<br>**복제 수정**: 이제 SPA VEC를 사용하여 수정 내용을 정의한 다음 단일 페이지 앱의 다른 보기에서 사용하기 위해 해당 수정 내용을 복제할 수 있습니다. (TGT-33882)<br>. [SPA(단일 페이지 앱) 시각적 경험 작성기](/help/main/c-experiences/spa-visual-experience-composer.md)를 참조하십시오. |
 | ![프리미엄 배지](/help/main/assets/premium.png) AP (Automated Personalization) 및 자동 타겟 | **특정 환경을 제어로 사용**: AP 또는 자동 타겟 활동을 작성하는 동안 컨트롤로 사용할 환경을 선택할 수 있습니다. 이 기능을 사용하면 활동에 구성된 트래픽 할당 비율에 따라 전체 제어 트래픽을 특정 환경으로 라우팅할 수 있습니다. 그런 다음 해당 경험의 제어 트래픽에 대해 개인화된 트래픽의 성능 보고서를 평가할 수 있습니다. 현재 제어 옵션(임의로 제공된 경험)은 계속 사용할 수 있습니다. (TGT-32801, TGT-26572, TGT-26571)<br>Automated Personalization 또는 자동 타겟 활동에 대한 제어 선택[&#128279;](/help/main/c-activities/t-automated-personalization/experience-as-control.md)을 참조하십시오.<br>**Personalization 통찰력 보고서**: 방문자가 특정 위치에서 특정 콘텐츠를 볼 때 마케터에게 친숙한 속성 이름 지정은 보다 의미 있는 정보를 제공합니다. (TGT-33421 및 TGT-34957)<br>. [Target의 개인화 알고리즘을 위한 데이터 수집](/help/main/c-activities/t-automated-personalization/ap-data.md)을 참조하십시오. |
 | ![프리미엄 배지](/help/main/assets/premium.png) 권장 사항 | 최근에 본 항목 로직을 생성하는 동안 이전에 구입한 추천 항목 전환을 사용할 수 있습니다. (TGT-34030)<br>자세한 내용은 &quot;기준 만들기&quot;에서 [최근에 본 항목](/help/main/c-recommendations/c-algorithms/create-new-algorithm.md#previously-purchased)을 참조하세요.&quot; |
@@ -3589,7 +3589,7 @@ at.js 2.1.0에서 다음과 같은 흥미로운 기능을 알려드리겠습니�
 
 | 기능/향상 | 설명 |
 | --- | --- |
-| [!UICONTROL 시각적 경험 작성기] | VEC([!UICONTROL 시각적 경험 작성기])에는 작업을 보다 빠르고 효율적으로 수행할 수 있도록 다음과 같은 개선 사항이 포함되어 있습니다.<ul><li>이제 DOM 경로 기능은 클릭 추적을 설정할 때 사용할 수 있습니다.<br>자세한 내용은 [클릭 추적](/help/main/c-activities/r-success-metrics/click-tracking.md#considerations)을 참조하십시오.</li><li>스타일 패널을 사용하여 선택한 요소의 기존 스타일 값을 보거나 편집할 수 있습니다. 스타일을 추가할 수도 있습니다.<br>스타일 패널에 액세스하려면 VEC 내에서 페이지 요소를 클릭한 다음 [!UICONTROL 편집] > [!UICONTROL 스타일]을 클릭합니다.<br>스타일 패널이 VEC 오른쪽에 표시됩니다. 이 패널에는 선택한 요소를 편집하거나 선택한 요소에 추가할 수 있는 스타일 목록이 포함되어 있습니다. CSS(Cascading Style Sheet)를 사용하는 데 익숙하거나 개발자로부터 코드를 받은 경우 실시간 CSS 편집기를 사용하면 변경 사항을 보고 스타일을 추가할 수 있습니다.<br>자세한 내용은 [시각적 경험 작성기](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#styles) 선택 사항의 *스타일*&#x200B;을 참조하십시오.</li><li>이제 서식 있는 텍스트 편집기에서 중첩된 HTML5 요소를 지원합니다.<br>HTML5 사양에 따라 중첩할 태그를 새로 조합할 수 있습니다. 이전 버전의 서식 있는 텍스트 편집기에서는 HTML5 사양에 따라 허용되는 태그의 새로운 중첩을 지원하지 않았습니다. 따라서 VEC에서 선택한 중첩된 요소가 제대로 처리되지 않아 HTML이 원치 않게 변경되었습니다. (TGT-33618)<br>자세한 내용은 [시각적 경험 작성기](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#edit-text-html) 선택 사항의 *텍스트/HTML 편집*&#x200B;을 참조하십시오.</li> |
+| [!UICONTROL 시각적 경험 작성기] | VEC([!UICONTROL 시각적 경험 작성기])에는 작업을 보다 빠르고 효율적으로 수행할 수 있도록 다음과 같은 개선 사항이 포함되어 있습니다.<ul><li>이제 DOM 경로 기능은 클릭 추적을 설정할 때 사용할 수 있습니다.<br>자세한 내용은 [클릭 추적](/help/main/c-activities/r-success-metrics/click-tracking.md#considerations)을 참조하십시오.</li><li>스타일 패널을 사용하여 선택한 요소의 기존 스타일 값을 보거나 편집할 수 있습니다. 스타일을 추가할 수도 있습니다.<br>스타일 패널에 액세스하려면 VEC 내에서 페이지 요소를 클릭한 다음 [!UICONTROL 편집] > [!UICONTROL 스타일]을 클릭합니다.<br>스타일 패널이 VEC 오른쪽에 표시됩니다. 이 패널에는 선택한 요소를 편집하거나 선택한 요소에 추가할 수 있는 스타일 목록이 포함되어 있습니다. CSS(Cascading Style Sheet)를 사용하는 데 익숙하거나 개발자로부터 코드를 받은 경우 실시간 CSS 편집기를 사용하면 변경 사항을 보고 스타일을 추가할 수 있습니다.<br>자세한 내용은 [시각적 경험 작성기](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options) 선택 사항의 *스타일*&#x200B;을 참조하십시오.</li><li>이제 서식 있는 텍스트 편집기에서 중첩된 HTML5 요소를 지원합니다.<br>HTML5 사양에 따라 중첩할 태그를 새로 조합할 수 있습니다. 이전 버전의 서식 있는 텍스트 편집기에서는 HTML5 사양에 따라 허용되는 태그의 새로운 중첩을 지원하지 않았습니다. 따라서 VEC에서 선택한 중첩된 요소가 제대로 처리되지 않아 HTML이 원치 않게 변경되었습니다. (TGT-33618)<br>자세한 내용은 [시각적 경험 작성기](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options) 선택 사항의 *텍스트/HTML 편집*&#x200B;을 참조하십시오.</li> |
 
 #### 개선 사항, 수정 및 변경 사항
 
@@ -3839,7 +3839,7 @@ target/r_release-notes-2018.xml
   </tr> 
   <tr> 
    <td colname="col1"> <p>시각적 경험 작성기(VEC) </p> </td> 
-   <td colname="col2"> <p>VEC에 <span class="wintitle"> 다음 항목 전에 삽입 </span> 동작을 추가했습니다. 이 기능은 이전의 </span> 다음 항목 뒤에 삽입 <span class="wintitle"> 옵션과 유사합니다. 페이지에서 요소를 선택하면 <span class="wintitle"> 다음 항목 전에 삽입 </span>을 클릭하고 이미지, HTML 또는 텍스트 중 어떤 항목을 삽입할지 선택할 수 있습니다. 삽입된 요소는 선택한 요소 앞에 나타납니다. (TGT-30473) <a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
+   <td colname="col2"> <p>VEC에 <span class="wintitle"> 다음 항목 전에 삽입 </span> 동작을 추가했습니다. 이 기능은 이전의 </span> 다음 항목 뒤에 삽입 <span class="wintitle"> 옵션과 유사합니다. 페이지에서 요소를 선택하면 <span class="wintitle"> 다음 항목 전에 삽입 </span>을 클릭하고 이미지, HTML 또는 텍스트 중 어떤 항목을 삽입할지 선택할 수 있습니다. 삽입된 요소는 선택한 요소 앞에 나타납니다. (TGT-30473) <a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -3880,7 +3880,7 @@ target/r_release-notes-2018.xml
    <td colname="col2"> <p> 
      <ul id="ul_406B95728467496CA6CC5892F88B69FE"> 
       <li id="li_6D717868FB204A3A95832E709773B424"> <p>수정 사항 패널을 Target UI의 측면에 세로로 또는 맨 아래에 가로로 고정할 수 있습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/c-vec-code-editor/vec-code-editor.md#concept_B3A6E9EE3A60406DB640E205EA1745B5" format="dita" scope="local"> 수정 사항 </a>을 참조하십시오. </p> </li> 
-      <li id="li_27750AFBCB3E4CB8B0B53592B2447E59"> <p>작업을 더 빠르고 효율적으로 수행할 수 있도록 다양한 VEC 작업을 그룹화했습니다. (TGT-30472) </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </li> 
+      <li id="li_27750AFBCB3E4CB8B0B53592B2447E59"> <p>작업을 더 빠르고 효율적으로 수행할 수 있도록 다양한 VEC 작업을 그룹화했습니다. (TGT-30472) </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </li> 
       <li id="li_27FEBEE245E64ADF9ADF561C6CBBDE8F"> <p>편집 창이 커져서 오퍼를 보다 효율적으로 편집할 수 있습니다. (TGT-31052) </p> </li> 
      </ul> </p> </td> 
   </tr> 
@@ -4342,7 +4342,7 @@ Recommendations Download API를 사용하여 스프레드시트나 텍스트 편
    <td colname="col2"> <p> 
      <ul id="ul_BD0C5B260E7E4F139FBC1FBA286C0B81"> 
       <li id="li_FCDBABE6C5034A3596F5BBF024245FB9"> <p>이제 Target에서는 양식 기반 경험 작성기에서 사용할 JSON 오퍼를 오퍼 라이브러리에서 만들 수 있습니다. <a href="/help/main/c-experiences/c-manage-content/create-json-offer.md#concept_63C7BEE1F0DB4A7596D997219B7C136D" format="dita" scope="local"> JSON 오퍼 작성 </a>을 참조하십시오. (TGT-27064) </p> </li> 
-      <li id="li_5500AE7DCF4146E88E4619382CE8E836"> <p>이제 각 오퍼의 정의 팝업 카드에서 코드 오퍼를 참조하는 활동을 볼 수 있습니다. 이 기능은 이미지 오퍼에는 적용되지 않습니다. <a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local"> 오퍼 </a>를 참조하십시오. (TGT-26277) </p> </li> 
+      <li id="li_5500AE7DCF4146E88E4619382CE8E836"> <p>이제 각 오퍼의 정의 팝업 카드에서 코드 오퍼를 참조하는 활동을 볼 수 있습니다. 이 기능은 이미지 오퍼에는 적용되지 않습니다. <a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local"> 오퍼 </a>를 참조하십시오. (TGT-26277) </p> </li> 
      </ul> </p> </td> 
   </tr> 
   <tr> 
@@ -4460,8 +4460,8 @@ Recommendations Download API를 사용하여 스프레드시트나 텍스트 편
    <td colname="col1"> <p>오퍼 </p> </td> 
    <td colname="col2"> <p> 
      <ul id="ul_667DDEDDC5284C8393F8BCA5CD9EF12A"> 
-      <li id="li_E00DB93297EC4100B46E42D867757DAA"> <p>이제 오퍼를 열지 않고도 오퍼 라이브러리의 팝업 카드에서 오퍼 정의 세부 사항을 볼 수 있습니다. (TGT-26377) </p> <p> <img src="assets/offer-card.png" id="image_1980AE8E9BED424085CC482C773C20EC" /> </p> <p>자세한 내용은 <a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local"> 오퍼 </a>를 참조하십시오. </p> </li> 
-      <li id="li_F71AC4FDAC0E4BEE81D39490E82686C0"> <p>활동을 만드는 동안 오퍼 선택기에서 오퍼 및 폴더를 복사하고 편집할 수 있습니다. (TGT-26936) </p> <p> <img src="assets/offer-picker.png" id="image_1077A6C7A8DD40FB9370CB55BD7260E5" /> </p> <p>자세한 내용은 <a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local"> 오퍼 </a>를 참조하십시오. </p> </li> 
+      <li id="li_E00DB93297EC4100B46E42D867757DAA"> <p>이제 오퍼를 열지 않고도 오퍼 라이브러리의 팝업 카드에서 오퍼 정의 세부 사항을 볼 수 있습니다. (TGT-26377) </p> <p> <img src="assets/offer-card.png" id="image_1980AE8E9BED424085CC482C773C20EC" /> </p> <p>자세한 내용은 <a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local"> 오퍼 </a>를 참조하십시오. </p> </li> 
+      <li id="li_F71AC4FDAC0E4BEE81D39490E82686C0"> <p>활동을 만드는 동안 오퍼 선택기에서 오퍼 및 폴더를 복사하고 편집할 수 있습니다. (TGT-26936) </p> <p> <img src="assets/offer-picker.png" id="image_1077A6C7A8DD40FB9370CB55BD7260E5" /> </p> <p>자세한 내용은 <a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local"> 오퍼 </a>를 참조하십시오. </p> </li> 
      </ul> </p> </td> 
   </tr> 
   <tr> 
@@ -5026,7 +5026,7 @@ Recommendations Download API를 사용하여 스프레드시트나 텍스트 편
       <li id="li_EA529EF4EBC2416E9D3B9E7251E7AAAB"> <p>콘텐츠 페이지의 이름이 오퍼로 변경되었습니다. 또한 이미지 오퍼를 코드 오퍼와 분리하기 위해 오른쪽에 두 개의 탭이 제공됩니다. </p> <p>이번 릴리스 이전에는 코드 및 이미지가 동일한 폴더에 들어 있으면 자동으로 2개의 중복된 폴더로 분할됩니다. </p> </li> 
       <li id="li_9574FA6BDCFB4BAB938273BF7F4B21C8"> <p>Target Classic, AEM(Adobe Experience Manager), AMS(Adobe Mobile Services) 및 API를 통해 만든 오퍼는 이제 Target Standard/Premium 사용자 인터페이스에 표시됩니다. Target Classic에서 만든 오퍼를 Target Standard/Premium에서 편집할 수 있습니다. (TGT-15738) </p> <p> 이러한 방법을 사용하여 지난 2년 동안 업데이트된 오퍼가 Target Standard/Premium(즉, 2015년 1월 이후)에 표시됩니다. </p> </li> 
       <li id="li_CAD67C9EBB564525ABD2269D918275F8"> <p>이제 소스 및 유형별로 오퍼를 필터링할 수 있습니다. </p> </li> 
-     </ul> </p> <p>자세한 내용은 <a href="/help/main/c-experiences/c-manage-content/manage-content.md#concept_17874A6FCBB743AA84C5988E8571CCF3" format="dita" scope="local"> 오퍼 </a>를 참조하십시오. </p> <p>지리적 위치 타기팅이 다음과 같이 개선되었습니다. </p> <p> 
+     </ul> </p> <p>자세한 내용은 <a href="/help/main/c-experiences/c-manage-content/manage-content.md#manage-offers" format="dita" scope="local"> 오퍼 </a>를 참조하십시오. </p> <p>지리적 위치 타기팅이 다음과 같이 개선되었습니다. </p> <p> 
      <ul id="ul_DD8B50F980B8447A8C37EA96530D8949"> 
       <li id="li_348E04AB29B14E6F83E3A7E7BF7D75B8"> <p>이제 오퍼, 플러그인 등에서 <span class="codeph"> profile.geolocation </span> 값을 토큰으로 바로 사용할 수 있습니다. (TNT-25967) </p> </li> 
      </ul> </p> <p>자세한 내용은 <a href="/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670" format="dita" scope="local"> 지역 </a>을 참조하십시오. </p> </td> 
@@ -5882,11 +5882,11 @@ target/r_release-notes-2015.xml
   </tr> 
   <tr> 
    <td colname="col1"> MVT 및 자동화된 맞춤설정 활동에 대한 Visual Experience Composer의 배경색 선택 항목 </td> 
-   <td colname="col2"> <p>색상 피커를 사용하면 자동화된 맞춤설정 및 다변량 테스트 활동을 편집할 때 배경색을 설정할 수 있습니다. </p> <p>이 기능을 이전에는 A/B 및 경험 타기팅 활동에서만 사용할 수 있었습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
+   <td colname="col2"> <p>색상 피커를 사용하면 자동화된 맞춤설정 및 다변량 테스트 활동을 편집할 때 배경색을 설정할 수 있습니다. </p> <p>이 기능을 이전에는 A/B 및 경험 타기팅 활동에서만 사용할 수 있었습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> MVT 및 자동화된 맞춤설정 활동에 대한 Visual Experience Composer의 서식 있는 텍스트 및 HTML 편집 </td> 
-   <td colname="col2"> <p> 자동화된 맞춤설정 및 다변량 테스트 활동을 편집할 때 워드 프로세서와 같은 창의 텍스트 및 HTML 서식. </p> <p> 이 기능을 이전에는 A/B 및 경험 타기팅 활동에서만 사용할 수 있었습니다. </p> <p>이러한 작업은 HTML 태그를 추가하거나 스타일을 적용하여 서식 있는 텍스트 편집 기능을 제공합니다. 작업에 대해 서식 있는 텍스트 편집기를 통해 이러한 수정 사항은 소스 보기에서 볼 수 있습니다. 사용자는 서식 있는 텍스트 편집기에서 HTML 버튼을 눌러 소스 보기를 볼 수 있습니다. 서식 있는 텍스트 편집기를 통해 추가된 스타일은 고객 웹 사이트의 스타일에 방해가 될 수 있습니다. 이 경우 사용자는 소스 보기로 이동한 후 해당 웹 사이트 스타일에 맞게 수정 사항을 편집할 수 있습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
+   <td colname="col2"> <p> 자동화된 맞춤설정 및 다변량 테스트 활동을 편집할 때 워드 프로세서와 같은 창의 텍스트 및 HTML 서식. </p> <p> 이 기능을 이전에는 A/B 및 경험 타기팅 활동에서만 사용할 수 있었습니다. </p> <p>이러한 작업은 HTML 태그를 추가하거나 스타일을 적용하여 서식 있는 텍스트 편집 기능을 제공합니다. 작업에 대해 서식 있는 텍스트 편집기를 통해 이러한 수정 사항은 소스 보기에서 볼 수 있습니다. 사용자는 서식 있는 텍스트 편집기에서 HTML 버튼을 눌러 소스 보기를 볼 수 있습니다. 서식 있는 텍스트 편집기를 통해 추가된 스타일은 고객 웹 사이트의 스타일에 방해가 될 수 있습니다. 이 경우 사용자는 소스 보기로 이동한 후 해당 웹 사이트 스타일에 맞게 수정 사항을 편집할 수 있습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1" class="premium"> <p class="Premium">추천 </p> <p class="Premium">양식 기반 권장 사항 </p> </td> 
@@ -5965,11 +5965,11 @@ target/r_release-notes-2015.xml
   </tr> 
   <tr> 
    <td colname="col1"> Visual Experience Composer에서의 서식 있는 텍스트 및 HTML 편집 </td> 
-   <td colname="col2"> <p>텍스트 서식 옵션은 Visual Experience Composer에서 A/B 및 경험 타기팅에 대해 텍스트 및 HTML을 편집할 때 사용할 수 있습니다. 글꼴을 선택하고, 글꼴 스타일을 선택하고, 텍스트 정렬을 변경하고, 기타 표준 텍스트 서식 옵션을 사용할 수 있습니다. HTML을 수정할 때 HTML의 코드 보기와 서식 편집 보기 간을 전환할 수 있습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
+   <td colname="col2"> <p>텍스트 서식 옵션은 Visual Experience Composer에서 A/B 및 경험 타기팅에 대해 텍스트 및 HTML을 편집할 때 사용할 수 있습니다. 글꼴을 선택하고, 글꼴 스타일을 선택하고, 텍스트 정렬을 변경하고, 기타 표준 텍스트 서식 옵션을 사용할 수 있습니다. HTML을 수정할 때 HTML의 코드 보기와 서식 편집 보기 간을 전환할 수 있습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> Visual Experience Composer의 배경색 선택 </td> 
-   <td colname="col2"> <p>Visual Experience Composer에서 A/B 및 경험 타기팅을 편집할 때 색상 피커를 사용하여 배경색을 설정할 수 있습니다. 백그라운드 이미지가 설정된 경우에는 이 옵션을 사용할 수 없습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
+   <td colname="col2"> <p>Visual Experience Composer에서 A/B 및 경험 타기팅을 편집할 때 색상 피커를 사용하여 배경색을 설정할 수 있습니다. 백그라운드 이미지가 설정된 경우에는 이 옵션을 사용할 수 없습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 활동 보관 </td> 
@@ -6559,7 +6559,7 @@ target/r_release-notes-2014.xml
   </tr> 
   <tr> 
    <td colname="col1"> 요소 삽입 </td> 
-   <td colname="col2"> <p>이제 기존 콘텐츠를 수정하는 것 외에도 페이지에 모든 종류의 요소를 추가할 수 있습니다. 텍스트, 코드, 목록 등을 추가하여 테스트할 완전히 다른 경험을 만들 수 있습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
+   <td colname="col2"> <p>이제 기존 콘텐츠를 수정하는 것 외에도 페이지에 모든 종류의 요소를 추가할 수 있습니다. 텍스트, 코드, 목록 등을 추가하여 테스트할 완전히 다른 경험을 만들 수 있습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
   </tr> 
  </tbody> 
 </table>
@@ -6589,15 +6589,15 @@ target/r_release-notes-2014.xml
   </tr> 
   <tr> 
    <td colname="col1"> 실행 취소/다시 실행 </td> 
-   <td colname="col2"> <p>편집 세션 동안 활동에 대해 변경한 내용을 실행 취소할 수 있습니다. 실행 취소한 변경 내용을 다시 실행할 수도 있습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
+   <td colname="col2"> <p>편집 세션 동안 활동에 대해 변경한 내용을 실행 취소할 수 있습니다. 실행 취소한 변경 내용을 다시 실행할 수도 있습니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 요소 이동 </td> 
-   <td colname="col2"> <p>페이지에서 요소를 이동할 수 있습니다. 요소 다시 정렬과 달리 이동 기능은 다른 요소를 이동하여 해당 요소가 이동될 공간을 만들지 않습니다. 화살표 키를 사용하여 이동을 미세 조정하십시오. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
+   <td colname="col2"> <p>페이지에서 요소를 이동할 수 있습니다. 요소 다시 정렬과 달리 이동 기능은 다른 요소를 이동하여 해당 요소가 이동될 공간을 만들지 않습니다. 화살표 키를 사용하여 이동을 미세 조정하십시오. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 요소 크기 조정 </td> 
-   <td colname="col2"> <p>페이지의 요소 크기를 조정할 수 있습니다. 크기 조정을 선택하면 드래그하여 크기를 조정할 수 있는 핸들이 해당 모서리에 나타납니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#reference_3BD1BEEAFA584A749ED2D08F14732E81" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
+   <td colname="col2"> <p>페이지의 요소 크기를 조정할 수 있습니다. 크기 조정을 선택하면 드래그하여 크기를 조정할 수 있는 핸들이 해당 모서리에 나타납니다. </p> <p><a href="/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md#vec-options" format="dita" scope="local"> 시각적 경험 작성기 선택 사항 </a>을 참조하십시오. </p> </td> 
   </tr> 
   <tr> 
    <td colname="col1"> 고객을 설정할 때 위치 타기팅 </td> 

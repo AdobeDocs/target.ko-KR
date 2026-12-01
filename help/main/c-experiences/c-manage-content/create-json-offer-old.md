@@ -3,6 +3,8 @@ keywords: json 오퍼;json 오퍼 만들기
 description: '[!UICONTROL 양식 기반 경험 작성기]에서 사용할 JSON 오퍼를 만드는 방법을 알아봅니다.'
 title: JSON 오퍼를 작성하는 방법
 feature: Experiences and Offers
+role: User, Developer
+level: Experienced
 exl-id: 793665a4-4cd6-458f-8225-ba23e503a115
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '489'
 ht-degree: 29%

@@ -3,6 +3,8 @@ keywords: Faq,자주 묻는 질문,Analytics For Target,세그먼트,A4T,보고�
 description: '[!DNL Target]용 Analytics(A4T)를 사용할 때 지표, 대상 및 보고서 공유에 대한 FAQ를 찾으십시오. A4T를 사용하면 Adobe [!DNL Target] 활동에 대한 Analytics 보고를 사용할 수 있습니다.'
 title: A4T에서 지표, 대상 및 보고서를 공유하는 FAQ는 어디에서 찾을 수 있습니까?
 feature: Analytics for Target (A4T)
+role: User, Admin
+level: Intermediate
 exl-id: 59084e19-dfac-4796-a0b4-1da27ca9d43a
 TQID: 'https://experienceleague.adobe.com/eCcPdeeOZ2h9wDrkT-wZxN2meh5dD0QW9rNsQU1ytLA'
 product_v2:
@@ -22,7 +24,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: cdd65e7e-8839-44a2-bc21-0e03623b5dd1
     internal-label: Optimization
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '250'
 ht-degree: 65%

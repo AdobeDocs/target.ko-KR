@@ -3,6 +3,8 @@ keywords: Experience Cloud 대상자;대상자
 description: Adobe Experience Cloud Audiences를 통해 Experience Cloud 애플리케이션이 웹 사이트 방문자에 대한 정보를 다른 Adobe 애플리케이션과 통신하고 공유하는 방법을 알아봅니다.
 title: Target에서 Adobe Experience Cloud Audiences를 사용하려면 어떻게 합니까?
 feature: Integrations
+role: User, Admin
+level: Beginner, Intermediate
 exl-id: 4502e77d-1310-41f3-8d14-ba69692df1af
 TQID: https://experienceleague.adobe.com/p56TdIW44Ben1VdjbBBJptKai9pHhPx4ptc8IzmbtiE
 product_v2:
@@ -18,20 +20,18 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 119
+source-wordcount: '120'
 ht-degree: 13%
-
 ---
-
 # Experience Cloud 대상자
 
 [!DNL Adobe Experience Cloud audiences]을(를) 사용하면 [!DNL Experience Cloud] 응용 프로그램에서 웹 사이트 방문자에 대한 정보를 전달하고 공유할 수 있으므로 각 응용 프로그램에서 동일한 데이터를 사용할 수 있습니다.
 
 *Experience Cloud 인터페이스 및 관리 안내서*&#x200B;에서 [Experience Cloud 대상](https://experienceleague.adobe.com/docs/core-services/interface/audiences/audience-library.html?lang=ko-KR)&#x200B;(대상 라이브러리)에 대해 알아봅니다.
 
-## 비디오: [!DNL Target]을(를) [!DNL Experience Cloud Audiences]&#x200B;(10:48)과(와) 통합
+## 비디오: [!DNL Target]과(와) [!DNL Experience Cloud Audiences] 통합(10:48)
 
 이 비디오에서는 다음 방법을 알아봅니다.
 

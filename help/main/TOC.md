@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 비즈니스 실무자 안내서
 breadcrumb-title: Target 안내서
 user-guide-description: 웹 사이트, 앱, 소셜 채널에서 고객 경험을 개인화하여 수익을 증대시키는 방법에 대해 알아봅니다.
 feature-set: Target
-source-git-commit: d917e1b4f0d3c70eccd6c5fa1df5f799093f1f41
+source-git-commit: f9d9207b8f80db20a681fd5265a020e2f851e79f
 workflow-type: tm+mt
-source-wordcount: '1335'
-ht-degree: 71%
+source-wordcount: '1338'
+ht-degree: 70%
 ---
 
 # Adobe Target 비즈니스 실무자 안내서 {#using}
@@ -256,7 +256,7 @@ ht-degree: 71%
   + 오퍼 {#offers}
     + [오퍼 시작](c-experiences/c-manage-content/manage-content.md)
     + [오퍼 폴더 만들기](c-experiences/c-manage-content/create-content-folder.md)
-    + [업로드 컨텐츠](c-experiences/c-manage-content/assets-upload.md)
+    + [이미지 오퍼 업로드 또는 삭제](c-experiences/c-manage-content/assets-upload.md)
     + [리디렉션 오퍼 만들기](c-experiences/c-manage-content/offer-redirect.md)
     + [원격 오퍼 만들기](c-experiences/c-manage-content/about-remote-offers.md)
     + [JSON 오퍼 만들기](c-experiences/c-manage-content/create-json-offer.md)
