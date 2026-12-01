@@ -3,6 +3,8 @@ keywords: 시각적 경험 작성기;vec;wysiwyg
 description: Adobe Target에서 시각적 경험 작성기(VEC) 사용의 기본 사항에 대해 알아봅니다. VEC는 개인화된 경험을 쉽게 만들 수 있는 WYSIWYG 편집기입니다.
 title: 시각적 경험 작성기(VEC)를 사용하려면 어떻게 해야 합니까?
 feature: Visual Experience Composer (VEC)
+role: User
+level: Beginner
 exl-id: 51650f2a-1f24-40c7-8692-77f55656b4f6
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: f7501c88-b36a-590b-9cc4-dea607bda94b
     internal-label: Visual Experience Composer (VEC)
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1382'
 ht-degree: 74%
@@ -128,7 +130,7 @@ VEC 내에서 페이지 로드를 취소하려면 페이지를 로드하는 동�
 * 반응형 웹 사이트용 경험 미리보기 및 빌드
 * 오버레이를 사용하여 요소 유형을 강조 표시
 
->[!VIDEO](https://video.tv.adobe.com/v/30526?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17401)
 
 ### 운영 시간: 시각적 경험 작성기 ![튜토리얼 배지](/help/main/assets/tutorial.png)
 

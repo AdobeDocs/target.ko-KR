@@ -3,6 +3,8 @@ keywords: faq;자주 묻는 질문;analytics for target;a4T;부풀려짐;방문;
 description: '[!DNL Target]용 Analytics(A4T)를 사용할 때 부풀려진 방문 및 방문자 카운트에 대한 질문에 대한 답변을 찾아보십시오. "부분 데이터"를 최소화하는 방법에 대해 알아봅니다.'
 title: A4T를 사용하여 부풀려진 방문 및 방문자 카운트에 대한 FAQ는 어디에서 찾을 수 있습니까?
 feature: Analytics for Target (A4T)
+role: Admin, Developer
+level: Intermediate
 exl-id: e936b1f6-dc72-4ab2-9bb5-169d1710edbe
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -10,7 +12,7 @@ product_v2:
 feature_v2:
   - id: 891742a5-242d-5099-966a-ca76c17cd2d2
     internal-label: Analytics for Target (A4T)
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '211'
 ht-degree: 69%

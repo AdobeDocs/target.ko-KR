@@ -4,6 +4,7 @@ description: 관리, 게재, 보고 및 프로필 API를 포함한 Adobe [!DNL T
 title: '[!DNL Target] API 및 SDK 설명서는 어디에서 찾을 수 있습니까?'
 feature: APIs/SDKs
 role: Developer
+level: Intermediate
 exl-id: 2a0232cc-9a6a-42f4-afb6-4b3e2b13939c
 TQID: 'https://experienceleague.adobe.com/rMCbMps-rUEzRuGXFTejWKnFhWqH11t7YQE3JYlqje4'
 product_v2:
@@ -27,7 +28,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '186'
 ht-degree: 3%
@@ -36,7 +37,7 @@ ht-degree: 3%
 
 [!DNL Adobe Target]을(를) 사용하기 전에 사이트에서 구현해야 합니다.
 
-[Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}에 [!DNL Target]을(를) 구현하기 전에 알아야 할 정보가 포함되어 있습니다.
+[Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}에 [!DNL Target]을(를) 구현하기 전에 알아야 할 정보가 포함되어 있습니다.
 
 개발자 포털에는 다음 구현 유형에 대한 정보가 포함되어 있습니다.
 
@@ -53,4 +54,4 @@ ht-degree: 3%
 * 보고 API.
 * 권장 사항 API.
 
-자세한 내용은 [Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}의 [Target API 개요](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=ko){target=_blank}를 참조하십시오.
+자세한 내용은 [Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=en){target=_blank}의 [Target API 개요](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank}를 참조하십시오.

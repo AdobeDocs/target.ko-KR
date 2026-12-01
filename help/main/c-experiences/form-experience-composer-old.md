@@ -3,6 +3,8 @@ keywords: 양식 기반 경험 작성기;양식 기반 작성기;세분화
 description: 비시각적 경험 작성에 Adobe [!DNL Target] 양식 기반 경험 작성기를 사용하는 방법을 알아봅니다. VEC를 사용할 수 없거나 실용적이지 않은 경우 이 작성기를 사용하십시오.
 title: 양식 기반 경험 작성기를 사용하려면 어떻게 해야 합니까?
 feature: Form-based Experience Composer
+role: User
+level: Intermediate
 exl-id: d06a271b-f058-4c83-af75-da2a29774967
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: b39680ca-97f2-4fca-8fdd-bea7ed8010de
     internal-label: Form based Experience Composer
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '890'
 ht-degree: 39%
@@ -130,4 +132,4 @@ ht-degree: 39%
 * 언제 양식 기반 경험 작성기를 사용하고 언제 시각적 경험 작성기를 사용할지 이해
 * 개선을 통해 위치 타깃팅
 
->[!VIDEO](https://video.tv.adobe.com/v/3507885?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)

@@ -3,6 +3,8 @@ keywords: 시작 키트, 대상 환영 키트, 소개, 소개, 시작
 description: 실행 요약 결과 템플릿을 사용하여 Adobe [!DNL Target] 활동과 성공 사례를 전달할 수 있습니다.
 title: 내 [!DNL Target] 활동의 결과를 조직과 어떻게 공유할 수 있습니까?
 feature: Overview
+role: User
+level: Beginner
 exl-id: 35dd83d6-30fd-4568-a59e-b5748b192eb9
 TQID: 'https://experienceleague.adobe.com/mO9F-HaF2IvFvB4m9uILZOondvs-POKUUGeb6Oq24EQ'
 product_v2:
@@ -19,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '221'
 ht-degree: 61%

@@ -3,6 +3,8 @@ keywords: 컨텐츠 라이브러리;자산;주석 달기;복사;자산 삭제;�
 description: Adobe [!DNL Target] 오퍼 라이브러리에서 코드 및 이미지 오퍼를 관리하는 방법을 알아봅니다. 오퍼의 세부 사항을 보는 방법과 오퍼를 편집, 복사, 이동 또는 삭제하는 방법을 알아봅니다.
 title: 오퍼 라이브러리에서 컨텐츠 작업은 어떻게 합니까?
 feature: Experiences and Offers
+role: User
+level: Intermediate
 exl-id: 2668ba68-29c8-4c3f-bebc-ba62760a8a61
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '773'
 ht-degree: 31%
@@ -93,8 +95,8 @@ ht-degree: 31%
 
 이 비디오에는 컨텐츠 관리에 대한 정보가 포함되어 있습니다. (4:56)
 
-* [Experience Cloud 자산 라이브러리](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html?lang=ko)와 Target 컨텐츠 라이브러리 간 연결
+* [Experience Cloud 자산 라이브러리](https://experienceleague.adobe.com/docs/core-services/interface/assets/creative-cloud.html)와 Target 컨텐츠 라이브러리 간 연결
 * 사용자 지정 HTML 오퍼
 * 시각적 경험 작성기의 사용자 지정 HTML 오퍼
 
->[!VIDEO](https://video.tv.adobe.com/v/3507957?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17387)

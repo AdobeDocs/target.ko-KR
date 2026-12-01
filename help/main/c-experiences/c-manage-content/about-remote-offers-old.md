@@ -3,6 +3,8 @@ keywords: 원격 오퍼;원격 오퍼 선택 표;캐시된 컨텐츠;다이내�
 description: Adobe [!DNL Target]에서 원격 오퍼를 사용하여 외부 콘텐츠(CMS 또는 다른 시스템의 콘텐츠)를 호스팅하는 방법에 대해 알아봅니다. 원격 오퍼를 사용할 수 있는 이유를 알아봅니다.
 title: 원격 오퍼를 만드는 방법
 feature: Experiences and Offers
+role: User, Developer
+level: Intermediate
 exl-id: 6a5283ee-c1fb-49f7-8e7f-c23ccde26ade
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
@@ -13,7 +15,7 @@ feature_v2:
 subfeature_v2:
   - id: ef98a6e0-f26c-4870-9bd4-e6b72e9cc699
     internal-label: Experiences and offers
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
 source-wordcount: '1107'
 ht-degree: 38%
@@ -171,4 +173,4 @@ ht-degree: 38%
 * 언제 양식 기반 경험 작성기를 사용하고 언제 시각적 경험 작성기를 사용할지 이해
 * 개선을 통해 위치 타깃팅
 
->[!VIDEO](https://video.tv.adobe.com/v/3507885?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17390)

@@ -3,6 +3,8 @@ keywords: 타깃팅;운영 체제 타깃팅;운영 체제;OS 타깃팅;OS;Linux 
 description: 특정 운영 체제(Linux, Macintosh 또는 Windows)를 사용하는 방문자를 타깃팅하는 방법에 대해 알아봅니다.
 title: 운영 체제에 따라 방문자를 타깃팅할 수 있습니까?
 feature: Audiences
+role: User
+level: Beginner
 exl-id: 0d6b6b1c-5c00-49f5-ae2b-c70eb3f713fc
 TQID: https://experienceleague.adobe.com/gK1ZHjMBuGVhQdx5QMlvCGpRcl-8BYbibGLcw2UWBmw
 product_v2:
@@ -14,13 +16,11 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 51d3993ca3daaae824b9c598529ff4038fdcdb77
+source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
 workflow-type: tm+mt
-source-wordcount: 138
+source-wordcount: '138'
 ht-degree: 41%
-
 ---
-
 # 운영 체제
 
 특정 운영 체제를 사용하는 [!DNL Adobe Target]을(를) 사용하여 방문자를 타깃팅할 수 있습니다.
@@ -48,4 +48,4 @@ ht-degree: 41%
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
