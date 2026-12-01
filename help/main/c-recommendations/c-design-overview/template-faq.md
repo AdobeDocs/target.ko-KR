@@ -2,7 +2,7 @@
 keywords: 권장 사항;자주 묻는 질문;faq
 description: '[!DNL Target Recommendations] 디자인에 대한 FAQ 및 답변.'
 title: 디자인 FAQ
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
 role: Developer, User
 level: Intermediate, Experienced
