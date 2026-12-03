@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 2a60094d269e48a76b0e19613e743038d9316d87
 workflow-type: tm+mt
-source-wordcount: '799'
+source-wordcount: '807'
 ht-degree: 2%
 ---
 
@@ -47,7 +47,7 @@ ht-degree: 2%
 
 **Target** 플러그인에서 다음 기술을 사용할 수 있습니다.
 
-* **대상 찾아보기**
+* **대상 엔터티 찾아보기**
 
   활동, 대상, 오퍼 및 관련 구성을 포함하여 Target 엔터티에 대한 읽기 전용 검색, 검사 및 계산을 제공합니다.
 
@@ -75,7 +75,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **대상 디자인**
+* **대상 엔터티 관리**
 
   활동 및 오퍼를 만들고 구성하고, QA URL을 생성하고, 오퍼 컨텐츠를 작성하거나 최적화합니다.
 
@@ -89,7 +89,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **대상 VEC**
+* **Target 시각적 경험 작성기**
 
   시각적 경험 작성기 활동 및 해당 페이지 전달 대상을 만들고 편집합니다.
 
@@ -103,7 +103,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **대상 설정**
+* **Target 활동 설정**
 
   안내서는 사전 요구 사항, 예약, QA 및 활성화를 포함하여 A/B, 경험 타기팅 또는 시각적 경험 작성기 활동 생성을 완료합니다.
 
@@ -131,7 +131,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **Target 전략가**
+* **타겟 전략**
 
   우승 패턴에 대한 이전 Target 데이터를 분석하고 향후 테스트를 권장합니다.
 
@@ -145,7 +145,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **Target 테스트 계산기**
+* **대상 테스트 크기 계산**
 
   복수 비교를 위해 Bonferroni 수정을 사용하여 전환 및 매출 지표에 대한 A/B/n 샘플 크기, 기간 및 감지 가능한 상승도를 계획합니다.
 
@@ -173,7 +173,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **대상 작성기**
+* **타겟 대상자 작성**
 
   자연어 설명 또는 명시적 규칙에서 Target 네이티브 대상을 만들거나 편집합니다.
 
@@ -187,7 +187,7 @@ ht-degree: 2%
 
 >[!ENDSHADEBOX]
 
-* **Target Recommendations**
+* **Target 권장 사항 관리**
 
   Target Recommendations 활동 및 구성을 관리하고 사용합니다.
 

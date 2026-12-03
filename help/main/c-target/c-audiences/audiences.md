@@ -22,10 +22,10 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '847'
-ht-degree: 27%
+source-wordcount: '1039'
+ht-degree: 22%
 ---
 # 대상자 만들기 시작
 
@@ -84,7 +84,24 @@ ht-degree: 27%
 
 [!UICONTROL 대상자 검색] 상자를 사용하여 [!UICONTROL 대상자] 목록을 검색합니다. 대상 이름의 일부를 검색하거나 특정 문자열을 따옴표로 묶을 수 있습니다.
 
-대상 이름이나 마지막 수정 날짜별로 [!UICONTROL 대상자] 목록을 정렬할 수 있습니다. 이름이나 날짜별로 정렬하려면 열 헤더를 클릭한 다음, 대상자를 오름차순이나 내림차순으로 표시하도록 선택하십시오.
+대상 이름이나 마지막 수정 날짜별로 [!UICONTROL 대상자] 목록을 정렬할 수 있습니다. 이름이나 날짜별로 정렬하려면 열 헤더를 클릭한 다음, 대상을 오름차순이나 내림차순으로 표시하도록 선택하십시오.
+
+## 대상 목록에서 Coworker 사용 {#coworker}
+
+조직에서 [!DNL Coworker]에 액세스할 수 있는 경우 [!UICONTROL 대상] 목록에서 [!DNL Target]에 만든 각 대상 옆에 **[!UICONTROL 동료에게 묻기]** 메뉴를 제공합니다. 가져온 대상자, 활동 전용 대상자 또는 활동의 대상자 선택기에 대해서는 메뉴를 사용할 수 없습니다.
+
+![대상자 목록에 대한 Coworker 메뉴](assets/audience_coworker.png){zoomable="yes"}
+
+다음 항목 중 하나를 선택하여 해당 대상자에 대한 질문이 있는 [!DNL Coworker]을(를) 엽니다.
+
+* **[!UICONTROL 이 대상자의 규칙을 설명]**: [!DNL Coworker]에게 일반 언어로 대상자의 규칙을 설명하도록 합니다.
+* **[!UICONTROL 향상된 복사본 만들기]**: [!DNL Coworker]에서 추천 개선 사항을 사용하여 선택한 복사본을 기반으로 새 대상을 만들도록 합니다. 이 항목은 대상자를 편집하고 복제할 수 있는 경우에만 사용할 수 있습니다.
+* **[!UICONTROL 중복되거나 겹치는 대상 찾기]**: [!DNL Coworker]에서 대상의 규칙을 라이브러리의 다른 대상과 비교하고 병합, 유지 또는 삭제 여부를 추천하도록 합니다.
+* **[!UICONTROL 이 대상이 사용되는 위치 확인]**: [!DNL Coworker]에 대상을 사용하는 활동을 나열하고 대상에 대한 변경 내용이 적용되는 라이브 활동에 플래그를 지정하도록 합니다.
+* **[!UICONTROL 이 대상자에 대해 동료에게 묻기]**: 대상자를 컨텍스트로 사용하여 [!DNL Coworker]을(를) 연 다음 자신의 질문을 합니다.
+
+
+사용 가능한 스킬에 대한 자세한 내용은 [Adobe Target용 동료 스킬](/help/main/c-intro/coworker-skills.md)을 참조하세요.
 
 ## 대상 정의 보기 {#section_11B9C4A777E14D36BA1E925021945780}
 
