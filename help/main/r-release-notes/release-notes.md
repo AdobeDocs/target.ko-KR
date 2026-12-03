@@ -29,16 +29,39 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: dea59f06248d922b1b38be8dda89b985d8d05f13
+source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
 workflow-type: tm+mt
-source-wordcount: '673'
-ht-degree: 24%
+source-wordcount: '835'
+ht-degree: 20%
 ---
 # [!DNL Target] 릴리스 정보 (현재)
 
 [!DNL Adobe Target]의 최신 기능, 개선 사항 및 수정 사항을 살펴보십시오. 이러한 릴리스 노트는 해당되는 경우 [!DNL Target]개의 API, SDK, [!DNL Adobe Experience Platform Web SDK], at.js 및 기타 플랫폼 구성 요소에 대한 업데이트도 다룹니다.
 
 TGT-12345과 같은 문제 번호는 내부 [!DNL Adobe]용입니다.
+
+## [!DNL Target Standard/Premium] 26.12.1(2026년 12월 10일)
+
+<table>
+<thead>
+<tr>
+<th><strong>Audiences 및 Offers 라이브러리에 추가된 동료 메뉴</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>조직에 [!DNL Coworker]에 대한 액세스 권한이 있는 경우 <strong>Audiences</strong> 라이브러리의 각 대상과 <strong>Offers</strong> 라이브러리의 각 코드 오퍼에는 이제 <strong>동료에게 묻기</strong> 메뉴가 있습니다. 선택한 대상자 또는 오퍼에 대한 프롬프트로 [!DNL Coworker]을(를) 열 질문을 선택하거나, 대상자 또는 오퍼를 컨텍스트로 사용하여 채팅을 시작할 마지막 항목을 선택하십시오.</p>
+<ul>
+<li>[!DNL Target]에서 만든 대상의 경우 메뉴를 통해 대상의 규칙을 설명하고 향상된 복사본을 만들고 중복되거나 겹치는 대상을 찾고 대상이 사용되는 위치를 확인할 수 있습니다. 자세한 내용은 <a href="../c-target/c-audiences/audiences.md#coworker">대상 목록에서 Coworker 사용</a>을 참조하세요.</li>
+<li>코드 오퍼의 경우, 메뉴를 통해 오퍼 오류의 확인, A/B 테스트 변형 작성, 대상자를 위한 오퍼 개인화, 다른 작업 영역에 오퍼 복사, 오퍼의 사용 위치 확인 등이 가능합니다. 자세한 내용은 <a href="../c-experiences/c-manage-content/assets-working.md#coworker">코드 오퍼 라이브러리에서 동료 사용</a>을 참조하세요.</li>
+</ul>
+<img src="../r-release-notes/assets/offer-coworker.gif">
+<p>문제 참조: TGT-56798</p>
+</td>
+</tr>
+</tbody>
+</table>
 
 ## [!DNL Target Standard/Premium] 26.11.1(2026년 11월 12일)
 
@@ -72,7 +95,7 @@ TGT-12345과 같은 문제 번호는 내부 [!DNL Adobe]용입니다.
 <tr>
 <td>
 <!-- Image placeholder: add a screenshot or GIF of the Safari overlay in the VEC here, for example <p><img src="assets/do-not-localize/safari-support.gif"></p> -->
-<p>[!DNL Target] 은(는) 이제 [!DNL Safari] 브라우저에서 지원됩니다. 시각적 경험 작성기 및 [!DNL Enhanced Experience Composer]은(는) [!DNL Safari]에서 지원되지 않습니다. 따라서 이제 [!DNL VEC]에 오버레이가 표시되어 사용자에게 편집기를 사용하려면 [!DNL Chrome] (으)로 전환해야 함을 알립니다.</p>
+<p>[!DNL Target] 은(는) 이제 [!DNL Safari] 브라우저에서 지원됩니다. 시각적 경험 작성기 및 [!DNL Enhanced Experience Composer]은(는) [!DNL Safari]에서 지원되지 않습니다. 따라서 이제 [!DNL VEC]에 오버레이가 표시되어 사용자에게 편집기를 사용하려면 [!DNL Chrome](으)로 전환해야 함을 알립니다.</p>
 <p>자세한 내용은 <a href="../c-experiences/c-visual-experience-composer/visual-experience-composer.md#browser-requirements">브라우저 요구 사항</a>을 참조하세요.</p>
 <p>문제 참조: TGT-55853</p>
 </td>

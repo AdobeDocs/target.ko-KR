@@ -21,10 +21,10 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
 workflow-type: tm+mt
-source-wordcount: '756'
-ht-degree: 3%
+source-wordcount: '1028'
+ht-degree: 2%
 ---
 
 # 라이브러리에서 컨텐츠 작업 {#work-with-offers}
@@ -58,6 +58,23 @@ ht-degree: 3%
 * **[!UICONTROL 복사]**: 오퍼를 복사하려면 **[!UICONTROL 추가 작업]** 아이콘 > **[!UICONTROL 복사]**&#x200B;를 클릭하십시오. 그런 다음 편집되는 복사본은 유사한 새 오퍼가 됩니다.
 * **[!UICONTROL 삭제]**: 오퍼 또는 폴더를 삭제하려면 **[!UICONTROL 추가 작업]** 아이콘 > **[!UICONTROL 삭제]**&#x200B;를 클릭하십시오. [항목 삭제 시 고려 사항](#delete)을 참조하세요.
 * **[!UICONTROL 이동]**: **[!UICONTROL 추가 작업]** 아이콘 > **[!UICONTROL 이동]**&#x200B;을 클릭하고 오퍼 또는 폴더의 대상으로 이동한 다음 **[!UICONTROL 이동]**&#x200B;을 클릭합니다. 예를 들어 하나 이상의 폴더를 다른 폴더로 이동하면 하위 폴더가 만들어집니다.
+
+## 코드 오퍼 라이브러리에서 Coworker 사용 {#coworker}
+
+조직에서 [!DNL Coworker]에 액세스할 수 있는 경우 **[!UICONTROL 코드 오퍼]** 페이지에서 각 오퍼 옆에 **[!UICONTROL 동료에게 묻기]** 메뉴를 제공합니다. **[!UICONTROL 이미지 오퍼]** 페이지의 활동 오퍼 선택기에서 또는 [!DNL Visual] 및 [!DNL Offer Decisions] 오퍼에 대해 메뉴를 사용할 수 없습니다.
+
+![오퍼 목록에 대한 동료 메뉴](assets/offers_coworker.png){zoomable="yes"}
+
+다음 항목 중 하나를 선택하여 해당 오퍼에 대한 질문이 있는 [!DNL Coworker]을(를) 엽니다.
+
+* **[!UICONTROL 이 오퍼에 오류가 있는지 확인]**: [!DNL Coworker]에게 방문자에게 표시되는 내용을 설명하고 손상된 HTML 또는 잘못된 JSON, 누락된 링크 및 해결되지 않는 개인화 토큰이 있는지 확인합니다. 이 항목은 AEM 오퍼를 포함하여 HTML 및 JSON 오퍼에 사용할 수 있습니다.
+* **[!UICONTROL A/B 테스트 변형 작성]**: [!DNL Coworker]에서 A/B 테스트에 대해 각각 가설이 있는 3개의 변형 오퍼를 작성하도록 합니다. 이 항목은 AEM 오퍼를 제외하고 HTML 및 JSON 오퍼에 사용할 수 있습니다.
+* **[!UICONTROL 내 대상 개인화]**: [!DNL Coworker]에서 오퍼에 가장 적합한 세 대상을 제안하고 각 대상에 대한 오퍼 버전을 작성하도록 합니다. 이 항목은 AEM 오퍼를 제외하고 HTML 및 JSON 오퍼에 사용할 수 있습니다.
+* **[!UICONTROL 다른 작업 영역으로 복사]**: [!DNL Coworker]에서 편집할 수 있는 다른 작업 영역으로 오퍼를 복사하도록 합니다. 이 항목은 오퍼 및 다른 작업 영역을 편집할 수 있는 경우에만 사용할 수 있으며 AEM 오퍼에는 사용할 수 없습니다.
+* **[!UICONTROL 이 오퍼의 사용 위치 확인]**: [!DNL Coworker]이(가) 오퍼를 사용하는 활동 및 경험을 나열하도록 하고, 오퍼에 대한 변경 내용이 적용되는 라이브 활동에 플래그를 지정하도록 합니다.
+* **[!UICONTROL 동료에게 이 오퍼에 대해 묻기]**: 오퍼를 컨텍스트로 사용하여 [!DNL Coworker]을(를) 연 다음 자신의 질문을 하십시오.
+
+사용 가능한 스킬에 대한 자세한 내용은 [Adobe Target용 동료 스킬](/help/main/c-intro/coworker-skills.md)을 참조하세요.
 
 ## [!UICONTROL 이미지 오퍼] 옵션 {#image-offers-options}
 
