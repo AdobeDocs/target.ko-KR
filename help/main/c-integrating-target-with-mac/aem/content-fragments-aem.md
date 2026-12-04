@@ -43,7 +43,7 @@ ht-degree: 13%
 
 ## 요구 사항 {#requirements}
 
-이 기능을 사용하려면 [!DNL Adobe Experience Manager as a Cloud Service] 고객 계정이 필요하므로 [[!DNL AEM] as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html){target=_blank}을(를) 사용해야 합니다. 계정 담당자는 이 기능을 사용하기 위한 요구 사항이 충족되었는지 확인하는 데 도움이 될 수 있습니다.
+이 기능을 사용하려면 [!DNL Adobe Experience Manager as a Cloud Service] 고객 계정이 필요하므로 [[!DNL AEM] as a Cloud Service](https://experienceleague.adobe.com/docs/experience-manager-cloud-service.html?lang=ko){target=_blank}을(를) 사용해야 합니다. 계정 담당자는 이 기능을 사용하기 위한 요구 사항이 충족되었는지 확인하는 데 도움이 될 수 있습니다.
 
 통합을 활성화하고 인증 세부 정보를 가져오려면 [Adobe Target 고객 지원 센터](/help/main/cmp-resources-and-contact-information.md#reference_ACA3391A00EF467B87930A450050077C)에 문의하십시오.
 
@@ -53,8 +53,8 @@ ht-degree: 13%
 
 | 작업 | 설명서 |
 |---|---|
-| [!DNL Target]&#x200B;(으)로 **[!UICONTROL 콘텐츠 조각]** 내보내기 | [Adobe Target으로 콘텐츠 조각 내보내기](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html){target=_blank} |
-| **[!UICONTROL 콘텐츠 조각]** 디자인, 만들기, 조정 및 게시 | [[!UICONTROL 콘텐츠 조각]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=ko){target=_blank} 및 [콘텐츠 조각을 사용하여 작업](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html){target=_blank} |
+| [!DNL Target]&#x200B;(으)로 **[!UICONTROL 콘텐츠 조각]** 내보내기 | [Adobe Target으로 콘텐츠 조각 내보내기](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/integrations/content-fragments-target.html?lang=ko){target=_blank} |
+| **[!UICONTROL 콘텐츠 조각]** 디자인, 만들기, 조정 및 게시 | [[!UICONTROL 콘텐츠 조각]](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/authoring/fundamentals/content-fragments.html?lang=ko){target=_blank} 및 [콘텐츠 조각을 사용하여 작업](https://experienceleague.adobe.com/docs/experience-manager-cloud-service/content/sites/administering/content-fragments/content-fragments.html?lang=ko){target=_blank} |
 
 ## [!DNL Target] 활동에서 [!UICONTROL 콘텐츠 조각] 사용 {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
 

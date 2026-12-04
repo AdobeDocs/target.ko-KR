@@ -72,6 +72,6 @@ ht-degree: 15%
 
 * **Adobe Target 홈 페이지:** [!DNL Adobe Target]의 기능 및 최신 성공 사례입니다. 자세한 내용은 [Adobe Target](https://www.adobe.com/kr/marketing/target.html)을 참조하세요.
 * **Adobe Target 블로그:** 최신 뉴스, 팁 및 성공 사례. 자세한 내용은 [Target 블로그](https://blog.adobe.com/en/topics/target)를 참조하세요.
-* **Experience League:** 경험 비즈니스를 시작하는 데 도움이 되는 가이드, 이벤트 및 교육을 비롯해 답변을 찾을 수 있는 [!DNL Target] 커뮤니티에 대한 액세스 권한을 제공합니다. 자세한 내용은 [Adobe Experience League 홈 페이지](https://experienceleague.adobe.com/#home)를 참조하십시오.
+* **Experience League:** 경험 비즈니스를 시작하는 데 도움이 되는 가이드, 이벤트 및 교육을 비롯해 답변을 찾을 수 있는 [!DNL Target] 커뮤니티에 대한 액세스 권한을 제공합니다. 자세한 내용은 [Adobe Experience League 홈 페이지](https://experienceleague.adobe.com/ko#home)를 참조하십시오.
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-9.md}}

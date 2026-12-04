@@ -2,7 +2,7 @@
 keywords: 권장 사항;권장 사항 구현;클라이언트 코드;인증 토큰;업계 카테고리;호환되지 않는 모드 필터링;기본 호스트 그룹;썸네일 기반;인증 토큰 생성;인증 토큰;
 description: Adobe Target Recommendations에 대한 설정을 구성하는 방법을 알아봅니다.
 title: 권장 사항 설정 구성
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate
@@ -57,4 +57,4 @@ ht-degree: 4%
 * 썸네일 기본 URL
 * 사용자 지정 속성 키
 
-자세한 내용은 [권장 사항 계획 및 구현](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}을 참조하세요.
+자세한 내용은 [권장 사항 계획 및 구현](https://experienceleague.adobe.com/ko/docs/target-dev/developer/recommendations){target=_blank}을 참조하세요.

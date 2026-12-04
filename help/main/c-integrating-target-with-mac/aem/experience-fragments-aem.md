@@ -62,8 +62,8 @@ ht-degree: 15%
 
 | 버전 | 설명서 |
 |---|---|
-| [!DNL AEM] as a Cloud Service | [Adobe Target과 통합](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} |
-| Adobe Developer | [Adobe I/O을 사용하여 Adobe Target과 통합](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html){target=_blank} |
+| [!DNL AEM] as a Cloud Service | [Adobe Target과 통합](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/sites/integrations/integrating-adobe-target){target=_blank} |
+| Adobe Developer | [Adobe I/O을 사용하여 Adobe Target과 통합](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/integration-target-ims-adobe-io.html?lang=ko){target=_blank} |
 | [!DNL AEM] 6.5 | [Adobe Analytics 및 Adobe Target 선택](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/opt-in.html?lang=ko){target=_blank} |
 
 ### 2단계: 경험 조각 만들기
@@ -91,7 +91,7 @@ ht-degree: 15%
 
 | 버전 | 설명서 |
 |---|---|
-| [!DNL AEM] as a Cloud Service | [Adobe Target으로 [!UICONTROL 경험 조각] 내보내기](https://experienceleague.adobe.com/en/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank} |
+| [!DNL AEM] as a Cloud Service | [Adobe Target으로 [!UICONTROL 경험 조각] 내보내기](https://experienceleague.adobe.com/ko/docs/experience-manager-cloud-service/content/sites/integrations/experience-fragments-target?lang=en){target=_blank} |
 | [!DNL AEM] 6.5 | [경험 조각을 Target으로 내보내기](https://experienceleague.adobe.com/docs/experience-manager-65/administering/integration/experience-fragments-target.html?lang=ko){target=_blank} |
 
 ## [!DNL Target] 활동에서 [!UICONTROL 경험 조각] 사용 {#section_17CE4BE6B2B74CCEBAE0C68DEB84ABB9}
@@ -188,6 +188,6 @@ AEM에서 제공한 페이지에서 **[!UICONTROL 경험 조각]** 오퍼를 [!D
 >
 >4:54에 설명된 [!DNL AEM] 딥링크 기능이 제거되었습니다.
 
-자세한 내용은 [Adobe Target에서 [!UICONTROL 경험 조각] 사용](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/personalization/experience-fragment-target-offer-feature-video-use.html)을 참조하세요.
+자세한 내용은 [Adobe Target에서 [!UICONTROL 경험 조각] 사용](https://experienceleague.adobe.com/docs/experience-manager-learn/sites/personalization/experience-fragment-target-offer-feature-video-use.html?lang=ko)을 참조하세요.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-aem-experience-fragments-aem.md}}

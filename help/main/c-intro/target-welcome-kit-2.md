@@ -108,11 +108,11 @@ ht-degree: 17%
 
 ### 클라이언트측
 
-클라이언트측 구현을 통해 [!DNL Target]은(는) 활동과 관련된 경험을 클라이언트 브라우저에 직접 전달합니다. 브라우저는 표시할 경험을 결정하고 표시합니다. WYSIWYG 편집기, **[!UICONTROL 시각적 경험 작성기]**(VEC) 또는 **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;인 비시각적 인터페이스를 사용하여 경험을 만들 수 있습니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html){target=_blank}
+클라이언트측 구현을 통해 [!DNL Target]은(는) 활동과 관련된 경험을 클라이언트 브라우저에 직접 전달합니다. 브라우저는 표시할 경험을 결정하고 표시합니다. WYSIWYG 편집기, **[!UICONTROL 시각적 경험 작성기]**(VEC) 또는 **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;인 비시각적 인터페이스를 사용하여 경험을 만들 수 있습니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=ko){target=_blank}
 
 ### 서버측
 
-서버측 구현에서 클라이언트 장치는 서버를 통해 경험을 요청하고, 서버는 [!DNL Target]에 요청을 보내고, [!DNL Target]은(는) 서버에 응답을 다시 보내고, 서버는 클라이언트 장치에 전달할 경험을 결정합니다. 경험이 브라우저에 표시되지 않아도 됩니다. 음성 도우미를 통해 또는 시각적이지 않은 경험 또는 브라우저를 기반으로 하지 않는 디바이스를 통해 이메일이나 키오스크에 표시될 수 있습니다. 서버가 클라이언트와 [!DNL Target] 사이에 있기 때문에 제어력과 보안이 필요하거나 서버에서 복잡한 백엔드 프로세스를 실행해야 하는 경우에도 이러한 유형의 구현이 이상적입니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}
+서버측 구현에서 클라이언트 장치는 서버를 통해 경험을 요청하고, 서버는 [!DNL Target]에 요청을 보내고, [!DNL Target]은(는) 서버에 응답을 다시 보내고, 서버는 클라이언트 장치에 전달할 경험을 결정합니다. 경험이 브라우저에 표시되지 않아도 됩니다. 음성 도우미를 통해 또는 시각적이지 않은 경험 또는 브라우저를 기반으로 하지 않는 디바이스를 통해 이메일이나 키오스크에 표시될 수 있습니다. 서버가 클라이언트와 [!DNL Target] 사이에 있기 때문에 제어력과 보안이 필요하거나 서버에서 복잡한 백엔드 프로세스를 실행해야 하는 경우에도 이러한 유형의 구현이 이상적입니다. [자세히 알아보기](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=ko){target=_blank}
 
 ### 하이브리드 구현
 

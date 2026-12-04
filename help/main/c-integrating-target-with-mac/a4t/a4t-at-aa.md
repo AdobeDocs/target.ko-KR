@@ -57,7 +57,7 @@ A4T([Analytics for Target](/help/main/c-integrating-target-with-mac/a4t/a4t.md))
 
 ## 시작하기 전에 {#before-you-begin}
 
-A4T는 A/B 테스트 및 경험 타깃팅 활동과 함께 사용할 수 있도록 [구현되어야 합니다](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). `analyticsLogging = client_side`을(를) 사용하는 경우 `sessionId` 값도 [!DNL Analytics]에 전달해야 합니다. 자세한 내용은 [Analytics for Target(A4T) 보고](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html){target=_blank}를 참조하십시오.
+A4T는 A/B 테스트 및 경험 타깃팅 활동과 함께 사용할 수 있도록 [구현되어야 합니다](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md). `analyticsLogging = client_side`을(를) 사용하는 경우 `sessionId` 값도 [!DNL Analytics]에 전달해야 합니다. 자세한 내용은 [Analytics for Target(A4T) 보고](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/integration/a4t-reporting.html?lang=ko){target=_blank}를 참조하십시오.
 
 ## 활동 설정 {#set-up-activity}
 
@@ -189,7 +189,7 @@ A4T는 A/B 테스트 및 경험 타깃팅 활동과 함께 사용할 수 있도�
 
 [!DNL Analytics]이(가) **[!UICONTROL 자동 타겟]** 활동의 데이터 소스인 경우 6시간이 지나면 세션이 종료됩니다. 6시간 후에 발생하는 전환은 계산되지 않습니다.
 
-자세한 내용은 [속성 모델 및 전환 확인 기간](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html)을 참조하십시오.
+자세한 내용은 [속성 모델 및 전환 확인 기간](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/attribution/models.html?lang=ko)을 참조하십시오.
 
 +++
 

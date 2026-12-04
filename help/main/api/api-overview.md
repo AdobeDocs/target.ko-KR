@@ -42,7 +42,7 @@ ht-degree: 5%
 
 >[!ENDSHADEBOX]
 
-[Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}에는 [!DNL Target]을(를) 구현하고 SDK 및 API를 사용하는 데 필요한 정보가 포함되어 있습니다. 구현 유형(클라이언트측, 서버측, 하이브리드, 권장 사항, 모바일 앱 및 이메일)에 대해서는 [Target 구현 시작](/help/main/c-implementing-target/implementing-target.md#get-started-implementing)을 참조하십시오.
+[Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}에는 [!DNL Target]을(를) 구현하고 SDK 및 API를 사용하는 데 필요한 정보가 포함되어 있습니다. 구현 유형(클라이언트측, 서버측, 하이브리드, 권장 사항, 모바일 앱 및 이메일)에 대해서는 [Target 구현 시작](/help/main/c-implementing-target/implementing-target.md#get-started-implementing)을 참조하십시오.
 
 [!DNL Adobe Target] API는 유형에 따라 그룹화할 수 있습니다.
 
@@ -50,4 +50,4 @@ ht-degree: 5%
 * 보고 API
 * 추천 API
 
-자세한 내용은 [Target API 개요](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html){target=_blank}를 참조하십시오.
+자세한 내용은 [Target API 개요](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/before-implement/considerations-before-you-implement-target.html?lang=ko){target=_blank}를 참조하십시오.

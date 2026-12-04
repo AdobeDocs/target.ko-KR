@@ -42,7 +42,7 @@ ht-degree: 9%
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]을(를) 사용하기 전에 사이트에서 구현해야 합니다. [Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}에는 [!DNL Target]을(를) 구현하기 전에 알아야 할 정보가 포함되어 있습니다.
+[!DNL Adobe Target]을(를) 사용하기 전에 사이트에서 구현해야 합니다. [Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}에는 [!DNL Target]을(를) 구현하기 전에 알아야 할 정보가 포함되어 있습니다.
 
 {{permissions-update}}
 
@@ -50,15 +50,15 @@ ht-degree: 9%
 
 | 구현 유형 | 제공된 정보 |
 |---|---|
-| [클라이언트측](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/overview) | [!DNL Adobe Experience Platform Web SDK] 또는 [!DNL Target Web SDK]&#x200B;(at.js)을 사용한 구현입니다. |
-| [서버측](https://experienceleague.adobe.com/en/docs/target-dev/developer/server-side/server-side-overview) | Node.js, Java, .NET 및 Python SDK를 사용한 구현. |
-| [하이브리드](https://experienceleague.adobe.com/en/docs/target-dev/developer/hybrid-overview) | 클라이언트측과 서버측 구현의 조합으로 구현. |
-| [추천](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations) | [!DNL Recommendations] 구현, [Target Premium](/help/main/c-intro/intro.md#premium) 제공. |
-| [모바일 앱](https://experienceleague.adobe.com/en/docs/target-dev/developer/mobile-apps/overview) | [!DNL Adobe Experience Platform Mobile] SDK를 사용한 구현입니다. |
-| [이메일](https://experienceleague.adobe.com/en/docs/target-dev/developer/implement-email/overview) | 전자 메일에 [!DNL Target]이(가) 구현되었습니다. |
+| [클라이언트측](https://experienceleague.adobe.com/ko/docs/target-dev/developer/client-side/overview) | [!DNL Adobe Experience Platform Web SDK] 또는 [!DNL Target Web SDK]&#x200B;(at.js)을 사용한 구현입니다. |
+| [서버측](https://experienceleague.adobe.com/ko/docs/target-dev/developer/server-side/server-side-overview) | Node.js, Java, .NET 및 Python SDK를 사용한 구현. |
+| [하이브리드](https://experienceleague.adobe.com/ko/docs/target-dev/developer/hybrid-overview) | 클라이언트측과 서버측 구현의 조합으로 구현. |
+| [추천](https://experienceleague.adobe.com/ko/docs/target-dev/developer/recommendations) | [!DNL Recommendations] 구현, [Target Premium](/help/main/c-intro/intro.md#premium) 제공. |
+| [모바일 앱](https://experienceleague.adobe.com/ko/docs/target-dev/developer/mobile-apps/overview) | [!DNL Adobe Experience Platform Mobile] SDK를 사용한 구현입니다. |
+| [이메일](https://experienceleague.adobe.com/ko/docs/target-dev/developer/implement-email/overview) | 전자 메일에 [!DNL Target]이(가) 구현되었습니다. |
 
-자세한 내용은 [Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}를 참조하십시오. 사용 가능한 API에 대해서는 [Adobe Target SDK 및 API 시작](/help/main/api/api-overview.md#get-started-api)을 참조하십시오.
+자세한 내용은 [Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}를 참조하십시오. 사용 가능한 API에 대해서는 [Adobe Target SDK 및 API 시작](/help/main/api/api-overview.md#get-started-api)을 참조하십시오.
 
 >[!NOTE]
 >
->이전에 이 안내서(*Adobe Target 실무자 안내서*)의 *Target 구현* 섹션에 포함되었던 모든 정보가 이제 [개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}에 포함되어 있습니다.
+>이전에 이 안내서(*Adobe Target 실무자 안내서*)의 *Target 구현* 섹션에 포함되었던 모든 정보가 이제 [개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}에 포함되어 있습니다.

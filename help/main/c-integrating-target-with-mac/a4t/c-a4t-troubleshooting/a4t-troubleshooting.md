@@ -142,7 +142,7 @@ A4T 활동이 만들어지기 전에 다음 권한이 있는지 확인하십시�
 * **at.js 1.x**: [!DNL Target] 호출에서는 보조 ID가 `mboxMCSDID` 매개변수에 포함되어 있습니다. [!DNL Analytics] 호출에서는 보조 ID가 `sdid` 매개변수에 포함되어 있습니다.
 * **at.js 2.x**: [!DNL Target] 호출에서는 보조 ID가 HTTP 헤더에 `experienceCloud.analytics.supplementalDataId`의 값으로 반환됩니다. [!DNL Analytics] 호출에서는 보조 ID가 `sdid` 매개변수에 포함되어 있습니다.
 
-보조 ID는 [!DNL Adobe Experience Platform Debugger]을(를) 통해 가장 쉽게 검사됩니다. 디버거가 설치되지 않은 경우 [Adobe Experience Platform Debugger 소개](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html)를 참조하십시오.
+보조 ID는 [!DNL Adobe Experience Platform Debugger]을(를) 통해 가장 쉽게 검사됩니다. 디버거가 설치되지 않은 경우 [Adobe Experience Platform Debugger 소개](https://experienceleague.adobe.com/docs/platform-learn/tutorials/data-ingestion/web-sdk/introduction-to-the-experience-platform-debugger.html?lang=ko)를 참조하십시오.
 
 ![디버거](/help/main/c-integrating-target-with-mac/a4t/assets/debugger.png)
 

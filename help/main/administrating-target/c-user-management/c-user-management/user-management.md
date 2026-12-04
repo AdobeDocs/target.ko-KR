@@ -72,7 +72,7 @@ ht-degree: 19%
 
 [!DNL Target Standard] 계정의 사용자 및 권한은 [!DNL Adobe Admin Console]에서 관리됩니다. [!DNL Target] UI에 현재 사용자가 나열되지만 사용자는 Admin Console에 추가되고 관리됩니다.
 
-사용자 및 권한 관리에 대한 자세한 내용은 [제품 및 프로필 관리](https://helpx.adobe.com/enterprise/using/manage-products-and-profiles.html)를 참조하세요.
+사용자 및 권한 관리에 대한 자세한 내용은 [제품 및 프로필 관리](https://helpx.adobe.com/kr/enterprise/using/manage-products-and-profiles.html)를 참조하세요.
 
 [!DNL Adobe Target]을(를) 시작할 때 ID(Adobe.com으로 끝남)가 [!DNL Adobe Experience Cloud] 계정에 미리 채워집니다. 이 ID는 새 계정 및 [!DNL Adobe Target] 사용을 지원할 수 있도록 [!DNL Adobe] 팀의 구성원용입니다. 지원을 받으려면 일반적인 방법으로 Adobe 팀에 문의하십시오.
 
@@ -102,14 +102,14 @@ ht-degree: 19%
 모든 사용자 관리는 [!DNL Adobe Admin Console for Enterprise]에서 수행해야 합니다. [!DNL Target]의 모든 기존 사용자가 [!DNL Target]에서 [!DNL Admin Console for Enterprise]&#x200B;(으)로 마이그레이션됩니다.
 
 1. [Admin Console](#access)에서 **[!UICONTROL 사용자]** > **[!UICONTROL 사용자]**&#x200B;를 클릭하여 새 사용자를 만들거나 기존 사용자를 편집합니다.
-1. [Experience Cloud에서 사용자 및 그룹 관리](https://helpx.adobe.com/enterprise/help/users.html)의 지침을 따릅니다.
+1. [Experience Cloud에서 사용자 및 그룹 관리](https://helpx.adobe.com/kr/enterprise/help/users.html)의 지침을 따릅니다.
 
 ## 사용자 그룹 만들기 {#user-groups}
 
 개발자, 분석가, 마케터, 경영진 등과 같은 사용자 그룹을 만들 수 있으며 여러 [!DNL Adobe] 제품 및 작업 영역에서 권한을 할당할 수 있습니다. 다른 [!DNL Adobe] 제품에서 새 팀원에게 적절한 모든 권한을 할당하면 특정 사용자 그룹에 팀원을 추가하는 것만큼 쉽습니다.
 
 1. [Admin Console](#access)에서 **[!UICONTROL 사용자]** > **[!UICONTROL 사용자 그룹]**&#x200B;을 클릭하여 새 사용자 그룹을 만들거나 기존 사용자 그룹을 편집합니다.
-1. [Experience Cloud에서 사용자 및 그룹 관리](https://helpx.adobe.com/enterprise/help/users.html)의 지침을 따릅니다.
+1. [Experience Cloud에서 사용자 및 그룹 관리](https://helpx.adobe.com/kr/enterprise/help/users.html)의 지침을 따릅니다.
 
 ## 역할 및 권한 지정 {#roles-permissions}
 
@@ -135,7 +135,7 @@ ht-degree: 19%
    | **[!UICONTROL 관찰자]** | 활동을 볼 수 있지만 만들거나 편집할 수는 없습니다. |
    | **[!UICONTROL 게시자]**&#x200B;에서 트윗을 예약할 수 있습니다 | **[!UICONTROL 관찰자]** 역할과 비슷합니다(활동을 볼 수 있지만 만들거나 편집할 수는 없음). 그러나 **[!UICONTROL 게시자]** 역할에는 활동을 활성화할 수 있는 추가 권한이 있습니다. |
 
-자세한 내용은 [Admin Console에서 제품 권한 및 역할 관리](https://helpx.adobe.com/enterprise/help/manage-permissions-and-roles.html)를 참조하십시오.
+자세한 내용은 [Admin Console에서 제품 권한 및 역할 관리](https://helpx.adobe.com/kr/enterprise/help/manage-permissions-and-roles.html)를 참조하십시오.
 
 ## 사용자 관리 문제 해결 {#troubleshoot-user-management}
 

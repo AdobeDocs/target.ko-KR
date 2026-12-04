@@ -37,7 +37,7 @@ ht-degree: 7%
 
 ## 분류 다운로드
 
-A4T/TNT 문자열에 대한 분류는 관리 도구 [분류 가져오기](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html)에서 다운로드할 수 있습니다. 변수는 내보내기 목록에서 &quot;TNT&quot;라고 합니다. 다운로드한 데이터에는 활동, 경험 등에 대한 친숙한 이름이 포함됩니다.
+A4T/TNT 문자열에 대한 분류는 관리 도구 [분류 가져오기](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/c-working-with-saint.html?lang=ko)에서 다운로드할 수 있습니다. 변수는 내보내기 목록에서 &quot;TNT&quot;라고 합니다. 다운로드한 데이터에는 활동, 경험 등에 대한 친숙한 이름이 포함됩니다.
 
 이 조회 파일은 [!DNL Adobe]의 클릭스트림 데이터 피드를 받는 고객에게 유용합니다. 이 파일에는 `post_tnt` 및 `post_tnt_action` 열을 위한 친숙한 이름이 있습니다.
 
@@ -65,6 +65,6 @@ TNT 문자열의 형식은 활동 유형에 따라 다릅니다.
 
 ## 분류 파일 가져오기
 
-[브라우저 가져오기](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=en) 또는 [FTP 가져오기](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=en)를 사용하여 UI에서 자주 분류 파일을 가져올 수 있습니다. 또한 엔지니어링 서비스를 사용하여 클릭스트림 데이터 피드와 함께 조회 테이블로서 파일을 가져올 수 있습니다.
+[브라우저 가져오기](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/browser-import.html?lang=ko) 또는 [FTP 가져오기](https://experienceleague.adobe.com/docs/analytics/components/classifications/classifications-importer/import-file.html?lang=ko)를 사용하여 UI에서 자주 분류 파일을 가져올 수 있습니다. 또한 엔지니어링 서비스를 사용하여 클릭스트림 데이터 피드와 함께 조회 테이블로서 파일을 가져올 수 있습니다.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-r-a4t-faq-a4t-faq-classifications.md}}

@@ -105,7 +105,7 @@ ht-degree: 6%
 
 >[!IMPORTANT]
 >
->**보안 모범 사례:** [!DNL Target]의 ubox 기능을 사용하면 이 허용 목록은 [리디렉터](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html){target=_blank}가 탐색할 수 있는 도메인 목록도 제어합니다. ubox가 구현의 일부인 경우 리디렉션이 필요한 도메인을 추가합니다. 허용 목록에 추가하다를 지정하지 않고 [!DNL Adobe]을(를) 지정하지 않으면 리디렉션 URL을 확인할 수 없습니다.
+>**보안 모범 사례:** [!DNL Target]의 ubox 기능을 사용하면 이 허용 목록은 [리디렉터](https://experienceleague.adobe.com/docs/target-dev/developer/implement-email/working-with-redirectors.html?lang=ko){target=_blank}가 탐색할 수 있는 도메인 목록도 제어합니다. ubox가 구현의 일부인 경우 리디렉션이 필요한 도메인을 추가합니다. 허용 목록에 추가하다를 지정하지 않고 [!DNL Adobe]을(를) 지정하지 않으면 리디렉션 URL을 확인할 수 없습니다.
 >
 >허용 목록이 환경보다 우선합니다. 허용 목록에 추가하다 기능을 사용하기 전에 모든 호스트를 지우면 허용 목록에 추가하다에서 허용하는 호스트만 호스트 목록에 표시됩니다. 그런 다음 호스트를 원하는 환경으로 이동할 수 있습니다.
 

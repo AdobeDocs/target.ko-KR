@@ -2,7 +2,7 @@
 keywords: 타기팅;AP 보고서;자동화된 개인화 보고서;자동 타깃;자동 타깃;자동 타깃 보고서;자동 타깃 보고서;개인화;인사이트;faq;자주 묻는 질문;중요 속성
 description: 개인화 모델에 영향을 준 상위 특성 및 상대적 중요도를 보여 주는 [!UICONTROL 중요 특성] 보고서를 사용하는 방법을 알아봅니다.
 title: 중요 속성 보고서란 무엇입니까?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Reports
 role: User
 level: Intermediate
@@ -83,7 +83,7 @@ ht-degree: 7%
 
 예. 차단 목록에 추가하다 API라고도 하는 **[!UICONTROL 모델 API]**&#x200B;를 통해 사용자는 **[!UICONTROL Automated Personalization]**(AP) 및 **[!UICONTROL 자동 타겟]**(AT) 활동을 위한 머신 러닝 모델에 사용되는 특성(기능이라고도 함) 목록을 관리하고 관리할 수 있습니다. 모델에서 하나 이상의 속성을 사용하지 않으려면 모델 API를 사용하여 해당 속성을 차단 목록에 추가하다에 추가합니다.
 
-자세한 내용은 [모델 API 개요](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html){target=_blank}를 참조하십시오. API를 사용하여 특성을 차단하려면 [모델 API](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api-overview.html){target=_blank}를 참조하십시오.
+자세한 내용은 [모델 API 개요](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=ko){target=_blank}를 참조하십시오. API를 사용하여 특성을 차단하려면 [모델 API](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api-overview.html?lang=ko){target=_blank}를 참조하십시오.
 
 +++
 

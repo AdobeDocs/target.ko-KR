@@ -69,7 +69,7 @@ ht-degree: 11%
 
 **알아 둘 사항:** [!DNL Target]은(는) 다양한 기술과 잘 작동하는 개방적이고 독립적인 플랫폼이므로 CRM 또는 구매한 데이터를 다양한 방법으로 추가할 수 있습니다. 이를 통해 조직에 가장 적합한 방법을 선택할 수 있습니다.
 
-자세한 내용은 [데이터를 Target으로 가져오는 방법](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}을 참조하세요.
+자세한 내용은 [데이터를 Target으로 가져오는 방법](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=ko){target=_blank}을 참조하세요.
 
 +++
 

@@ -2,7 +2,7 @@
 keywords: 사용자 추가;프로젝트;사용자 그룹;속성;작업 공간;속성 관리;속성;at_property;역할;권한
 description: Adobe Target에 사용자를 추가하고, 작업 공간, 사용자 그룹 및 속성을 만들고, 구현을 업데이트하고, 역할 및 권한을 지정하는 방법을 알아봅니다.
 title: Enterprise 권한 구성
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Administration & Configuration
 role: Admin
 level: Intermediate, Experienced
@@ -83,7 +83,7 @@ ht-degree: 21%
 새 **[!UICONTROL 속성]** 기능을 사용하는 경우 [!DNL Adobe Admin Console for Enterprise]에서 모든 사용자 관리를 수행해야 합니다. [!DNL Target]의 모든 기존 사용자가 [!DNL Target]에서 [!DNL Admin Console for Enterprise]&#x200B;(으)로 마이그레이션됩니다.
 
 1. [Admin Console](#access-console)에서 페이지 상단의 **[!UICONTROL 사용자]** 탭 > **[!UICONTROL 사용자 추가]**&#x200B;를 클릭하여 새 사용자를 만들거나 기존 사용자를 편집합니다.
-1. [Experience Cloud에서 사용자 및 그룹 관리](https://helpx.adobe.com/enterprise/help/users.html)의 지침을 따릅니다.
+1. [Experience Cloud에서 사용자 및 그룹 관리](https://helpx.adobe.com/kr/enterprise/help/users.html)의 지침을 따릅니다.
 
 ## 2단계: 작업 공간(제품 프로필) 만들기 {#create-workspace}
 
@@ -103,7 +103,7 @@ ht-degree: 21%
 
    * **새 작업 영역(제품 프로필):** 새 권한 기능을 사용하려면 [!DNL Admin Console for Enterprise] 내에서 새 작업 영역을 만들고 작업 영역에 [!DNL Target] 속성을 지정하십시오.
 
-1. [제품 구성 만들기 및 관리](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html)의 지침을 따르십시오.
+1. [제품 구성 만들기 및 관리](https://helpx.adobe.com/kr/enterprise/help/manage-products-and-configurations.html)의 지침을 따르십시오.
 
 >[!NOTE]
 >
@@ -111,7 +111,7 @@ ht-degree: 21%
 
 ### 작업 공간 ID 얻기 {#workspace-id}
 
-[Target API](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}에서 엔터프라이즈 권한을 활용하려면 작업 공간 ID를 전달해야 합니다.
+[Target API](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=ko){target=_blank}에서 엔터프라이즈 권한을 활용하려면 작업 공간 ID를 전달해야 합니다.
 
 1. [Adobe Admin Console](https://adminconsole.adobe.com)에서 **[!UICONTROL 제품]** 탭을 클릭한 다음 왼쪽 메뉴에서 제품을 클릭하여 PLC(작업 공간) 목록을 표시합니다.
 1. 원하는 PLC(작업 공간)를 클릭한 다음 아래와 같이 URL에서 &quot;프로필&quot; ID를 찾습니다.
@@ -123,7 +123,7 @@ ht-degree: 21%
 개발자, 분석가, 마케터, 경영진 등과 같은 사용자 그룹을 만든 다음 여러 Adobe 제품 및 작업 영역에 권한을 할당할 수 있습니다. 다른 Adobe 제품에서 새 팀원을 할당하면 특정 사용자 그룹에 팀원을 추가하는 것만큼 쉽습니다.
 
 1. Admin Console에서 페이지 상단에 있는 **[!UICONTROL 사용자]** 탭 > **[!UICONTROL 사용자 그룹]**&#x200B;을 클릭하여 새 사용자 그룹을 만들거나 기존 사용자 그룹을 편집합니다.
-1. [제품 구성의 사용자 및 그룹 관리](https://helpx.adobe.com/enterprise/help/manage-products-and-configurations.html)의 지침을 따릅니다.
+1. [제품 구성의 사용자 및 그룹 관리](https://helpx.adobe.com/kr/enterprise/help/manage-products-and-configurations.html)의 지침을 따릅니다.
 
 ## 4단계: 속성 만들기 {#create-properties}
 
@@ -160,7 +160,7 @@ ht-degree: 21%
 
 1. 이전 단계에서 얻은 구현 코드로 [!DNL Target] 구현을 업데이트합니다. [!DNL Target] 구현을 업데이트하는 방법에는 여러 가지가 있습니다. 예를 들어, 웹 페이지에는 다음 방법을 사용할 수 있습니다.
 
-   * **[!DNL Adobe Experience Platform]:** 내의 태그에 있는 &quot;사용자 지정 매개 변수&quot;를 통해 자세한 내용은 [Mbox 매개 변수 추가](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=en#add-mbox-params)를 참조하십시오.
+   * **[!DNL Adobe Experience Platform]:** 내의 태그에 있는 &quot;사용자 지정 매개 변수&quot;를 통해 자세한 내용은 [Mbox 매개 변수 추가](https://experienceleague.adobe.com/docs/experience-platform/tags/extensions/adobe/target/overview.html?lang=ko#add-mbox-params)를 참조하십시오.
    * **targetPageParamsAll() 함수를 통해:** at.js 참조 위의 `<head>` 태그에 다음 코드를 넣습니다.
 
      ```javascript
@@ -191,7 +191,7 @@ ht-degree: 21%
 
 1. **[!UICONTROL 제품 역할]** 열의 각 사용자에 대한 드롭다운 목록을 사용하여 원하는 권한 역할(승인자, 편집자, 관찰자 또는 게시자)을 선택합니다. 각 역할에 대한 설명은 [용어 및 정의](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)를 참조하십시오.
 
-자세한 내용은 [Admin Console에서 제품 권한 및 역할 관리](https://helpx.adobe.com/enterprise/help/manage-permissions-and-roles.html)를 참조하십시오.
+자세한 내용은 [Admin Console에서 제품 권한 및 역할 관리](https://helpx.adobe.com/kr/enterprise/help/manage-permissions-and-roles.html)를 참조하십시오.
 
 ## 교육 비디오 {#training-videos}
 

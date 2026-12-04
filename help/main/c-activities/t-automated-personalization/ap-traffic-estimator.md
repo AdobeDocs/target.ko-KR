@@ -2,7 +2,7 @@
 keywords: 트래픽 견적 도구;자동화된 개인화;ap;트래픽 예측
 description: '[!UICONTROL 트래픽 견적 도구]를 사용하여 [!UICONTROL Automated Personalization] 활동을 성공적으로 수행할 수 있는 트래픽이 충분한지 평가하십시오.'
 title: 성공적인 [!UICONTROL Automated Personalization] 활동을 위해 필요한 트래픽의 양은 얼마입니까?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Automated Personalization
 role: User
 level: Intermediate

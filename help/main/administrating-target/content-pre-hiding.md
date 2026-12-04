@@ -56,7 +56,7 @@ ht-degree: 0%
 
 1. 필요한 경우 **[!UICONTROL 미리 숨기는 시간 제한]**&#x200B;을(를) 초 단위로 업데이트합니다.
 1. 플리커 관리 설정을 인스턴스에 적용하려면 **[!UICONTROL 저장]**&#x200B;을 클릭하십시오.
-1. **[!UICONTROL 다운로드]**&#x200B;를 클릭한 다음 [!DNL at.js] 또는 [!DNL Web SDK] 전에 로드되도록 `<head>` 페이지에 파일을 추가하십시오. 전체 구현 지침은 [콘텐츠 사전 숨김 SDK](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/prehide-sdk)을 참조하십시오.
+1. **[!UICONTROL 다운로드]**&#x200B;를 클릭한 다음 [!DNL at.js] 또는 [!DNL Web SDK] 전에 로드되도록 `<head>` 페이지에 파일을 추가하십시오. 전체 구현 지침은 [콘텐츠 사전 숨김 SDK](https://experienceleague.adobe.com/ko/docs/target-dev/developer/client-side/prehide-sdk)을 참조하십시오.
 
    ![](assets/content-pre-hiding-2.png)
 
