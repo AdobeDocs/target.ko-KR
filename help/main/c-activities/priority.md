@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1043'
 ht-degree: 19%
@@ -64,7 +64,7 @@ ht-degree: 19%
 
 ## [!UICONTROL 양식 기반 경험 작성기] 및 VEC {#section_4620253E1CE942DD830724C7822B175F}
 
-회사에서 VEC를 [!UICONTROL 양식 기반 경험 작성기] *및*&#x200B;를 사용하는 경우 여러 [!UICONTROL 양식 기반 경험 작성기] 및 VEC 활동의 콘텐츠가 전달될 수 있습니다. 이전에는 양식 기반 워크플로우에서 하나의 활동만 전달할 수 있었습니다. 더 이상 게재할 수 있는 양식 기반 활동 수에 제한이 없습니다.
+회사에서 VEC를 **[!UICONTROL 양식 기반 경험 작성기]** *및*&#x200B;를 사용하는 경우 여러 **[!UICONTROL 양식 기반 경험 작성기]** 및 VEC 활동의 콘텐츠가 전달될 수 있습니다. 이전에는 양식 기반 워크플로우에서 하나의 활동만 전달할 수 있었습니다. 더 이상 게재할 수 있는 양식 기반 활동 수에 제한이 없습니다.
 
 활동 전달은 다음 결정 플로우를 사용하여 결정됩니다.
 
@@ -74,7 +74,7 @@ ht-degree: 19%
 
    {{visitor-matching}}
 
-1. [!DNL Target]은(는) 일치하는 활동 중 우선 순위가 가장 높은 활동을 확인하고 해당 활동이 [!UICONTROL 양식 기반 경험 작성기]에서 만들어졌는지 VEC에서 만들어졌는지 확인합니다.
+1. [!DNL Target]은(는) 일치하는 활동 중 우선 순위가 가장 높은 활동을 확인하고 해당 활동이 **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;에서 만들어졌는지 VEC에서 만들어졌는지 확인합니다.
 1. 양식 기반 활동의 우선순위가 가장 높으면 해당 콘텐츠가 일치하는 모든 VEC 활동의 콘텐츠와 함께 반환됩니다.
 1. VEC 활동의 우선순위가 가장 높으면 일치하는 모든 VEC 활동의 콘텐츠가 반환되지만 양식 기반 활동 콘텐츠는 반환되지 않습니다.
 1. 페이지에서 실행되는 모든 활동의 결과는 카운트되고 보고서에 반영됩니다.
@@ -128,6 +128,6 @@ ht-degree: 19%
 * 보고서 필터를 작성하기 위해 보고 대상 추가
 * 활동에 대한 메모 입력
 
->[!VIDEO](https://video.tv.adobe.com/v/3507948?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17381)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-priority.md}}

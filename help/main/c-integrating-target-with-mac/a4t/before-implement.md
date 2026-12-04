@@ -1,6 +1,6 @@
 ---
 keywords: 추천
-description: Analytics for [!DNL Target] (A4T)에 대한 구현 요구 사항과 이 통합을 구현하기 전에 고려해야 할 사항에 대해 알아봅니다.
+description: Analytics for [!DNL Target](A4T)에 대한 구현 요구 사항과 이 통합을 구현하기 전에 고려해야 할 사항에 대해 알아봅니다.
 title: at.js로 A4T를 구현하기 전
 feature: Analytics for Target (A4T)
 role: Admin, Developer
@@ -39,9 +39,9 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '929'
+source-wordcount: '924'
 ht-degree: 8%
 ---
 # at.js로 Analytics for Target(A4T)을 구현하기 전 {#before-implement-a4t}
@@ -56,7 +56,7 @@ ht-degree: 8%
 
 >[!NOTE]
 >
->이 페이지는 at.js 구현에만 적용됩니다. [!DNL Adobe Experience Platform Web SDK]을(를) 사용하여 [!UICONTROL Analytics for Target]&#x200B;(A4T)을 구현하는 방법에 대한 자세한 내용은 Experience Platform Web SDK에서 [Analytics for Target(A4T) 로깅](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html?lang=ko){target=_blank}을 참조하십시오.
+>이 페이지는 at.js 구현에만 적용됩니다. [!DNL Adobe Experience Platform Web SDK]을(를) 사용하여 **[!UICONTROL Analytics for Target]**(A4T)을 구현하는 방법에 대한 자세한 내용은 Experience Platform Web SDK에서 [Analytics for Target(A4T) 로깅](https://experienceleague.adobe.com/docs/target-dev/developer/a4t/overview-a4t.html){target=_blank}을 참조하십시오.
 
 ## 구현 요구 사항 {#section_A0D2EF18033D4C3997B08A6EBB34C17A}
 
@@ -74,7 +74,7 @@ at.js 1.8.0+ 및 at.js 2.x+는 Adobe Audience Manager(AAM) 매개변수 전달�
 >
 >나열된 버전은 A4T를 구현하는 데 필요한 **최소** at.js 버전입니다. [!DNL Target] 팀은 [!DNL at.js]의 현재 버전과 바로 전 버전, 이렇게 두 버전만 유지 관리합니다. 지원되는 버전을 실행하려면 필요에 따라 [!DNL at.js]을(를) 업그레이드하세요. 각 버전에 대한 자세한 내용은 [at.js 버전 세부 사항](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/target-atjs-versions.html){target=_blank}을 참조하십시오.
 
-라이브러리에 대한 다운로드 및 배포 지침은 [Analytics for Target 구현](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)에서 사용할 수 있습니다. [!DNL Platform Web SDK]을(를) 사용하여 A4T를 구현하는 방법에 대한 자세한 내용은 [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ko){target=_blank}을(를) 참조하십시오.
+라이브러리에 대한 다운로드 및 배포 지침은 [Analytics for Target 구현](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md)에서 사용할 수 있습니다. [!DNL Platform Web SDK]을(를) 사용하여 A4T를 구현하는 방법에 대한 자세한 내용은 [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}을(를) 참조하십시오.
 
 ## 프로비저닝 {#provisioning}
 
@@ -88,15 +88,15 @@ at.js 1.8.0+ 및 at.js 2.x+는 Adobe Audience Manager(AAM) 매개변수 전달�
 
 ### 공유 대상 {#shared-audiences}
 
-프로비저닝 양식에는 &quot;[!UICONTROL 어떤 기능에 대한 프로비저닝을 요청]?&quot; 아래에 **[!UICONTROL 공유 대상]** 옵션이 포함되어 있습니다. 양식을 작성하기 전에 다음 정보를 참고하십시오.
+프로비저닝 양식에는 &quot;**[!UICONTROL 어떤 기능에 대한 프로비저닝을 요청]**?&quot; 아래에 **[!UICONTROL 공유 대상]** 옵션이 포함되어 있습니다. 양식을 작성하기 전에 다음 정보를 참고하십시오.
 
 ![요청 양식](/help/main/c-integrating-target-with-mac/a4t/assets/request-form.png)
 
-**[!UICONTROL 공유 대상]**&#x200B;을 요청하면 [!UICONTROL Target] 및 [!UICONTROL Adobe Audience Manager]&#x200B;(AAM)에서 정보를 공유할 수 있습니다(이 경우 대상).
+**[!UICONTROL 공유 대상]**&#x200B;을 요청하면 **[!UICONTROL Target]** 및 **[!UICONTROL Adobe Audience Manager]**(AAM)에서 정보를 공유할 수 있습니다(이 경우 대상).
 
 >[!IMPORTANT]
 >
->[!UICONTROL Target]과(와) AAM 간의 이 통합에는 추가 비용이 제공됩니다. AAM의 각 [!UICONTROL Target] 호출이 청구됩니다.
+>**[!UICONTROL Target]**&#x200B;과(와) AAM 간의 이 통합에는 추가 비용이 제공됩니다. AAM의 각 **[!UICONTROL Target]** 호출이 청구됩니다.
 
 ## 데이터 수집 변경 사항 {#data-collection-changes}
 
@@ -123,7 +123,7 @@ at.js 1.8.0+ 및 at.js 2.x+는 Adobe Audience Manager(AAM) 매개변수 전달�
 
 A4T가 제대로 작동하려면 A4T 활동이 콘텐츠를 전달하거나 목표 지표를 기록하는 데 사용하는 모든 [!DNL Target] 호출에 보조 ID를 공유하는 해당 [!DNL Analytics] 히트가 있어야 합니다.
 
-[!DNL Analytics]과(와) [!DNL Target]의 데이터가 모두 포함된 히트에는 보조 데이터 ID가 있습니다. 이 ID는 [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html?lang=ko)에 `sdid` 매개 변수로 표시됩니다(예: `sdid=2F3C18E511F618CC-45F83E994AEE93A0`). 이 ID는 다음 기준이 충족될 때마다 생성됩니다.
+[!DNL Analytics]과(와) [!DNL Target]의 데이터가 모두 포함된 히트에는 보조 데이터 ID가 있습니다. 이 ID는 [Adobe Experience Cloud Debugger](https://experienceleague.adobe.com/docs/debugger/using/experience-cloud-debugger.html)에 `sdid` 매개 변수로 표시됩니다(예: `sdid=2F3C18E511F618CC-45F83E994AEE93A0`). 이 ID는 다음 기준이 충족될 때마다 생성됩니다.
 
 * 방문자 ID 서비스가 구현되었습니다.
 
@@ -133,6 +133,6 @@ A4T가 제대로 작동하려면 A4T 활동이 콘텐츠를 전달하거나 목�
 
 at.js, [!DNL Experience Cloud Visitor ID Service] 및 appMeasurement.js가 페이지에 있는 경우 올바른 보충 ID가 페이지에 포함되어 있으면 [!DNL Analytics] 및 [!DNL Target]은(는) 보고 및 분석 목적으로 백엔드에서 이벤트를 올바르게 연결합니다. A4T가 올바르게 작동하려면 추가 작업이 필요하지 않습니다.
 
-경우에 따라 [!DNL Target]과(와) 관련된 분석 데이터가 [!DNL Analytics]&#x200B;(으)로 전송되는 시기와 방법을 보다 세밀하게 제어할 수 있습니다. 예를 들어 사내 분석 도구를 내부용으로 사용할 수 있으며, 조직의 다른 구성원이 [!DNL Analytics]을(를) 시각적 보고 소스로 계속 사용할 수 있도록 해당 도구를 통해 데이터를 [!DNL Analytics]에 보내야 합니다. 자세한 내용은 *Analytics for Target 구현*&#x200B;에서 [at.js에 대한 구현 단계](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277)의 모든 사이트 페이지에서 at.js를 참조하는 단계를 참조하십시오.
+경우에 따라 [!DNL Target]과(와) 관련된 분석 데이터가 [!DNL Analytics]&#x200B;(으)로 전송되는 시기와 방법을 보다 세밀하게 제어할 수 있습니다. 예를 들어 사내 분석 도구를 내부용으로 사용할 수 있으며, 조직의 다른 구성원이 [!DNL Analytics]을(를) 시각적 보고 소스로 계속 사용할 수 있도록 해당 도구를 통해 데이터를 [!DNL Analytics]에 보내야 합니다. 자세한 내용은 [at.js 구현 단계](/help/main/c-integrating-target-with-mac/a4t/a4timplementation.md#section_73961BAD5BB4430A95E073DE5C026277)의 모든 사이트 페이지에서 at.js를 참조하는 단계를 참조하십시오.
 
 {{$include /help/_includes/do-not-localize/c-integrating-target-with-mac/ai-augmented-a4t-before-implement.md}}

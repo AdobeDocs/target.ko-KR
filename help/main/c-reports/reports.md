@@ -24,36 +24,32 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 5c7f22c154f78902d88cd2b752aa615487a2dc55
 workflow-type: tm+mt
-source-wordcount: '951'
-ht-degree: 24%
+source-wordcount: '724'
+ht-degree: 21%
 ---
-# 보고서 시작
+# 보고서 시작 {#get-started-reports}
 
-보고서는 데이터를 기반으로 결정을 내리는 데 도움이 되는 [!DNL Adobe Target] 활동의 진행 상황과 결과에 대한 정보를 제공합니다. 보고서 데이터를 통해 활동 종료 시점을 결정하고 우승자인 경험 또는 오퍼를 보여주고 다음 작업을 결정하는 데 필요한 인사이트 또는 통찰력을 제공할 수 있습니다.
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 보고서를 표시하고 보기를 전환하며 각 활동 유형과 관련된 정보를 찾는 방법에 대해 알아봅니다.
+
+>[!ENDSHADEBOX]
+
+보고서는 [!DNL Adobe Target] 활동의 진행 상황과 결과에 대한 정보를 제공하므로 데이터를 기반으로 결정을 내리는 데 도움이 됩니다. 보고서 데이터를 통해 활동 종료 시점을 결정하고 우승자인 경험 또는 오퍼를 보여주고 다음 작업을 결정하는 데 필요한 인사이트를 제공할 수 있습니다.
 
 ## 보고서 표시 {#section_C4591A32F6D04C95A1AD5A377C27C28B}
 
-1. **[!UICONTROL 활동]**&#x200B;을 클릭한 다음, 목록에서 원하는 활동을 클릭합니다.
+활동 보고서를 표시하면 해당 진행 상황을 따르고 경험 또는 오퍼의 결과를 비교할 수 있습니다. 그런 다음 보고서를 구성하거나, 해당 데이터를 다운로드하거나, 보기 간에 전환할 수 있습니다.
 
-   많은 활동이 있는 경우 필터 아이콘( ![필터 아이콘](/help/main/assets/icons/Filter.svg) )을 클릭하여 [!UICONTROL 유형], [!UICONTROL 상태], [!UICONTROL 보고 Source], [!UICONTROL 경험 작성기], [!UICONTROL 지표 유형], [!UICONTROL 의사 결정 방법] 및 [!UICONTROL 활동 Source] 목록에서 옵션을 선택하여 목록을 필터링할 수 있습니다.
+1. **[!UICONTROL 활동]** 메뉴에 액세스한 다음 목록에서 원하는 활동을 클릭하여 **[!UICONTROL 개요]** 페이지를 표시합니다.
 
-   예를 들어 [!UICONTROL Type] 드롭다운 목록에서 [!UICONTROL A/B Test] 및 [!UICONTROL 경험 타깃팅]을 선택하고 [!UICONTROL Status] 드롭다운 목록에서 [!UICONTROL Live]을(를) 선택하여 활성 상태인 [!UICONTROL A/B Test] 및 [!UICONTROL 경험 타깃팅] 활동만 표시할 수 있습니다.
+1. 왼쪽 레일에서 **[!UICONTROL 보고서]** 메뉴를 클릭합니다.
 
-   다음 그림은 두 가지 유형이 선택된 [!UICONTROL 유형] 드롭다운 목록을 보여줍니다. [!UICONTROL A/B 테스트] 및 [!UICONTROL 경험 타깃팅]. A/B 테스트의 세 가지 유형(수동, [자동 할당](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)및 [자동 타겟](/help/main/c-activities/auto-target/auto-target-to-optimize.md))이 기본적으로 선택됩니다. 필요에 따라 하나 이상의 유형을 선택 취소할 수 있습니다.
+   ![A/B 보고서](/help/main/c-reports/assets/personalize_report.png)
 
-   ![유형별 보고서 필터링](/help/main/c-reports/assets/report-filters-refresh.png)
-
-1. 목록에서 원하는 활동을 클릭하여 [!UICONTROL 개요] 페이지를 표시합니다.
-
-1. 왼쪽 레일에서 **[!UICONTROL 보고서]** 탭을 클릭합니다.
-
-   ![A/B 보고서](/help/main/c-reports/assets/reports-refresh.png)
-
-   각 보고서에는 보고서를 이해하는 데 도움이 되는 범례가 포함되어 있습니다.
-
-   범례에는 다음과 같은 정보가 표시됩니다.
+   각 보고서에는 보고서를 이해하는 데 도움이 되는 범례가 포함되어 있습니다. 범례에는 다음과 같은 정보가 표시됩니다.
 
    * 활동이 실행된 날짜 범위를 포함한 활동 상태.
    * [예상 우승 경험](/help/main/c-activities/automated-traffic-allocation/determine-winner.md)(가능한 경우).
@@ -62,23 +58,26 @@ ht-degree: 24%
    >
    >경험 결과는 적어도 한 명 이상의 참여자가 경험을 본 후에야 표시됩니다.
 
-1. (선택 사항) 보고서 설정 아이콘(![보고서 설정 아이콘](/help/main/assets/icons/Setting.svg))을 클릭하여 [보고서를 구성](/help/main/c-reports/c-report-settings/report-settings.md#concept_4BB6A7FDAB6F4806A632F9CD989B8BFA)합니다.
-1. (선택 사항) Excel 및 기타 도구에서 분석할 보고서를 [CSV 형식으로 다운로드](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)하려면 보고서 다운로드 아이콘(![보고서 다운로드 아이콘](/help/main/assets/icons/Download.svg) )을 클릭합니다.
+1. [보고서 설정&#x200B;]**(![보고서 설정 아이콘](/help/main/assets/icons/Setting.svg) ) 아이콘을 클릭하여**[!UICONTROL &#x200B;보고서를 구성](/help/main/c-reports/c-report-settings/report-settings.md#section_D99CE462107D45CABE0960F820E1E972)합니다.
+
+1. Excel 및 기타 도구에서 분석할 **[!UICONTROL 보고서 다운로드]**( ![보고서 다운로드 아이콘](/help/main/assets/icons/Download.svg)) 아이콘을 클릭하여 [CSV 형식으로 보고서 다운로드](/help/main/c-reports/c-report-settings/downloading-data-in-csv-file.md)를 클릭합니다.
 
    다음 옵션을 사용할 수 있습니다.
 
-   * [!UICONTROL 보고서를 CSV로 내보내기]
-   * [!UICONTROL 주문 세부 사항을 CSV로 내보내기]
+   * **[!UICONTROL 보고서를 CSV로 내보내기]**
+   * **[!UICONTROL 주문 세부 사항을 CSV로 내보내기]**
 
-1. (선택 사항) 보고 형식 간에 전환하려면 **[!UICONTROL 테이블 보기]**( ![테이블 보기 아이콘](/help/main/assets/icons/Table.svg)) 및 **[!UICONTROL 그래프 보기]**( ![그래프 보기 아이콘](/help/main/assets/icons/GraphTrend.svg)) 아이콘을 클릭합니다.
+1. 보고 형식 간에 전환하려면 **[!UICONTROL 테이블 보기]**( ![테이블 보기 아이콘](/help/main/assets/icons/Table.svg)) 및 **[!UICONTROL 그래프 보기]**( ![그래프 보기 아이콘](/help/main/assets/icons/GraphTrend.svg)) 아이콘을 클릭하십시오.
 
    선택한 보고서 유형에 따라 다른 보기 및 보고서를 사용할 수 있습니다.
 
    | 보고서 유형 | 보기 |
    | --- | --- |
-   | [[!UICONTROL 자동 타깃팅]](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | **[!UICONTROL 자동화된 세그먼트]**( ![자동화된 세그먼트 보고서](/help/main/assets/icons/AutomatedSegment.svg) ) 또는 **[!UICONTROL 중요 특성]**( ![중요 특성 아이콘](/help/main/assets/icons/ViewList.svg) ) 아이콘을 클릭합니다.<ul><li>[[!UICONTROL 자동화된 세그먼트] 보고서](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)는 다른 방문자가 [!UICONTROL Automated Personalization] 또는 [!UICONTROL 자동 타겟] 활동에서 오퍼 및 경험에 어떻게 다르게 반응하는지를 보여줍니다. 이 보고서는 [!DNL Target] 개인화 모델에서 정의한 다양한 자동화된 세그먼트가 활동의 오퍼 및 경험에 응답하는 방식을 보여 줍니다.</li><li>[[!UICONTROL 중요 특성] 보고서](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)에서는 다른 활동에서 다른 특성이 모델이 개인화를 결정하는 방법에 더(또는 덜) 중요한 방법을 보여줍니다. 이 보고서는 모델 및 모델의 상대적 중요도에 영향을 미친 주요 속성을 보여 줍니다.</li></ul> |
-   | [[!UICONTROL Automated Personalization]](/help/main/c-activities/t-automated-personalization/automated-personalization.md) (AP) | [[!UICONTROL Automated Personalization 요약] 보고서](/help/main/c-reports/personalization-reports/reports-ap.md) 외에도 **[!UICONTROL 자동화된 세그먼트]**(![자동화된 세그먼트 보고서](/help/main/assets/icons/AutomatedSegment.svg)) 또는 **[!UICONTROL 중요 특성]**(![중요 특성 아이콘](/help/main/assets/icons/ViewList.svg)) 아이콘을 클릭할 수 있습니다.<ul><li>[[!UICONTROL 자동화된 세그먼트] 보고서](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md)는 다른 방문자가 [!UICONTROL Automated Personalization] 또는 [!UICONTROL 자동 타겟] 활동에서 오퍼 및 경험에 어떻게 다르게 반응하는지를 보여줍니다. 이 보고서는 [!DNL Target] 개인화 모델에서 정의한 다양한 자동화된 세그먼트가 활동의 오퍼 및 경험에 응답하는 방식을 보여 줍니다.</li><li>[[!UICONTROL 중요 특성] 보고서](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)에서는 다른 활동에서 다른 특성이 모델이 개인화를 결정하는 방법에 더(또는 덜) 중요한 방법을 보여줍니다. 이 보고서는 모델 및 모델의 상대적 중요도에 영향을 미친 주요 속성을 보여 줍니다.</li></ul> |
-   | [[!UICONTROL 다변량 테스트]](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) (MVT) | [[!UICONTROL 경험 성과] 보고서](/help/main/c-reports/multivariate-test-reports/experience-performance-report.md) 외에도 [[!UICONTROL 위치 기여도]](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md)( ![위치 기여도 아이콘](/help/main/assets/icons/LocationContribution.svg)) 아이콘을 클릭하여 위치별 기여도를 표시하도록 보고서를 전환할 수 있습니다. |
+   | [**[!UICONTROL 자동 타깃팅]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | **[!UICONTROL 자동화된 세그먼트]**( ![자동화된 세그먼트 보고서](/help/main/assets/icons/AutomatedSegment.svg)) 또는 **[!UICONTROL 중요 특성]**( ![중요 특성 아이콘](/help/main/assets/icons/ViewList.svg)) 아이콘을 클릭하여 [**[!UICONTROL 자동화된 세그먼트&#x200B;]**보고서](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) 또는 [**[!UICONTROL 중요 특성]** 보고서](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)를 표시합니다. |
+   | [**[!UICONTROL Automated Personalization]**](/help/main/c-activities/t-automated-personalization/automated-personalization.md) (AP) | [**[!UICONTROL Automated Personalization 요약&#x200B;]**보고서](/help/main/c-reports/personalization-reports/reports-ap.md) 외에**[!UICONTROL &#x200B;자동화된 세그먼트&#x200B;]**(![자동화된 세그먼트 보고서](/help/main/assets/icons/AutomatedSegment.svg)) 또는**[!UICONTROL &#x200B;중요 특성&#x200B;]**(![중요 특성 아이콘](/help/main/assets/icons/ViewList.svg)) 아이콘을 클릭하여 [**[!UICONTROL 자동화된 세그먼트]** 보고서](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) 또는 [**[!UICONTROL 중요 특성&#x200B;]**보고서](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)를 표시합니다. |
+   | [**[!UICONTROL 다변량 테스트]**](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) (MVT) | [**[!UICONTROL 경험 성과&#x200B;]**보고서](/help/main/c-reports/multivariate-test-reports/experience-performance-report.md) 외에 [**[!UICONTROL 위치 기여도]**](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md)(![위치 기여도 아이콘](/help/main/assets/icons/LocationContribution.svg)) 아이콘을 클릭하여 위치별 기여도를 표시하도록 보고서를 전환합니다. |
+
+   두 **[!UICONTROL Personalization Insights]** 보고서에 대한 자세한 내용은 [Personalization Insights 보고서](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)를 참조하십시오.
 
 ## 특정 활동 유형에 대한 추가 보고 정보 {#section_DFE037B9E1C345D3B3BDFCB3AC0359CA}
 
@@ -86,13 +85,14 @@ ht-degree: 24%
 
 | 활동 유형 | 세부 사항 |
 |--- |--- |
-| [[!UICONTROL A/B 테스트]](/help/main/c-activities/t-test-ab/test-ab.md) | [!DNL Target]에 사용된 상승도 및 신뢰도와 통계적 접근 방식을 이해하려면 [A/B 테스트 계획](/help/main/c-activities/t-test-ab/sample-size-determination.md)을 참조하십시오. |
-| [[!UICONTROL 자동 할당] 보고서 해석](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) | [!DNL Target] UI에서 상승도 및 신뢰도를 포함한 중요한 지표를 검사하여 [!UICONTROL 자동 할당] A/B 활동의 결과를 해석합니다. |
-| [[!UICONTROL 자동 타겟]](/help/main/c-activities/auto-target/auto-target-to-optimize.md)(AT) | AT 활동에 대한 [!UICONTROL 요약] 보고서에 대한 정보입니다. 자세한 내용은 [[!UICONTROL 자동 타겟 요약] 보고서](/help/main/c-reports/personalization-reports/auto-target-summary-report.md).<br>AT 및 AP 활동에 대한 두 개의 [!UICONTROL Personalization 인사이트] 보고서에 대한 정보: [!UICONTROL 자동화된 세그먼트] 보고서 및 [!UICONTROL 중요 특성] 보고서를 참조하십시오. 자세한 내용은 [개인화 인사이트 보고서](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)를 참조하십시오. |
-| [[!UICONTROL Automated Personalization]](/help/main/c-activities/t-automated-personalization/automated-personalization.md) (AP) | AP 활동에 대한 두 개의 [!UICONTROL Automated Personalization 요약] 보고서에 대한 정보: [!UICONTROL 활동 수준] 보고서 및 [!UICONTROL 오퍼 수준] 보고서. 자세한 내용은 [Automated Personalization 요약 보고서](/help/main/c-reports/personalization-reports/reports-ap.md).<br>AT 및 AP 활동에 대한 두 개의 [!UICONTROL Personalization 인사이트] 보고서에 대한 정보: [!UICONTROL 자동화된 세그먼트] 보고서 및 [!UICONTROL 중요 특성] 보고서를 참조하십시오. 자세한 내용은 [개인화 인사이트 보고서](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)를 참조하십시오. |
-| [[!UICONTROL 다변량 테스트]](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) (MVT) | MVT 활동에 대한 두 개 보고서인 [!UICONTROL 경험 성과] 보고서와 [!UICONTROL 위치 기여도] 보고서에 대한 정보입니다. 자세한 내용은 [경험 성과 보고서](/help/main/c-reports/multivariate-test-reports/experience-performance-report.md)(MVT) 및 [위치 기여도 보고서](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md)(MVT)를 참조하십시오. |
+| [**[!UICONTROL A/B 테스트]**](/help/main/c-activities/t-test-ab/test-ab.md) | [!DNL Target]에 사용된 상승도 및 신뢰도와 통계적 접근 방식을 이해하려면 [A/B 테스트 계획](/help/main/c-activities/t-test-ab/sample-size-determination.md)을 참조하십시오. |
+| [**[!UICONTROL 자동 할당]** 보고서 해석](/help/main/c-activities/automated-traffic-allocation/determine-winner.md) | [!DNL Target] UI에서 상승도 및 신뢰도를 포함한 중요한 지표를 검사하여 **[!UICONTROL 자동 할당]** A/B 활동의 결과를 해석합니다. |
+| [**[!UICONTROL 자동 타겟]**](/help/main/c-activities/auto-target/auto-target-to-optimize.md)(AT) | AT 활동에 대한 **[!UICONTROL 요약]** 보고서에 대한 정보입니다. 자세한 내용은 [**[!UICONTROL 자동 타겟 요약&#x200B;]**보고서](/help/main/c-reports/personalization-reports/auto-target-summary-report.md)를 참조하십시오. |
+| [**[!UICONTROL Automated Personalization]**](/help/main/c-activities/t-automated-personalization/automated-personalization.md) (AP) | AP 활동에 대한 두 개의 **[!UICONTROL Automated Personalization 요약]** 보고서에 대한 정보: **[!UICONTROL 활동 수준]** 보고서 및 **[!UICONTROL 오퍼 수준]** 보고서. 자세한 내용은 [자동화된 개인화 요약 보고서](/help/main/c-reports/personalization-reports/reports-ap.md)를 참조하십시오. |
+| [Personalization 통찰력 보고서](/help/main/c-reports/c-personalization-insights-reports/personalization-insights-reports.md)(AT 및 AP) | AT 및 AP 활동에 대한 두 개의 **[!UICONTROL Personalization 인사이트]** 보고서에 대한 정보: **[!UICONTROL 자동화된 세그먼트]** 보고서와 **[!UICONTROL 중요 특성]** 보고서. |
+| [**[!UICONTROL 다변량 테스트]**](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) (MVT) | MVT 활동에 대한 두 개 보고서인 **[!UICONTROL 경험 성과]** 보고서와 **[!UICONTROL 위치 기여도]** 보고서에 대한 정보입니다. 자세한 내용은 [경험 성과 보고서](/help/main/c-reports/multivariate-test-reports/experience-performance-report.md)(MVT) 및 [위치 기여도 보고서](/help/main/c-reports/multivariate-test-reports/location-contribution-report.md)(MVT)를 참조하십시오. |
 | [[!DNL Adobe Analytics] Adobe Target용 보고 Source](/help/main/c-integrating-target-with-mac/a4t/a4t.md)(A4T) | [!DNL Target]의 보고 소스로 [!DNL Adobe Analytics]을(를) 사용하는 방법(A4T)에 대한 정보입니다. A4T를 통해 [!DNL Target] 활동에 대한 [!DNL Analytics] 보고서에 액세스할 수 있습니다. 자세한 내용은 [Analytics for Target(A4T) 보고](/help/main/c-reports/analytics-for-target-a4t-reporting.md)를 참조하십시오. |
-| [[!DNL Target] 보고 위치 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) | 최적화 프로그램에 강력한 분석 및 시간 절약 도구를 제공하는 [Adobe Customer Journey Analytics](https://experienceleague.adobe.com/ko/docs/customer-journey-analytics){target=_blank} 및 [!DNL Target] 간의 통합에 대한 정보입니다. |
+| [[!DNL Target] 보고 위치 [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md) | 최적화 프로그램에 강력한 분석 및 시간 절약 도구를 제공하는 [Adobe Customer Journey Analytics](https://experienceleague.adobe.com/en/docs/customer-journey-analytics){target=_blank} 및 [!DNL Target] 간의 통합에 대한 정보입니다. |
 
 ## 지정된 IP 주소에서 보고 데이터 차단
 

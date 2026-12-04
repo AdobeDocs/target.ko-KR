@@ -1,6 +1,6 @@
 ---
 keywords: faq;자주 묻는 질문;analytics for target;a4T;보고서;보고서;보고서 보기;보고;계산 방법론;노출 횟수;방문자 수;방문 횟수;기본 지표;활동 전환;지정되지 않음
-description: Analytics for [!DNL Target] (A4T)을(를) 사용할 때 보고서를 보는 것과 관련하여 자주 묻는 질문에 대한 답변을 찾아보십시오. A4T를 통해 [!DNL Target]개 활동에 대한 Analytics 보고를 사용할 수 있습니다.
+description: Analytics for [!DNL Target](A4T)을(를) 사용할 때 보고서를 보는 것과 관련하여 자주 묻는 질문에 대한 답변을 찾아보십시오. A4T를 통해 [!DNL Target]개 활동에 대한 Analytics 보고를 사용할 수 있습니다.
 title: 보고서 보기 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User
@@ -25,16 +25,16 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '2641'
+source-wordcount: '2627'
 ht-degree: 14%
 ---
 # 보고서 보기 - A4T FAQ {#a4t-faq-viewing-reports}
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** [!DNL Analytics]이(가) [!DNL Analysis Workspace], 계산 및 속성, 지속성, [!UICONTROL 자동 타겟] 활동을 포함하여 [!DNL Target]&#x200B;(A4T)의 보고 소스로 사용될 때 보고서를 보는 것과 관련된 FAQ에 대한 답변을 알아보세요.
+**이 페이지에서:** [!DNL Analytics]이(가) [!DNL Analysis Workspace], 계산 및 속성, 지속성, **[!UICONTROL 자동 타겟]** 활동을 포함하여 [!DNL Target]&#x200B;(A4T)의 보고 소스로 사용될 때 보고서를 보는 것과 관련된 FAQ에 대한 답변을 알아보세요.
 
 >[!ENDSHADEBOX]
 
@@ -46,7 +46,7 @@ ht-degree: 14%
 
 [!DNL Analysis Workspace]은(는) [!DNL Target]개의 활동 및 경험을 분석하는 데 사용할 수 있습니다. [Analytics for Target 패널](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/a4t-panel.html?lang=ko-KR)에는 최대 3개의 성공 지표에 대한 상승도와 신뢰도가 표시됩니다. 표 및 시각화를 사용하여 데이터를 추가로 분석할 수 있습니다.
 
-자세한 내용과 예를 보려면 [!UICONTROL Adobe Experience League]에서 제공하는 [Analytics &amp; Target: 분석 모범 사례 자습서](https://express.adobe.com/page/Lo3Spm4oBOvwF/)를 여십시오.
+자세한 내용과 예를 보려면 **[!UICONTROL Adobe Experience League]**&#x200B;에서 제공하는 [Analytics &amp; Target: 분석 모범 사례 자습서](https://express.adobe.com/page/Lo3Spm4oBOvwF/)를 여십시오.
 
 +++
 
@@ -78,7 +78,7 @@ ht-degree: 14%
 
 1. [!DNL Target] UI에서 **[!UICONTROL Analytics에서 보기]**&#x200B;를 클릭합니다.
 
-1. **[!UICONTROL 활동 노출 수]** 열을 [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=ko){target=_blank} 보고서에 추가합니다.
+1. **[!UICONTROL 활동 노출 수]** 열을 [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank} 보고서에 추가합니다.
 
 1. **[!UICONTROL 활동 노출 수]** 열에서 **[!UICONTROL 톱니바퀴]** 아이콘을 클릭합니다.
 
@@ -105,7 +105,7 @@ A4T 보고에는 지표를 표준화하는 몇 가지 옵션이 있습니다. �
 * 사용자가 활동 자격을 확보하고 [!DNL Target]에서 콘텐츠가 반환될 때 이전 지표가 트리거됩니다. 이는 사용자가 반드시 오퍼를 보았다는 것을 의미하지는 않습니다. 활동 경험이 스크롤해야 볼 수 있는 부분에 있고 사용자가 페이지를 아래로 스크롤하지 않는 경우 [!DNL Target]에서 오퍼를 제공했지만 사용자는 볼 수 없습니다.
 * 동일한 활동의 동일한 페이지에 여러 개의 mbox 호출이 있는 경우가 아니라면 **[!UICONTROL 활동 노출 수]**([!DNL Target]&#x200B;(으)로 측정) 및 **[!UICONTROL 인스턴스 수]**([!DNL Analytics]&#x200B;(으)로 측정)는 동일합니다. 이로 인해 여러 활동 노출 수가 계산되지만, 인스턴스의 경우 단일 인스턴스만 계산됩니다.
 
-자세한 내용은 *Adobe Target 자습서*&#x200B;에서 [자동 타겟 활동을 위해 Analysis Workspace에서 A4T 보고서를 설정하는 방법](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=ko-KR)을 참조하십시오.
+자세한 내용은 [자동 타겟 활동을 위해 Analysis Workspace에서 A4T 보고서를 설정하는 방법](https://experienceleague.adobe.com/docs/target-learn/tutorials/integrations/set-up-a4t-reports-in-analysis-workspace-for-auto-target-activities.html?lang=ko-KR)을 참조하십시오.
 
 +++
 
@@ -113,7 +113,7 @@ A4T 보고에는 지표를 표준화하는 몇 가지 옵션이 있습니다. �
 
 [!DNL Reports & Analytics]은(는) &quot;활동 노출 수&quot; 및 &quot;활동 전환&quot;에 동일한 터치 속성 모델을 적용하지만 [!DNL Analysis Workspace]은(는) [!DNL Target] 차원의 지속성으로 인해 부풀려진 것처럼 보일 수 있는 원시 지표를 표시합니다.
 
-[!DNL Analysis Workspace]에서 정확한 **[!UICONTROL 활동 노출 수]** 및 **[!UICONTROL 활동 전환]** 지표를 평가하려면 두 지표 모두에 **[!UICONTROL Same Touch]** 속성 모델이 적용되어 있는지 확인하십시오. 열 설정 톱니바퀴를 클릭하고 **[!UICONTROL 기본값이 아닌 속성 모델]**&#x200B;을 활성화한 다음 **[!UICONTROL 동일한 터치]**&#x200B;를 선택하여 모델을 적용할 수 있습니다. 속성에 대한 자세한 내용은 *Analytics 도구 안내서*&#x200B;의 [Attribution IQ 개요](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=ko)를 참조하십시오.
+[!DNL Analysis Workspace]에서 정확한 **[!UICONTROL 활동 노출 수]** 및 **[!UICONTROL 활동 전환]** 지표를 평가하려면 두 지표 모두에 **[!UICONTROL Same Touch]** 속성 모델이 적용되어 있는지 확인하십시오. 열 설정 톱니바퀴를 클릭하고 **[!UICONTROL 기본값이 아닌 속성 모델]**&#x200B;을 활성화한 다음 **[!UICONTROL 동일한 터치]**&#x200B;를 선택하여 모델을 적용할 수 있습니다. 속성에 대한 자세한 내용은 [Attribution IQ 개요](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html)를 참조하십시오.
 
 +++
 
@@ -200,7 +200,7 @@ A4T 보고에는 지표를 표준화하는 몇 가지 옵션이 있습니다. �
 
 두 경험 모두 전환 전에 표시되었으므로 둘 다 주문에 대한 &quot;크레딧&quot;을 받습니다. 다만 시스템 내에서 한 차례 발주가 이뤄졌을 뿐 총계는 이를 반영한다. [!DNL Target] 보고의 경우 [!DNL Target] 활동은 다른 활동과 비교하여 어느 활동이 더 성공적인지 확인하지 않으므로 사용자가 본 모든 활동이 크레딧을 받은 것은 문제가 되지 않습니다. 단일 활동 내에 있는 두 항목의 결과를 비교합니다. 사용자가 동일한 활동에서 다른 경험을 볼 수 없으므로 주문 크레딧의 교차 오염은 우려되지 않습니다.
 
-자세한 내용은 *Analytics 관리 안내서*&#x200B;의 [전환 변수(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=ko)을 참조하십시오.
+자세한 내용은 [전환 변수(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html)을 참조하십시오.
 
 +++
 
@@ -244,7 +244,7 @@ A4T 보고에는 지표를 표준화하는 몇 가지 옵션이 있습니다. �
 
 * 일반적으로 보고 기간은 활동의 시작 날짜부터 시작하는 것이 좋습니다.
 * 보고서 창 외부에서 변환이 발생하면 해당 변환이 [!DNL Analytics]에 표시되지 않습니다.
-* [!UICONTROL 자동 타겟] 활동에 대한 트래픽의 &quot;타깃팅된&quot; 부분에 있으면 방문자가 한 세션에서 다음 세션으로 다른 경험을 볼 수 있습니다. 예를 들어, 방문자의 프로필 또는 컨텍스트가 변경되었을 수 있으며 [!DNL Target]의 머신 러닝 알고리즘에서는 방문자가 새 경험에서 전환할 가능성이 높다고 결정합니다. 방문자가 경험에서 경험으로 이동할 때 표시되는 각 경험에 대해 방문 횟수가 증가합니다. 이것은 경험이 방문 간에 방문자에게 고정된 일반 A/B 테스트 활동과 다릅니다.
+* **[!UICONTROL 자동 타겟]** 활동에 대한 트래픽의 &quot;타깃팅된&quot; 부분에 있으면 방문자가 한 세션에서 다음 세션으로 다른 경험을 볼 수 있습니다. 예를 들어, 방문자의 프로필 또는 컨텍스트가 변경되었을 수 있으며 [!DNL Target]의 머신 러닝 알고리즘에서는 방문자가 새 경험에서 전환할 가능성이 높다고 결정합니다. 방문자가 경험에서 경험으로 이동할 때 표시되는 각 경험에 대해 방문 횟수가 증가합니다. 이것은 경험이 방문 간에 방문자에게 고정된 일반 A/B 테스트 활동과 다릅니다.
 * 방문자가 방문 간에 여러 경험을 보는 경우 전환은 항상 방문자가 본 마지막 경험으로 귀속됩니다. 언급된 바와 같이, 방문 카운트는 방문자가 본 각 경험에 대해 증가합니다. 이렇게 하면 [!DNL Adobe Analytics] 보고서에서 **[!UICONTROL Targeted]** 차원에서 경험을 볼 때 경험당 전환율을 인위적으로 낮출 수 있습니다.
 
 +++

@@ -2,7 +2,7 @@
 keywords: 자동 타겟;타깃팅;트래픽 할당;자주 묻는 질문;faq;문제 해결;문제해결
 description: '[!UICONTROL 자동 타겟] 활동이 고객 프로필 및 유사한 방문자의 행동을 기반으로 각 방문자에게 가장 적합한 경험을 제공하는 방법에 대해 알아봅니다.'
 title: '[!UICONTROL 자동 타겟] 활동이란?'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Auto-Target
 role: User
 level: Intermediate
@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -104,7 +104,7 @@ A/B 활동 흐름 내의 이 선택 사항을 사용하면 머신 러닝을 사�
 | 주제 | 세부 사항 |
 |--- |--- |
 | [Random Forest 알고리즘](/help/main/c-activities/t-automated-personalization/algo-random-forest.md) | **[!UICONTROL 자동 타겟]** 및 **[!UICONTROL Automated Personalization]**&#x200B;에서 모두 사용되는 [!DNL Target]의 기본 개인화 알고리즘은 Random Forest입니다. Random Forest와 같은 앙상블 방법은 구성 학습 알고리즘 중 어느 것으로부터도 얻을 수 있는 것보다 더 나은 예측 성능을 얻기 위해 다중 학습 알고리즘을 사용한다. **[!UICONTROL Automated Personalization]** 및 **[!UICONTROL 자동 타겟]** 활동의 Random Forest 알고리즘은 교육 시간에 다수의 의사 결정 트리를 구성하여 작동하는 분류 또는 회귀 방법입니다. |
-| [Personalization 알고리즘을 위한 데이터 업로드 [!DNL Target] 2&rbrace;](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md) | **[!UICONTROL 자동 타겟]** 및 **[!UICONTROL Automated Personalization]** 모델에 대한 데이터를 입력하는 방법에는 여러 가지가 있습니다. |
+| [Personalization 알고리즘을 위한 데이터 업로드 [!DNL Target] 2}](/help/main/c-activities/t-automated-personalization/uploading-data-for-the-target-personalization-algorithms.md) | **[!UICONTROL 자동 타겟]** 및 **[!UICONTROL Automated Personalization]** 모델에 대한 데이터를 입력하는 방법에는 여러 가지가 있습니다. |
 | [데이터 수집 대상 [!DNL Target] Personalization 알고리즘](/help/main/c-activities/t-automated-personalization/ap-data.md) | [!DNL Target]의 개인화 알고리즘이 자동으로 다양한 데이터를 수집합니다. |
 
 ## 트래픽 할당 결정 {#section_AB3656F71D2D4C67A55A24B38092958F}
@@ -148,7 +148,7 @@ A/B 활동 흐름 내의 이 선택 사항을 사용하면 머신 러닝을 사�
 
 전체 경험을 정의하거나 **[!UICONTROL 시각적 경험 작성기]**(VEC) 기능의 전체 세트를 사용하거나 페이지의 구조를 변경하려면 **[!UICONTROL Automated Personalization]** 대신 **[!UICONTROL 자동 타겟]**&#x200B;을(를) 고려해 보십시오.
 
-| | [!UICONTROL 자동 타깃팅] | [!UICONTROL 자동화된 개인화] |
+| | **[!UICONTROL 자동 타깃팅]** | **[!UICONTROL 자동화된 개인화]** |
 |---|---|---|
 | **경험 정의** | 여러 변경 사항을 포함할 수 있는 전체 경험을 정의합니다. | 개별 오퍼가 자동으로 결합되어 경험을 형성합니다. |
 | **[!UICONTROL 시각적 경험 작성기] 기능** | **[!UICONTROL 자동 타겟]**&#x200B;은(는) A/B 활동 워크플로우에 포함되어 있으므로 보다 발전되고 완전한 VEC의 이점을 얻을 수 있습니다. [QA 링크](/help/main/c-activities/c-activity-qa/activity-qa.md)를 사용할 수도 있습니다. | 사용자 지정 코드 편집기, 여러 경험 대상 및 기타 기능은 지원되지 않습니다. |
@@ -165,7 +165,7 @@ A/B 활동 흐름 내의 이 선택 사항을 사용하면 머신 러닝을 사�
 다음 경험적 규칙은 트래픽 요구 사항을 이해하는 데 도움이 됩니다.
 
 * **[!UICONTROL 전환]이 성공 지표인 경우:** 경험당 하루 1,000회 방문 및 최소 50회 전환. 또한 활동에는 최소 7,000개의 방문과 350개의 전환이 있어야 합니다.
-* **방문당 매출이 성공 지표인 경우:** 경험당 하루 1,000회 방문 및 최소 50회 전환. 또한 활동에는 경험당 최소 1,000개의 전환이 있어야 합니다. **[!UICONTROL 방문당 매출]**&#x200B;은(는) 일반적으로 전환율보다 방문 매출의 차이가 더 높기 때문에 모델을 만드는 데 더 많은 데이터가 필요합니다.
+* **방문당 매출]이 성공 지표인 경우:** 경험당 하루 1,000회 방문 및 최소 50회 전환. [!UICONTROL 또한 활동에는 경험당 최소 1,000개의 전환이 있어야 합니다. **[!UICONTROL 방문당 매출]**&#x200B;은(는) 일반적으로 전환율보다 방문 매출의 차이가 더 높기 때문에 모델을 만드는 데 더 많은 데이터가 필요합니다.
 
 **[!UICONTROL 자동 타겟]**&#x200B;에서도 광범위한 온라인 테스트 프레임워크를 제공합니다. multi-armed bandit는 [!DNL Adobe] 데이터 과학자와 연구원이 실제 환경에서 지속적으로 개선되는 이점을 이해할 수 있도록 하는 대규모 온라인 테스트 프레임워크의 일부입니다. 앞으로 이 테스트 베드를 통해 [!DNL Adobe]이(가) 데이터를 많이 사용하는 클라이언트에 머신 러닝 플랫폼을 열어 [!DNL Target] 모델을 늘릴 수 있습니다.
 

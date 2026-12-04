@@ -31,10 +31,10 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1677'
-ht-degree: 55%
+source-wordcount: '1675'
+ht-degree: 54%
 ---
 # 콘텐츠 전달 문제 해결 {#content-trouble}
 
@@ -58,7 +58,7 @@ mboxTrace 및 mboxDebug는 캠페인 데이터 및 프로필 데이터를 외부
 
 * 최소 **[!UICONTROL 편집기]** 권한(또는 **[!UICONTROL 승인자]**)
 
-  . [!DNL Target Standard] 고객에 대한 자세한 내용은 사용자에서 [역할 및 권한 지정](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)을 *참조하십시오*. [!DNL Target Premium] 고객에 대한 자세한 내용은 [기업 권한 구성](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)을 참조하십시오.
+  [!DNL Target Standard] 고객에 대한 자세한 내용은 [역할 및 권한 지정](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)을 참조하십시오. [!DNL Target Premium] 고객에 대한 자세한 내용은 [기업 권한 구성](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md)을 참조하십시오.
 
 * 작업 영역/제품 프로필 수준에서 관리자 역할
 
@@ -197,7 +197,7 @@ DOM 요소가 Adobe Experience Manager(AEM) 개인화 타기팅 및 [!DNL Target
 
 **[!UICONTROL 활동 URL]**&#x200B;은(는) 방문자에게 활동 자격을 부여하고 활동 경험을 사용자에게 렌더링하는 페이지를 결정합니다. 활동을 만드는 동안 메시지가 표시되면 전체 URL을 입력해도 해당 사이트 페이지(특히 쿼리 문자열 매개 변수가 포함된 URL)에 콘텐츠가 항상 전달되는 것은 아닙니다.
 
-기본적으로 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)는 [시각적 경험 작성기 설정](/help/main/administrating-target/visual-experience-composer-set-up.md)에 지정된 페이지를 엽니다. 활동을 만드는 동안 다른 페이지를 지정할 수도 있습니다.
+기본적으로 **[!UICONTROL 시각적 경험 작성기]**(VEC)는 [시각적 경험 작성기 설정](/help/main/administrating-target/visual-experience-composer-set-up.md)에 지정된 페이지를 엽니다. 활동을 만드는 동안 다른 페이지를 지정할 수도 있습니다.
 
 VEC가 열린 후에 다른 페이지를 표시하려면 **[!UICONTROL 구성 톱니바퀴 아이콘]**&#x200B;을 클릭하고 **[!UICONTROL 페이지 배달]**&#x200B;을 선택한 다음 **[!UICONTROL 활동 URL]** 필드에 원하는 URL을 지정하십시오.
 
@@ -260,14 +260,14 @@ adobe.target.trackEvent({
 
 ### 확장 ![튜토리얼 배지](/help/main/assets/tutorial.png) 추가
 
->[!VIDEO](https://video.tv.adobe.com/v/33241?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/23114t2/)
 
 ### 기본 Adobe 타겟 디버깅 ![튜토리얼 배지](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33299?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/23115t2/)
 
 ### Mbox 추적 ![튜토리얼 배지](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33304?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/23113t2/)
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-troubleshooting-activities-content-trouble.md}}

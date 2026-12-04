@@ -19,7 +19,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '266'
 ht-degree: 0%
@@ -28,11 +28,11 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** [!DNL Adobe Target]의 [!UICONTROL 이미지 오퍼] 라이브러리에 이미지를 업로드하여 활동에서 이미지 오퍼로 사용하는 방법과 더 이상 필요하지 않은 이미지 오퍼 또는 폴더를 삭제하는 방법에 대해 알아봅니다.
+**이 페이지에서:** [!DNL Adobe Target]의 **[!UICONTROL 이미지 오퍼]** 라이브러리에 이미지를 업로드하여 활동에서 이미지 오퍼로 사용하는 방법과 더 이상 필요하지 않은 이미지 오퍼 또는 폴더를 삭제하는 방법에 대해 알아봅니다.
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL 이미지 오퍼] 라이브러리에 업로드된 이미지는 활동이 사용할 수 있는 이미지 오퍼가 됩니다. 활동에 더 이상 필요하지 않은 이미지 오퍼는 삭제할 수 있습니다.
+**[!UICONTROL 이미지 오퍼]** 라이브러리에 업로드된 이미지는 활동이 사용할 수 있는 이미지 오퍼가 됩니다. 활동에 더 이상 필요하지 않은 이미지 오퍼는 삭제할 수 있습니다.
 
 ## 목록에 이미지 오퍼 추가
 
@@ -47,11 +47,11 @@ ht-degree: 0%
 
 삭제하면 라이브러리에서 이미지 오퍼 또는 폴더가 제거됩니다. 이미지 오퍼 또는 폴더를 삭제하려면
 
-1. (조건부) [!UICONTROL 카드 보기]와 [!UICONTROL 목록 보기] 사이를 전환하려면 콘텐츠 라이브러리의 오른쪽 위 모서리에 있는 [!UICONTROL 카드 보기] 아이콘(![카드 보기 아이콘](/help/main/assets/icons/ViewCard.svg)) 또는 [!UICONTROL 목록 보기] 아이콘(![목록 보기 아이콘](/help/main/assets/icons/ViewList.svg))을 클릭하십시오.
+1. (조건부) **[!UICONTROL 카드 보기]**&#x200B;와 **[!UICONTROL 목록 보기]** 사이를 전환하려면 콘텐츠 라이브러리의 오른쪽 위 모서리에 있는 **[!UICONTROL 카드 보기]** 아이콘(![카드 보기 아이콘](/help/main/assets/icons/ViewCard.svg)) 또는 **[!UICONTROL 목록 보기]** 아이콘(![목록 보기 아이콘](/help/main/assets/icons/ViewList.svg))을 클릭하십시오.
 1. 이미지 오퍼 또는 폴더 선택:
 
-   * [!UICONTROL 카드 보기]에서 이미지 오퍼 또는 폴더를 마우스로 가리킨 다음 **[!UICONTROL 선택]** 아이콘(![선택 아이콘](/help/main/assets/icons/CheckmarkCircleOutline.svg) )을 클릭합니다.
-   * [!UICONTROL 목록 보기]에서 목록의 왼쪽에 있는 축소판을 클릭합니다.
+   * **[!UICONTROL 카드 보기]**&#x200B;에서 이미지 오퍼 또는 폴더를 마우스로 가리킨 다음 **[!UICONTROL 선택]** 아이콘(![선택 아이콘](/help/main/assets/icons/CheckmarkCircleOutline.svg) )을 클릭합니다.
+   * **[!UICONTROL 목록 보기]**&#x200B;에서 목록의 왼쪽에 있는 축소판을 클릭합니다.
 
 1. **[!UICONTROL 삭제]** 아이콘( ![삭제 아이콘](/help/main/assets/icons/DeleteOutline.svg))을 클릭합니다.
 

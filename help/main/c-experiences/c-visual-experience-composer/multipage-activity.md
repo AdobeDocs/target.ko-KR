@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c18d9e03-ac7d-4811-9c92-3e92ddc70ade
     internal-label: Mobile experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '374'
 ht-degree: 13%
@@ -59,6 +59,6 @@ ht-degree: 13%
 
    **[!UICONTROL 페이지 추가]**( ![아이콘 추가](/help/main/assets/icons/Add.svg) )를 클릭하여 페이지를 추가하고 페이지 이름과 URL을 지정한 다음 **[!UICONTROL 저장]**&#x200B;을 클릭합니다.
 
-1. [!UICONTROL 시각적 경험 작성기]를 사용하여 오퍼가 각 페이지에서 표시되는 방식을 디자인할 수 있습니다.
+1. **[!UICONTROL 시각적 경험 작성기]**&#x200B;를 사용하여 오퍼가 각 페이지에서 표시되는 방식을 디자인할 수 있습니다.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-multipage-activity.md}}

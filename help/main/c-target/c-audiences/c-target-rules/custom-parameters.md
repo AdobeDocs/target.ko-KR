@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 39%
@@ -25,7 +25,7 @@ ht-degree: 39%
 
 사용자 지정 매개 변수는 [!DNL Adobe Target]의 mbox 매개 변수입니다. mbox 매개 변수를 mbox에 전달하거나 `targetPageParams` 함수를 사용하는 경우 해당 매개 변수가 여기에 표시되어 대상에 사용됩니다.
 
-자세한 내용은 [글로벌 mbox에 매개 변수 전달](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ko){target=_blank}을 참조하세요.
+자세한 내용은 [글로벌 mbox에 매개 변수 전달](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}을 참조하세요.
 
 mbox 매개 변수를 기반으로 하여 사용자 지정 대상자를 작성할 때 `mboxParameter`에 대해 묻는 메시지가 `mboxName`에 더 이상 표시되지 않습니다. 이제 mbox 이름은 선택 사항입니다. 따라서 여러 mbox의 매개 변수를 사용하거나 가장자리에 아직 기록되지 않은 매개 변수를 참조할 수 있습니다.
 
@@ -36,13 +36,13 @@ mbox 매개 변수를 기반으로 하여 사용자 지정 대상자를 작성�
    원하는 매개 변수를 선택하려면 다음을 수행하십시오.
 
    * 대상을 만드는 동안 목록에서 매개 변수 이름을 선택하고, 원하는 매개 변수 이름의 첫 번째 문자를 입력하거나, 원하는 매개 변수 이름의 전체 이름을 입력합니다.
-   * mbox 이름은 기억하지만 매개 변수 이름은 기억하지 못하는 경우 [!UICONTROL 필터 기준] 드롭다운 목록을 사용하여 원하는 매개 변수를 전달하는 알려진 mbox를 필터링하십시오.
+   * mbox 이름은 기억하지만 매개 변수 이름은 기억하지 못하는 경우 **[!UICONTROL 필터 기준]** 드롭다운 목록을 사용하여 원하는 매개 변수를 전달하는 알려진 mbox를 필터링하십시오.
 
    어느 방법을 사용하든 mbox와 매개 변수 간에 링크가 없습니다. 대상자는 해당 매개 변수를 전달하는 모든 mbox에서 매개 변수를 기반으로 작동합니다.
 
    >[!NOTE]
    >
-   >[!UICONTROL 필터링 기준] 드롭다운 목록에서 선택한 mbox는 활동 생성 시 저장되지 않습니다. 이 옵션을 사용하면 선택한 mbox를 기반으로 매개변수를 필터링할 수 있습니다.
+   >**[!UICONTROL 필터링 기준]** 드롭다운 목록에서 선택한 mbox는 활동 생성 시 저장되지 않습니다. 이 옵션을 사용하면 선택한 mbox를 기반으로 매개변수를 필터링할 수 있습니다.
 
    기존 대상을 편집하는 경우 필터링 기준에는 작성 중에 제공된 mbox 이름이 함께 표시됩니다.
 
@@ -88,6 +88,6 @@ mbox 매개 변수를 기반으로 하여 사용자 지정 대상자를 작성�
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-custom-parameters.md}}

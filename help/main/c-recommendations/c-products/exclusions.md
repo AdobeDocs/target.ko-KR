@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '496'
+source-wordcount: '490'
 ht-degree: 6%
 ---
 # 제외 {#exclusions}
@@ -58,7 +58,7 @@ ht-degree: 6%
 
    >[!NOTE]
    >
-   >**[!UICONTROL 제외]** 목록 보기의 각 제외에 대해 보고된 &quot;항목 수&quot;는 구성된 기본 권장 사항 [호스트 그룹](/help/main/administrating-target/hosts.md)(환경)에서 해당 제외에 대한 규칙과 일치하는 제품의 수입니다. 기본 호스트 그룹을 변경하는 방법에 대한 자세한 내용은 *Adobe Target 개발자 안내서*&#x200B;의 [계획 및 구현 [!DNL Recommendations]](https://experienceleague.adobe.com/ko/docs/target-dev/developer/recommendations){target=_blank}을 참조하십시오.
+   >**[!UICONTROL 제외]** 목록 보기의 각 제외에 대해 보고된 &quot;항목 수&quot;는 구성된 기본 권장 사항 [호스트 그룹](/help/main/administrating-target/hosts.md)(환경)에서 해당 제외에 대한 규칙과 일치하는 제품의 수입니다. 기본 호스트 그룹을 변경하는 방법에 대한 자세한 내용은 [계획 및 구현 [!DNL Recommendations]](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations){target=_blank}을 참조하십시오.
 
 
 1. **[!UICONTROL 필터 표시]** 아이콘( ![필터 표시 아이콘](/help/main/assets/icons/Filter.svg) )을 클릭한 다음 **[!UICONTROL 환경]** 드롭다운 목록에서 원하는 [환경](/help/main/administrating-target/environments.md)을(를) 선택하여 해당 환경에서 제외의 내용을 미리 봅니다. 기본적으로 기본 호스트 그룹의 결과가 표시됩니다.
@@ -103,6 +103,6 @@ After creating a search using "id > contains," for example, you can then click [
 * 컬렉션 만들기
 * 제외 만들기
 
->[!VIDEO](https://video.tv.adobe.com/v/35499?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/27689)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-c-products-exclusions.md}}

@@ -21,7 +21,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1079'
 ht-degree: 40%
@@ -40,18 +40,18 @@ ht-degree: 40%
 
 1. **[!UICONTROL 선택]**&#x200B;을 클릭한 후, 다음 선택 사항 중 하나를 선택합니다.
 
-   * [!UICONTROL 국가/지역]
-   * [!UICONTROL 상태]
-   * [!UICONTROL 구/군/시]
-   * [!UICONTROL 우편 번호]
-   * [!UICONTROL 경도]
-   * [!UICONTROL 위도]
-   * [!UICONTROL DMA]
-   * [!UICONTROL 이동통신사]
+   * **[!UICONTROL 국가/지역]**
+   * **[!UICONTROL 상태]**
+   * **[!UICONTROL 구/군/시]**
+   * **[!UICONTROL 우편 번호]**
+   * **[!UICONTROL 경도]**
+   * **[!UICONTROL 위도]**
+   * **[!UICONTROL DMA]**
+   * **[!UICONTROL 이동통신사]**
 
    방문자의 지역 정보는 [!DNL Target] 위치 요청(mbox 요청)의 원래 IP 주소에서 결정됩니다. IP-to-geo 해결은 새 세션의 첫 번째 호출에 대해 수행됩니다. 이는 방문자의 IP 주소가 방문 세션 중간에 변경되는 경우 지역 정보는 여전히 첫 번째 호출의 IP 주소를 기반으로 한다는 것을 의미합니다.
 
-   [!UICONTROL 이동통신사]의 경우 [!DNL Target]은(는) IP 주소 등록 데이터(IP 주소 블록을 소유하는 사용자)를 사용하여 [모바일 국가 코드(MCC) 및 모바일 네트워크 코드(MNC)](https://www.mcc-mnc.com)를 사용하는 적절한 이동통신사를 결정합니다.
+   **[!UICONTROL 이동통신사]**&#x200B;의 경우 [!DNL Target]은(는) IP 주소 등록 데이터(IP 주소 블록을 소유하는 사용자)를 사용하여 [모바일 국가 코드(MCC) 및 모바일 네트워크 코드(MNC)](https://www.mcc-mnc.com)를 사용하는 적절한 이동통신사를 결정합니다.
 
 1. 연산자와 적절한 값을 지정합니다.
 1. (선택 사항) 대상에 대한 추가 규칙을 설정합니다.
@@ -196,6 +196,6 @@ AOL이 트래픽을 프록싱하는 방식으로 인해 [!DNL Target]은(는) �
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-geo.md}}

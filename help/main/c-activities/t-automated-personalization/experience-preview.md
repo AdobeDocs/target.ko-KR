@@ -2,7 +2,7 @@
 keywords: 경험 미리 보기;경험 URL;URL 생성;경험 URL 보기
 description: Adobe [!DNL Target] Automated Personalization 활동에 대한 경험 미리 보기 URL을 사용하여 활동이 라이브 상태가 되기 전에 사이트에서 직접 경험 콘텐츠를 보는 방법에 대해 알아봅니다.
 title: Automated Personalization 활동에서 경험 미리보기 URL을 사용하려면 어떻게 해야 합니까?
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Automated Personalization
 role: User
 level: Intermediate
@@ -16,7 +16,7 @@ feature_v2:
 subfeature_v2:
   - id: f0055dd2-93f3-4ac8-9abc-d69d4ed2d977
     internal-label: Automated personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '774'
 ht-degree: 39%
@@ -29,7 +29,7 @@ ht-degree: 39%
 
 >[!ENDSHADEBOX]
 
-미리 보기 및 QA 목적으로 활동이 라이브 상태가 되기 전에 사이트에서 직접 경험 콘텐츠를 볼 수 있도록 [!DNL Target] [!UICONTROL Automated Personalization] 활동에 대한 경험 미리 보기 URL을 생성할 수 있습니다. 경험 미리보기 URL은 타깃팅을 우회하여 특정 경험을 강제로 볼 수 있습니다.
+미리 보기 및 QA 목적으로 활동이 라이브 상태가 되기 전에 사이트에서 직접 경험 콘텐츠를 볼 수 있도록 [!DNL Target] **[!UICONTROL Automated Personalization]** 활동에 대한 경험 미리 보기 URL을 생성할 수 있습니다. 경험 미리보기 URL은 타깃팅을 우회하여 특정 경험을 강제로 볼 수 있습니다.
 
 >[!NOTE]
 >
@@ -45,8 +45,8 @@ ht-degree: 39%
 
 1. URL을 검토 및/또는 지정합니다.
 
-   * [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)를 사용하는 경우 활동에 지정한 기본 URL이 자동으로 입력되며 활동의 각 경험에 대한 링크가 생성됩니다. 원할 경우 이 URL을 변경하고 다른 URL을 추가할 수 있습니다.
-   * [!UICONTROL 양식 기반 경험 작성기]를 사용하는 경우 기본 URL이 자동으로 입력되지 않습니다. 이전에 경험 미리 보기 URL을 만들지 않은 경우 **새 URL 추가**&#x200B;를 클릭합니다. 미리 보려는 모든 URL과 각 URL의 이름을 지정해야 합니다.
+   * **[!UICONTROL 시각적 경험 작성기]**(VEC)를 사용하는 경우 활동에 지정한 기본 URL이 자동으로 입력되며 활동의 각 경험에 대한 링크가 생성됩니다. 원할 경우 이 URL을 변경하고 다른 URL을 추가할 수 있습니다.
+   * **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;를 사용하는 경우 기본 URL이 자동으로 입력되지 않습니다. 이전에 경험 미리 보기 URL을 만들지 않은 경우 **새 URL 추가**&#x200B;를 클릭합니다. 미리 보려는 모든 URL과 각 URL의 이름을 지정해야 합니다.
 
    여러 URL을 추가할 수 있습니다. 이러한 기능은 다중 페이지 테스트 또는 템플릿 테스트를 실행하며 둘 이상의 페이지에서 활동을 미리 보려는 경우에 유용합니다.
 
@@ -86,7 +86,7 @@ ht-degree: 39%
 
 * 페이지가 변경되지 않는 한 저장된 활동에 대해 미리보기가 작동합니다.
 * 경험 미리보기 URL은 활동이 활성 상태이든 비활성 상태이든 사용할 수 있습니다.
-* [!UICONTROL 초안] 상태의 경험은 미리 볼 수 없습니다.
+* **[!UICONTROL 초안]** 상태의 경험은 미리 볼 수 없습니다.
 * 보고 기능은 경험 미리보기 URL 보기의 영향을 받지 않습니다.
 
 **경험 미리 보기 URL 문제 해결**

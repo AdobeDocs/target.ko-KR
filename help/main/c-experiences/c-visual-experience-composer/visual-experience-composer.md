@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '944'
 ht-degree: 0%
@@ -29,23 +29,23 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)를 열고, 경험을 편집하고, 페이지 로드를 관리하는 방법을 알아봅니다.
+**이 페이지에서:** **[!UICONTROL 시각적 경험 작성기]**(VEC)를 열고, 경험을 편집하고, 페이지 로드를 관리하는 방법을 알아봅니다.
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]의 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)는 코드를 편집하지 않고 웹 사이트 및 모바일 웹 페이지에서 직접 개인화된 경험을 만들고 테스트하기 위한 WYSIWYG 편집기입니다.
+[!DNL Adobe Target]의 **[!UICONTROL 시각적 경험 작성기]**(VEC)는 코드를 편집하지 않고 웹 사이트 및 모바일 웹 페이지에서 직접 개인화된 경험을 만들고 테스트하기 위한 WYSIWYG 편집기입니다.
 
 [!DNL Target] 활동에 대한 경험과 오퍼는 요소를 드래그 앤 드롭하고, 콘텐츠를 교체하고, 페이지 레이아웃을 변경하여 만듭니다. 작성기는 HTML 및 JavaScript 편집 옵션도 제공합니다.
 
 ## 브라우저 요구 사항 {#browser-requirements}
 
-[!DNL Adobe Target] 인터페이스에 대해 [!DNL Safari]이(가) 지원됩니다. VEC와 [!UICONTROL 고급 경험 작성기]&#x200B;(EEC)를 제외한 모든 기능을 사용하여 [!DNL Safari]에서 양식 기반 활동을 만들 수 있습니다. VEC가 [!DNL Safari]에서 열려 있으면 경험을 편집하기 위해 [!DNL Google Chrome]&#x200B;(으)로 전환하라는 오버레이가 사용자에게 표시됩니다.
+[!DNL Adobe Target] 인터페이스에 대해 [!DNL Safari]이(가) 지원됩니다. VEC와 **[!UICONTROL 고급 경험 작성기]**(EEC)를 제외한 모든 기능을 사용하여 [!DNL Safari]에서 양식 기반 활동을 만들 수 있습니다. VEC가 [!DNL Safari]에서 열려 있으면 경험을 편집하기 위해 [!DNL Google Chrome]&#x200B;(으)로 전환하라는 오버레이가 사용자에게 표시됩니다.
 
 [!DNL Firefox]과(와) 같은 브라우저에서는 보안 사이트 내의 비보안 페이지와 같이 혼합 콘텐츠가 포함된 페이지가 VEC에 표시되지 않도록 차단할 수 있습니다. 페이지가 표시되지 않으면 브라우저 주소 표시줄에서 URL 옆에 있는 아이콘을 클릭한 다음 **[!UICONTROL 이 페이지에서 보호 사용 안 함을 클릭합니다]**. 이 문제는 사이트 방문자에게 페이지가 표시되는 방식에는 영향을 주지 않습니다.
 
 ## VEC 열기 {#open-the-vec}
 
-VEC에서 기본적으로 열리는 페이지를 설정하려면 [!DNL Target] **[!UICONTROL 관리]** > **[!UICONTROL 시각적 경험 작성기]** 탭에 기본 [!UICONTROL 시각적 경험 작성기] URL을 입력하십시오. 기본 URL이 설정되지 않은 경우 VEC가 열리고 URL을 지정할 수 있는 빈 페이지가 표시됩니다.
+VEC에서 기본적으로 열리는 페이지를 설정하려면 [!DNL Target] **[!UICONTROL 관리]** > **[!UICONTROL 시각적 경험 작성기]** 탭에 기본 **[!UICONTROL 시각적 경험 작성기]** URL을 입력하십시오. 기본 URL이 설정되지 않은 경우 VEC가 열리고 URL을 지정할 수 있는 빈 페이지가 표시됩니다.
 
 ![기본 URL, 향상된 경험 작성기 및 혼합 콘텐츠 로드 설정이 표시된, 시각적 경험 작성기 탭이 강조 표시된 관리 페이지](/help/main/c-experiences/c-visual-experience-composer/assets/vec-highlight-refresh.png)
 
@@ -105,7 +105,7 @@ VEC에서 페이지 로드를 취소하면 페이지 로드가 완료될 때까�
 * 잘못 입력한 페이지 URL 수정
 * VEC에서 페이지를 로드하기 전에 JavaScript을 활성화하거나 비활성화합니다.
 * **[!UICONTROL 페이지 게재]** 기준에 템플릿 테스트 규칙 추가
-* EEC를 통해 페이지를 로드할 때 또는 iframe 전용 모드에서 전역 [!UICONTROL 고급 경험 작성기]&#x200B;(EEC) 전환을 재정의합니다.
+* EEC를 통해 페이지를 로드할 때 또는 iframe 전용 모드에서 전역 **[!UICONTROL 고급 경험 작성기]**(EEC) 전환을 재정의합니다.
 
 페이지 로드가 취소된 후에는 페이지가 로드될 때까지 기다리지 않고 활동에서 경험 간에 전환할 수 있습니다. VEC에서 페이지를 다시 표시하려면 **[!UICONTROL 다시 로드]**&#x200B;를 클릭합니다.
 

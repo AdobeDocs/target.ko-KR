@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1365'
 ht-degree: 0%
@@ -36,7 +36,7 @@ ht-degree: 0%
 
 >[!ENDSHADEBOX]
 
-활동을 시작하기 전에 권장 사항을 미리 보면 결과를 사용할 수 있음을 확인합니다. 이는 [권장 사항 오퍼](/help/main/c-recommendations/recommendations-as-an-offer.md)를 포함하는 [!UICONTROL 권장 사항], [!UICONTROL A/B 테스트] 및 [!UICONTROL 경험 타깃팅]&#x200B;(XT) 활동에 적용됩니다. [!DNL Target Recommendations]은(는) 권장 사항을 미리 보는 여러 가지 방법을 제공합니다.
+활동을 시작하기 전에 권장 사항을 미리 보면 결과를 사용할 수 있음을 확인합니다. 이는 [권장 사항 오퍼](/help/main/c-recommendations/recommendations-as-an-offer.md)를 포함하는 **[!UICONTROL 권장 사항]**, **[!UICONTROL A/B 테스트]** 및 **[!UICONTROL 경험 타깃팅]**(XT) 활동에 적용됩니다. [!DNL Target Recommendations]은(는) 권장 사항을 미리 보는 여러 가지 방법을 제공합니다.
 
 ## 알고리즘 상태 확인 {#check-status}
 

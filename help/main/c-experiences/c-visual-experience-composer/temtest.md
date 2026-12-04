@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '569'
 ht-degree: 17%
@@ -32,7 +32,7 @@ ht-degree: 17%
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)에서 페이지 전달 규칙을 사용하여 구조가 유사한 페이지에 동일한 경험을 포함하는 방법을 알아봅니다.
+**이 페이지에서:** **[!UICONTROL 시각적 경험 작성기]**(VEC)에서 페이지 전달 규칙을 사용하여 구조가 유사한 페이지에 동일한 경험을 포함하는 방법을 알아봅니다.
 
 >[!ENDSHADEBOX]
 
@@ -57,7 +57,7 @@ ht-degree: 17%
 
 1. [활동](/help/main/c-activities/activities.md)에 설명된 대로 활동을 만들거나 편집합니다.
 
-1. [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)에서 **[!UICONTROL 구성]** 아이콘(![구성 아이콘](/help/main/assets/icons/Setting.svg))을 클릭한 다음 **[!UICONTROL 페이지 전달]**&#x200B;을 선택합니다.
+1. **[!UICONTROL 시각적 경험 작성기]**(VEC)에서 **[!UICONTROL 구성]** 아이콘(![구성 아이콘](/help/main/assets/icons/Setting.svg))을 클릭한 다음 **[!UICONTROL 페이지 전달]**&#x200B;을 선택합니다.
 
    ![활동](assets/vec_edit_1.png)
 
@@ -99,7 +99,7 @@ ht-degree: 17%
 
 1. [활동](/help/main/c-activities/activities.md)에 설명된 대로 활동을 만들거나 편집합니다.
 
-1. 경험이 표시되는 도메인을 지정하려면 [!UICONTROL 시각적 경험 작성기]에서 **[!UICONTROL 구성]** 아이콘(![구성 아이콘](/help/main/assets/icons/Setting.svg))을 클릭한 다음 **[!UICONTROL 페이지 전달]**&#x200B;을 선택합니다.
+1. 경험이 표시되는 도메인을 지정하려면 **[!UICONTROL 시각적 경험 작성기]**&#x200B;에서 **[!UICONTROL 구성]** 아이콘(![구성 아이콘](/help/main/assets/icons/Setting.svg))을 클릭한 다음 **[!UICONTROL 페이지 전달]**&#x200B;을 선택합니다.
 
 1. **[!UICONTROL 규칙 추가]** > **[!UICONTROL 도메인]**&#x200B;을 클릭합니다.
 

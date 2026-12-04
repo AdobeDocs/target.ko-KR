@@ -1,8 +1,8 @@
 ---
 keywords: Automated Personalization;ap;문제 해결;문제 해결;모델;상승도
-description: 제안된 해결 방법과 함께 Adobe Target에서 [!UICONTROL Automated Personalization] (AP) 활동을 사용하는 동안 발생할 수 있는 잠재적인 어려움에 대해 알아봅니다.
+description: 제안된 해결 방법과 함께 Adobe Target에서 [!UICONTROL Automated Personalization](AP) 활동을 사용하는 동안 발생할 수 있는 잠재적인 어려움에 대해 알아봅니다.
 title: '[!UICONTROL Automated Personalization] 활동 문제를 해결하려면 어떻게 합니까?'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Automated Personalization
 role: User
 level: Intermediate, Experienced
@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 7%
@@ -39,7 +39,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-활동이 항상 예상대로 수행되지 않습니다. 다음 목록을 사용하여 [!UICONTROL Automated Personalization]&#x200B;(AP) 활동에서 일반적인 문제의 원인을 식별하고 제안된 해결 방법을 적용하십시오.
+활동이 항상 예상대로 수행되지 않습니다. 다음 목록을 사용하여 **[!UICONTROL Automated Personalization]**(AP) 활동에서 일반적인 문제의 원인을 식별하고 제안된 해결 방법을 적용하십시오.
 
 ## 모델 및 상승도 {#models-and-lift}
 

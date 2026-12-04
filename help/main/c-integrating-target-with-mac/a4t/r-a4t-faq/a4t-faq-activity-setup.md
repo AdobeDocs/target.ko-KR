@@ -1,6 +1,6 @@
 ---
 keywords: faq;자주 묻는 질문;analytics for target;a4T;활동 설정
-description: Analytics for [!DNL Target] (A4T)을(를) 사용할 때 활동 설정에 대한 질문에 대한 답변을 찾아보십시오. A4T를 통해 [!DNL Target]개 활동에 대한 Analytics 보고를 사용할 수 있습니다.
+description: Analytics for [!DNL Target](A4T)을(를) 사용할 때 활동 설정에 대한 질문에 대한 답변을 찾아보십시오. A4T를 통해 [!DNL Target]개 활동에 대한 Analytics 보고를 사용할 수 있습니다.
 title: 활동 설정 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: User, Admin
@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '641'
 ht-degree: 9%
@@ -47,7 +47,7 @@ ht-degree: 9%
 
 A4T 보고를 사용하는 별도의 [작업 영역](/help/main/administrating-target/c-user-management/property-channel/property-channel.md)의 두 활동에 동일한 활동 이름을 사용하지 마십시오.
 
-[!DNL Target]이(가) 보고 소스인 경우 지원되지만, [!UICONTROL Analytics for Target]이(가) 보고 소스인 경우 두 활동에 동일한 활동 이름을 사용할 수 없습니다.
+[!DNL Target]이(가) 보고 소스인 경우 지원되지만, **[!UICONTROL Analytics for Target]**&#x200B;이(가) 보고 소스인 경우 두 활동에 동일한 활동 이름을 사용할 수 없습니다.
 
 +++
 
@@ -102,7 +102,7 @@ A4T 보고를 사용하는 별도의 [작업 영역](/help/main/administrating-t
 
 +++ 자동 할당 활동의 최적화 목표로 세그먼트가 있는 이항 Analytics 지표
 
-세그먼트가 적용된 [!DNL Analytics] 지표는 [!UICONTROL 자동 할당] 활동에서 최적화 목표로 사용할 수 없습니다. 해결 방법으로, 동일한 목표를 달성하는 사용자 지정 이벤트를 정의하고 최적화 목표 지표로 사용합니다.
+세그먼트가 적용된 [!DNL Analytics] 지표는 **[!UICONTROL 자동 할당]** 활동에서 최적화 목표로 사용할 수 없습니다. 해결 방법으로, 동일한 목표를 달성하는 사용자 지정 이벤트를 정의하고 최적화 목표 지표로 사용합니다.
 
 +++
 

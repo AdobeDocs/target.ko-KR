@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 비즈니스 실무자 안내서
 breadcrumb-title: Target 안내서
 user-guide-description: 웹 사이트, 앱, 소셜 채널에서 고객 경험을 개인화하여 수익을 증대시키는 방법에 대해 알아봅니다.
 feature-set: Target
-source-git-commit: 1379069678c1705b3268c68de6c1999878eebd78
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
-source-wordcount: '1334'
-ht-degree: 71%
+source-wordcount: '1324'
+ht-degree: 70%
 ---
 
 # Adobe Target 비즈니스 실무자 안내서 {#using}
@@ -25,27 +25,29 @@ ht-degree: 71%
     + [2024](r-release-notes/release-notes-for-previous-releases-2024.md)
 + 소개 {#introduction}
   + [Target 소개](c-intro/intro.md)
-  + [Adobe Experience Cloud에서 Target에 액세스](c-intro/target-access-from-mac.md)
-  + [Target 주요 개념](c-intro/target-key-concepts.md)
-  + [Target UI 이해](/help/main/c-intro/understand-the-target-ui.md)
-  + [Target UI 업데이트 FAQ](/help/main/c-intro/updated-ui-faq.md)
-  + [Adobe Target을 위한 동료 기술](c-intro/coworker-skills.md)
-  + Adobe Target 시작 키트 {#welcome}
-    + [Target 시작 키트 시작](/help/main/c-intro/target-welcome-kit.md)
-    + [1장: 소개](/help/main/c-intro/target-welcome-kit-1.md)
-    + [2장: Target 개요](/help/main/c-intro/target-welcome-kit-2.md)
-    + [3장: 테스트 및 개인화 아이디어 개발](/help/main/c-intro/target-welcome-kit-3.md)
-    + [4장: Target 사용을 위한 팁](/help/main/c-intro/target-welcome-kit-4.md)
-    + [5장: 테스트 및 개인화 활동에 대한 영감](/help/main/c-intro/target-welcome-kit-5.md)
-    + [6장: 쉽게 피할 수 있는 위험](/help/main/c-intro/target-welcome-kit-6.md)
-    + [7장: 첫 번째 Target 활동 만들기 및 실행](/help/main/c-intro/target-welcome-kit-7.md)
-    + [8장: 활동 결과 전달](/help/main/c-intro/target-welcome-kit-8.md)
-    + [9장: 다음 단계 및 리소스](/help/main/c-intro/target-welcome-kit-9.md)
-  + [용어 설명](c-intro/glossary.md)
-  + [Target 작동 방식](c-intro/how-target-works.md)
-  + [교육 및 인증](c-intro/training-and-certification.md)
-  + [Target Standard 및 Premium 교육 비디오](c-intro/target-standard-premium-training-videos.md)
-  + [Target 최적화 및 개인화 FAQ](c-intro/cmp-target-standard-cheatsheet.md)
+  + Target 이해 {#understand}
+    + [Target 주요 개념](c-intro/target-key-concepts.md)
+    + [Target 작동 방식](c-intro/how-target-works.md)
+    + [Target UI 이해](/help/main/c-intro/understand-the-target-ui.md)
+    + {hide-from-toc}[Target UI 업데이트 FAQ](/help/main/c-intro/updated-ui-faq.md)
+    + [용어 설명](c-intro/glossary.md)
+  + 시작하기 {#get-started}
+    + [Adobe Experience Cloud에서 Target에 액세스](c-intro/target-access-from-mac.md)
+    + [Adobe Target을 위한 동료 기술](c-intro/coworker-skills.md)
+    + Adobe Target 시작 키트 {#welcome}
+      + [Target 시작 키트 시작](/help/main/c-intro/target-welcome-kit.md)
+      + [1장: 소개](/help/main/c-intro/target-welcome-kit-1.md)
+      + [2장: Target 개요](/help/main/c-intro/target-welcome-kit-2.md)
+      + [3장: 테스트 및 개인화 아이디어 개발](/help/main/c-intro/target-welcome-kit-3.md)
+      + [4장: Target 사용을 위한 팁](/help/main/c-intro/target-welcome-kit-4.md)
+      + [5장: 테스트 및 개인화 활동에 대한 영감](/help/main/c-intro/target-welcome-kit-5.md)
+      + [6장: 피할 수 있는 위험](/help/main/c-intro/target-welcome-kit-6.md)
+      + [7장: 첫 번째 Target 활동 만들기 및 실행](/help/main/c-intro/target-welcome-kit-7.md)
+      + [8장: 활동 결과 전달](/help/main/c-intro/target-welcome-kit-8.md)
+      + [9장: 다음 단계 및 리소스](/help/main/c-intro/target-welcome-kit-9.md)
+  + 학습 및 도움말 보기 {#learn}
+    + [교육 및 인증](c-intro/training-and-certification.md)
+    + [Target 최적화 및 개인화 FAQ](c-intro/cmp-target-standard-cheatsheet.md)
 + Target 관리 {#administer}
   + [Target 관리 시작](administrating-target/administrating-target.md)
   + [관리자의 첫 단계](administrating-target/start-target.md)
@@ -56,19 +58,15 @@ ht-degree: 71%
   + [Scene7 구성](administrating-target/scene7-settings.md)
   + [구현](/help/main/administrating-target/implementation.md)
   + [콘텐츠 사전 숨김](administrating-target/content-pre-hiding.md)
+  + Enterprise 사용자 권한 {#enterprise}
+    + [Enterprise 사용자 권한](administrating-target/c-user-management/property-channel/property-channel.md)
+    + [Enterprise 권한 구성](administrating-target/c-user-management/property-channel/properties-overview.md)
+    + [작업 영역에 Adobe I/O 통합 액세스 권한을 부여하고 역할 할당](administrating-target/c-user-management/property-channel/configure-adobe-io-integration.md)
   + [호스트](administrating-target/hosts.md)
   + [환경](/help/main/administrating-target/environments.md)
   + [허용 목록에추가된 URL](administrating-target/allowlisted-urls.md)
   + [응답 토큰](administrating-target/response-tokens.md)
-  + 사용자 관리 {#manage-users}
-    + [사용자 관리](administrating-target/c-user-management/user-management.md)
-    + 사용자 {#users}
-      + [사용자 시작](administrating-target/c-user-management/c-user-management/user-management.md)
-      + [사용자 관리 문제 해결](administrating-target/c-user-management/c-user-management/troubleshooting-user-management.md)
-    + Enterprise 사용자 권한 {#enterprise}
-      + [Enterprise 사용자 권한](administrating-target/c-user-management/property-channel/property-channel.md)
-      + [Enterprise 권한 구성](administrating-target/c-user-management/property-channel/properties-overview.md)
-      + [작업 영역에 Adobe I/O 통합 액세스 권한을 부여하고 역할 할당](administrating-target/c-user-management/property-channel/configure-adobe-io-integration.md)
+  + [사용자 관리](administrating-target/c-user-management/c-user-management/user-management.md)
   + [추천](/help/main/administrating-target/recommendations-settings.md)
 + Target 구현 {#implement-target}
   + [Target 구현 시작](c-implementing-target/implementing-target.md)

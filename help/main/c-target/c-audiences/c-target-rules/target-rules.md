@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '388'
 ht-degree: 49%
@@ -31,15 +31,15 @@ ht-degree: 49%
 
 규칙을 만든 후 **[!UICONTROL 완료]**&#x200B;를 클릭하십시오. 타깃팅 중인 수준에 대한 타깃팅 링크 옆에 규칙의 요약이 표시됩니다.
 
-조건을 추가하거나 다른 카테고리에 추가 규칙을 만들어 규칙을 더욱 구체화할 수 있습니다. 예를 들어 Google에서 사이트에 액세스하는 San Francisco의 Firefox 사용자만 타겟팅할 수 있습니다. [!UICONTROL Geo] 범주를 설정하여 San Francisco의 사용자를 타겟팅하고, [!UICONTROL Browser] 범주를 설정하여 Firefox를 사용하는 사용자를 타겟팅하고, [!UICONTROL 트래픽 소스] 범주를 설정하여 [!UICONTROL From Google]의 사용자를 타겟팅하십시오. 여러 카테고리에 걸쳐 만들어진 규칙은 AND 연산자와 결합됩니다.
+조건을 추가하거나 다른 카테고리에 추가 규칙을 만들어 규칙을 더욱 구체화할 수 있습니다. 예를 들어 Google에서 사이트에 액세스하는 San Francisco의 Firefox 사용자만 타겟팅할 수 있습니다. **[!UICONTROL Geo]** 범주를 설정하여 San Francisco의 사용자를 타겟팅하고, **[!UICONTROL Browser]** 범주를 설정하여 Firefox를 사용하는 사용자를 타겟팅하고, **[!UICONTROL 트래픽 소스]** 범주를 설정하여 **[!UICONTROL From Google]**&#x200B;의 사용자를 타겟팅하십시오. 여러 카테고리에 걸쳐 만들어진 규칙은 AND 연산자와 결합됩니다.
 
 범주의 OR 작업을 포함하는 복잡한 타겟팅 규칙을 만들려면 표현식 타겟을 만듭니다.
 
 사용자 지정 프로필 매개 변수와 `user.` 매개 변수를 타깃팅할 수도 있습니다. 대상을 추가할 때 **[!UICONTROL 방문자 프로필]**&#x200B;을(를) 끌어다 놓은 다음 활동을 타깃팅하는 데 사용할 매개 변수를 선택하십시오. 원하는 매개 변수가 표시되지 않으면 mbox에서 매개 변수를 실행하지 않은 것입니다.
 
-검색 상자를 사용하여 [!UICONTROL 대상] 목록을 검색하십시오. 대상 이름의 일부를 검색하거나 특정 문자열을 따옴표로 묶을 수 있습니다.
+검색 상자를 사용하여 **[!UICONTROL 대상]** 목록을 검색하십시오. 대상 이름의 일부를 검색하거나 특정 문자열을 따옴표로 묶을 수 있습니다.
 
-대상 이름이나 마지막으로 수정한 날짜별로 [!UICONTROL 대상] 목록을 정렬할 수 있습니다. 이름이나 날짜별로 정렬하려면 열 헤더를 클릭한 다음, 대상자를 오름차순이나 내림차순으로 표시하도록 선택하십시오.
+대상 이름이나 마지막으로 수정한 날짜별로 **[!UICONTROL 대상]** 목록을 정렬할 수 있습니다. 이름이나 날짜별로 정렬하려면 열 헤더를 클릭한 다음, 대상자를 오름차순이나 내림차순으로 표시하도록 선택하십시오.
 
 ## 교육 비디오: 대상자 ![튜토리얼 배지](/help/main/assets/tutorial.png) 만들기
 
@@ -48,6 +48,6 @@ ht-degree: 49%
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-target-rules.md}}

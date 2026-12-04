@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '881'
 ht-degree: 57%
@@ -152,6 +152,6 @@ ht-degree: 57%
 
 ### 활동에서 카테고리 친화성 대상 사용 {#section_91526B942D1B4AEBB8FCDF4EBFF931CF}
 
-모든 활동에서 카테고리 친화성 대상을 사용할 수 있습니다. 안내가 있는 3단계 워크플로우 동안 [!UICONTROL Target] 단계에서 원하는 대상을 선택합니다.
+모든 활동에서 카테고리 친화성 대상을 사용할 수 있습니다. 안내가 있는 3단계 워크플로우 동안 **[!UICONTROL Target]** 단계에서 원하는 대상을 선택합니다.
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-visitor-profile-category-affinity.md}}

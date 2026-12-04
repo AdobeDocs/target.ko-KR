@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '478'
 ht-degree: 4%
@@ -29,7 +29,7 @@ ht-degree: 4%
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** 요소 선택기가 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)에서 작동하는 방법, 사용되는 선택기를 선택하는 방법, [!DNL Target]에서 요소에 대한 선택기를 생성하는 방법에 대해 알아봅니다.
+**이 페이지에서:** 요소 선택기가 **[!UICONTROL 시각적 경험 작성기]**(VEC)에서 작동하는 방법, 사용되는 선택기를 선택하는 방법, [!DNL Target]에서 요소에 대한 선택기를 생성하는 방법에 대해 알아봅니다.
 
 >[!ENDSHADEBOX]
 

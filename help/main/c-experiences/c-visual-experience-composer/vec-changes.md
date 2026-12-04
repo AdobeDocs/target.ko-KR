@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '938'
 ht-degree: 0%
@@ -25,15 +25,15 @@ ht-degree: 0%
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** [!DNL Adobe Target Standard/Premium] 25.2.1 릴리스에 도입된 업데이트된 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)가 이전 버전과 어떻게 다른지 알아봅니다.
+**이 페이지에서:** [!DNL Adobe Target Standard/Premium] 25.2.1 릴리스에 도입된 업데이트된 **[!UICONTROL 시각적 경험 작성기]**(VEC)가 이전 버전과 어떻게 다른지 알아봅니다.
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target Standard/Premium] 25.2.1 릴리스(2025년 2월 17일)에서는 업데이트된 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)가 도입되었습니다. 이 문서에서는 VEC의 이전 버전과 업데이트된 버전의 차이점에 대해 설명합니다.
+[!DNL Adobe Target Standard/Premium] 25.2.1 릴리스(2025년 2월 17일)에서는 업데이트된 **[!UICONTROL 시각적 경험 작성기]**(VEC)가 도입되었습니다. 이 문서에서는 VEC의 이전 버전과 업데이트된 버전의 차이점에 대해 설명합니다.
 
 >[!IMPORTANT]
 >
->업데이트된 [!UICONTROL 시각적 경험 작성기]에는 [!DNL Chrome Web Store]에서 사용할 수 있는 [!DNL Adobe Experience Cloud] [**[!UICONTROL 시각적 편집 도우미&#x200B;]**&#x200B;확장](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)이 필요합니다.
+>업데이트된 **[!UICONTROL 시각적 경험 작성기]**&#x200B;에는 [!DNL Chrome Web Store]에서 사용할 수 있는 [!DNL Adobe Experience Cloud] [**[!UICONTROL 시각적 편집 도우미&#x200B;]**확장](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)이 필요합니다.
 
 VEC는 활동이 만들어지거나 기존 활동이 편집될 때 표시됩니다.
 
@@ -133,7 +133,7 @@ VEC는 활동이 만들어지거나 기존 활동이 편집될 때 표시됩니�
 
 ## 업데이트된 UI에 대한 추가 정보
 
-* [[!DNL Target Standard/Premium] 25.2.1(2025년 2월 17일) 릴리스 정보](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): **[!UICONTROL 활동]**, **[!UICONTROL 권장 사항]** 및 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)에 대한 [!DNL Target]의 주요 UI 변경 사항에 대한 요약을 제공합니다.
+* [[!DNL Target Standard/Premium] 25.2.1(2025년 2월 17일) 릴리스 정보](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): **[!UICONTROL 활동]**, **[!UICONTROL 권장 사항]** 및 **[!UICONTROL 시각적 경험 작성기]**(VEC)에 대한 [!DNL Target]의 주요 UI 변경 사항에 대한 요약을 제공합니다.
 
 * [[!DNL Target Standard/Premium] 25.1.1(2025년 1월 9일) 릴리스 정보](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): **[!UICONTROL 오퍼 라이브러리]**&#x200B;에 대한 [!DNL Target]의 주요 UI 변경 사항에 대한 요약을 제공합니다.
 
@@ -141,6 +141,6 @@ VEC는 활동이 만들어지거나 기존 활동이 편집될 때 표시됩니�
 
 * [[!UICONTROL 시각적 경험 작성기] 옵션](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): 업데이트된 VEC UI 및 해당 옵션에 대해 설명합니다.
 
-* [[!DNL Target] UI 업데이트 FAQ](/help/main/c-intro/updated-ui-faq.md): 탐색 변경, 기능 위치 및 임시 UI 버전 전환 중단 등 새 [!DNL Target] UI 및 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)에 대한 일반적인 질문을 해결합니다.
+* [[!DNL Target] UI 업데이트 FAQ](/help/main/c-intro/updated-ui-faq.md): 탐색 변경, 기능 위치 및 임시 UI 버전 전환 중단 등 새 [!DNL Target] UI 및 **[!UICONTROL 시각적 경험 작성기]**(VEC)에 대한 일반적인 질문을 해결합니다.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-visual-experience-composer-vec-changes.md}}

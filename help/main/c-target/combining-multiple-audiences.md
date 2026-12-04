@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '965'
 ht-degree: 55%
@@ -29,11 +29,11 @@ ht-degree: 55%
 
 >[!NOTE]
 >
->[!DNL Adobe Experience Platform] 소스는 [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ko){target=_blank}를 사용하는 모든 [!DNL Target] 고객이 사용할 수 있습니다. [!DNL Adobe Experience Platform]에서 사용할 수 있는 대상은 이 항목에서 설명한 대로 그대로 사용하거나 기존 대상과 결합할 수 있습니다.
+>[!DNL Adobe Experience Platform] 소스는 [Adobe Experience Platform Web SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=en){target=_blank}를 사용하는 모든 [!DNL Target] 고객이 사용할 수 있습니다. [!DNL Adobe Experience Platform]에서 사용할 수 있는 대상은 이 항목에서 설명한 대로 그대로 사용하거나 기존 대상과 결합할 수 있습니다.
 >
 >자세한 내용은 [Adobe Experience Platform의 대상 사용](/help/main/c-target/c-audiences/audiences.md#aep)을 참조하세요.
 
-&quot;새로운 방문자&quot; 대상과 &quot;Chrome 사용자&quot; 대상이 있다고 가정합니다. 특정 활동에 대해 이 기존 대상들을 결합하여 Chrome 브라우저를 사용하는 새 방문자를 타깃팅할 수 있습니다. 세 번째 대상을 만들어 [!UICONTROL 대상] 라이브러리에 저장하는 대신, 활동을 만들 때 또는 기존 활동을 편집할 때 이 두 대상을 결합할 수 있습니다.
+&quot;새로운 방문자&quot; 대상과 &quot;Chrome 사용자&quot; 대상이 있다고 가정합니다. 특정 활동에 대해 이 기존 대상들을 결합하여 Chrome 브라우저를 사용하는 새 방문자를 타깃팅할 수 있습니다. 세 번째 대상을 만들어 **[!UICONTROL 대상]** 라이브러리에 저장하는 대신, 활동을 만들 때 또는 기존 활동을 편집할 때 이 두 대상을 결합할 수 있습니다.
 
 다른 예로, 모든 충성도 고객을 타깃팅할 수 있습니다. 예를 들어 충성도 상태에 대한 특정 [!DNL Audience Manager] 대상을 포함하여 현재 세션 동안 충성도 프로그램에 등록한 사람들로 구성된 [!DNL Target] 대상과 결합할 수 있습니다. 이 두 대상을 결합하는 것은 세 번째 영구 대상을 만드는 것보다 쉽습니다.
 
@@ -43,7 +43,7 @@ AND와 OR 연산자를 사용하여 최대 20개의 대상을 결합할 수 있�
 
 ## 활동을 만들 때 결합된 대상 만들기 {#section_2F1CE9434CC04174B4BA2BFC89B85D77}
 
-3단계 안내가 있는 워크플로우 동안 활동의 [!UICONTROL Target] 페이지에서 결합된 임시 대상을 만들 수 있습니다.
+3단계 안내가 있는 워크플로우 동안 활동의 **[!UICONTROL Target]** 페이지에서 결합된 임시 대상을 만들 수 있습니다.
 
 1. [활동](/help/main/c-activities/activities.md)을 만드는 동안 **[!UICONTROL 타깃팅]** 페이지에서 세 개의 세로 줄임표를 클릭한 다음 **[!UICONTROL 대상 바꾸기]**&#x200B;를 클릭합니다.
 
@@ -51,7 +51,7 @@ AND와 OR 연산자를 사용하여 최대 20개의 대상을 결합할 수 있�
 
 1. **[!UICONTROL 대상 선택]** 페이지에서, 결합된 대상을 위한 빌딩 블록으로 사용할 대상의 옆에 있는 확인란을 선택합니다.
 
-   [!UICONTROL 대상자 검색] 상자를 사용하여 원하는 대상자에 대한 검색 범위를 좁힐 수 있습니다.
+   **[!UICONTROL 대상자 검색]** 상자를 사용하여 원하는 대상자에 대한 검색 범위를 좁힐 수 있습니다.
 
    ![단계 결과](assets/combine_multiple_audiences1.png)
 
@@ -61,7 +61,7 @@ AND와 OR 연산자를 사용하여 최대 20개의 대상을 결합할 수 있�
 
 1. (조건부) 결합된 새 대상을 원하는 대로 편집합니다.
 
-   [!UICONTROL 대상 편집] 대화 상자를 통해 추가 대상 빌딩 블록을 왼쪽에서 새로운 결합된 대상으로 끌어다 놓을 수 있습니다. 제외 규칙을 추가하고 대상을 제외할 수도 있습니다.
+   **[!UICONTROL 대상 편집]** 대화 상자를 통해 추가 대상 빌딩 블록을 왼쪽에서 새로운 결합된 대상으로 끌어다 놓을 수 있습니다. 제외 규칙을 추가하고 대상을 제외할 수도 있습니다.
 
    1. 드래그 앤 드롭 기능을 사용하여 기존 섹션 내에 대상을 레벨 2 빌딩 블록으로 추가할 수 있습니다.
 
@@ -69,7 +69,7 @@ AND와 OR 연산자를 사용하여 최대 20개의 대상을 결합할 수 있�
 
       ![combine_multiple_audiences3 이미지](assets/combine_multiple_audiences3.png)
 
-      두 브라우저 유형 대상자 사이의 연산자는 &quot;AND&quot;입니다. Firefox나 Safari를 사용하여 새로운 방문자를 위한 새로운 결합된 대상을 만들려면 [!UICONTROL And] 드롭다운 목록을 선택하여 &quot;OR&quot;로 변경하십시오. 모든 잠재적 대상자 구성원을 제외하는 규칙을 작성하지 않도록 주의하십시오. 예를 들어 고객이 Firefox와 Safari를 동시에 사용하여 페이지를 방문할 수는 없습니다.
+      두 브라우저 유형 대상자 사이의 연산자는 &quot;AND&quot;입니다. Firefox나 Safari를 사용하여 새로운 방문자를 위한 새로운 결합된 대상을 만들려면 **[!UICONTROL And]** 드롭다운 목록을 선택하여 &quot;OR&quot;로 변경하십시오. 모든 잠재적 대상자 구성원을 제외하는 규칙을 작성하지 않도록 주의하십시오. 예를 들어 고객이 Firefox와 Safari를 동시에 사용하여 페이지를 방문할 수는 없습니다.
 
       >[!NOTE]
       >
@@ -93,7 +93,7 @@ AND와 OR 연산자를 사용하여 최대 20개의 대상을 결합할 수 있�
 
 ## 지표 타깃팅에서 사용할 결합된 대상 만들기 {#section_A42E795AFCBD4575809C5942039910F0}
 
-지표 타깃팅에서 사용할 결합된 임시 대상을 활동의 [!UICONTROL 목표 및 설정] 페이지에서 만들어 수 있습니다. 예를 들어, 결합된 대상을 사용하여 전환을 기반으로 타깃팅을 만들려면 다음을 수행하십시오.
+지표 타깃팅에서 사용할 결합된 임시 대상을 활동의 **[!UICONTROL 목표 및 설정]** 페이지에서 만들어 수 있습니다. 예를 들어, 결합된 대상을 사용하여 전환을 기반으로 타깃팅을 만들려면 다음을 수행하십시오.
 
 1. [활동](/help/main/c-activities/activities.md)을 편집하거나 만드는 동안 **[!UICONTROL 목표 및 설정]** 페이지에서 성공 지표에 대해 **[!UICONTROL 전환]**&#x200B;을 선택한 다음 **[!UICONTROL Mbox 확인함]**&#x200B;을 작업으로 선택합니다.
 1. **[!UICONTROL mbox 검색]** 필드에서 원하는 mbox를 선택합니다.
@@ -101,7 +101,7 @@ AND와 OR 연산자를 사용하여 최대 20개의 대상을 결합할 수 있�
    ![combine_multiple_audiences4 이미지](assets/combine_multiple_audiences4.png)
 
 1. 톱니바퀴 아이콘을 클릭한 다음, **[!UICONTROL 대상 타깃팅 추가]**&#x200B;를 클릭합니다.
-1. **[!UICONTROL 대상/타깃팅 조건 추가]** 링크를 클릭하여 [!UICONTROL 대상 선택] 대화 상자를 표시합니다.
+1. **[!UICONTROL 대상/타깃팅 조건 추가]** 링크를 클릭하여 **[!UICONTROL 대상 선택]** 대화 상자를 표시합니다.
 
    ![combine_multiple_audiences5 이미지](assets/combine_multiple_audiences5.png)
 
@@ -109,9 +109,9 @@ AND와 OR 연산자를 사용하여 최대 20개의 대상을 결합할 수 있�
 
 ## 보고에 사용할 결합된 대상 만들기 {#section_4682D342EFBB43C38E54B99B3A1E14CD}
 
-보고에서 사용할 결합된 임시 대상을 활동의 [!UICONTROL 목표 및 설정] 페이지에서 만들어 수 있습니다.
+보고에서 사용할 결합된 임시 대상을 활동의 **[!UICONTROL 목표 및 설정]** 페이지에서 만들어 수 있습니다.
 
-1. [활동](/help/main/c-activities/activities.md)을 편집하거나 만드는 동안 **[!UICONTROL 목표 및 설정]** 페이지에서 [!UICONTROL 보고 대상] 아래의 **[!UICONTROL 대상 추가]** 아이콘을 클릭하여 [!UICONTROL 대상 선택] 페이지를 표시합니다.
+1. [활동](/help/main/c-activities/activities.md)을 편집하거나 만드는 동안 **[!UICONTROL 목표 및 설정]** 페이지에서 **[!UICONTROL 보고 대상]** 아래의 **[!UICONTROL 대상 추가]** 아이콘을 클릭하여 **[!UICONTROL 대상 선택]** 페이지를 표시합니다.
 
    ![combine_multiple_audiences6 이미지](assets/combine_multiple_audiences6.png)
 
@@ -121,7 +121,7 @@ AND와 OR 연산자를 사용하여 최대 20개의 대상을 결합할 수 있�
 
 기존 활동을 편집할 때 결합된 임시 대상자를 만들 수 있습니다.
 
-1. [!UICONTROL 활동] 페이지에서 원하는 활동을 마우스로 가리킨 다음 **[!UICONTROL 편집]** 아이콘을 클릭합니다.
+1. **[!UICONTROL 활동]** 페이지에서 원하는 활동을 마우스로 가리킨 다음 **[!UICONTROL 편집]** 아이콘을 클릭합니다.
 
    또는
 

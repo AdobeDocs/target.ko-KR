@@ -14,7 +14,7 @@ feature_v2:
 role_v2:
   - id: c66ffd68-0f65-42bb-aa23-b4020f12e0bd
     internal-label: Admin
-source-git-commit: ed3d4b67c78791454c55a2cad4908a37a4d60e26
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
 source-wordcount: '95'
 ht-degree: 11%
@@ -23,7 +23,7 @@ ht-degree: 11%
 
 VEC(시각적 경험 작성기)에 대한 구성 설정, 보고, Scene7 구성, 구현, 호스트, 환경, 응답 토큰 및 사용자를 포함하여 [!DNL Adobe Target]을(를) 관리하는 데 도움이 되는 정보입니다.
 
-[!UICONTROL 관리] 메뉴 항목에 액세스하려면 맨 위 메뉴 막대에서 **[!UICONTROL 관리]**&#x200B;를 클릭한 다음 왼쪽에서 원하는 탭을 클릭하십시오.
+**[!UICONTROL 관리]** 메뉴 항목에 액세스하려면 맨 위 메뉴 막대에서 **[!UICONTROL 관리]**&#x200B;를 클릭한 다음 왼쪽에서 원하는 탭을 클릭하십시오.
 
 * [시각적 경험 작성기](/help/main/administrating-target/visual-experience-composer-set-up.md)
 * [보고](/help/main/administrating-target/reporting.md)
@@ -33,6 +33,6 @@ VEC(시각적 경험 작성기)에 대한 구성 설정, 보고, Scene7 구성, 
 * [호스트](/help/main/administrating-target/hosts.md)
 * [환경](/help/main/administrating-target/environments.md)
 * [응답 토큰](/help/main/administrating-target/response-tokens.md)
-* [사용자](/help/main/administrating-target/c-user-management/user-management.md)
+* [사용자](/help/main/administrating-target/c-user-management/c-user-management/user-management.md)
 
 ![Adobe Target 관리 메뉴](/help/main/administrating-target/assets/administration.png)

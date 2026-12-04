@@ -16,14 +16,14 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '539'
 ht-degree: 47%
 ---
 # [!DNL Target]에서 대상 작성
 
-사용자 지정된 대상을 만들고 활동에서 사용할 수 있도록 [!DNL Adobe Target] [!UICONTROL 대상] 라이브러리에 저장합니다. 기존 대상을 복사한 다음 편집하여 유사한 대상을 만들고 여러 대상을 결합할 수도 있습니다.
+사용자 지정된 대상을 만들고 활동에서 사용할 수 있도록 [!DNL Adobe Target] **[!UICONTROL 대상]** 라이브러리에 저장합니다. 기존 대상을 복사한 다음 편집하여 유사한 대상을 만들고 여러 대상을 결합할 수도 있습니다.
 
 ## 대상자 개요
 
@@ -49,11 +49,11 @@ ht-degree: 47%
 
    ![audiences_list 이미지](assets/audiences_list.png)
 
-1. [!UICONTROL 대상] 목록에서 **[!UICONTROL 대상 만들기]**&#x200B;를 클릭합니다.
+1. **[!UICONTROL 대상]** 목록에서 **[!UICONTROL 대상 만들기]**&#x200B;를 클릭합니다.
 
    또는
 
-   기존 대상을 복사하려면 [!UICONTROL 대상] 목록에서 복사할 대상에 대해 **[!UICONTROL 추가 작업]** 아이콘(![추가 작업 아이콘](/help/main/assets/icons/MoreSmallListVert.svg))을 클릭한 다음 **[!UICONTROL 복제]**&#x200B;를 클릭합니다. 그러면 대상자를 편집하여 유사한 대상자를 만들 수 있습니다.
+   기존 대상을 복사하려면 **[!UICONTROL 대상]** 목록에서 복사할 대상에 대해 **[!UICONTROL 추가 작업]** 아이콘(![추가 작업 아이콘](/help/main/assets/icons/MoreSmallListVert.svg))을 클릭한 다음 **[!UICONTROL 복제]**&#x200B;를 클릭합니다. 그러면 대상자를 편집하여 유사한 대상자를 만들 수 있습니다.
 
 1. 고유한 설명 대상 이름과 설명(선택 사항)을 입력합니다.
 
@@ -92,6 +92,6 @@ ht-degree: 47%
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-create-audience.md}}

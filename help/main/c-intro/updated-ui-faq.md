@@ -3,6 +3,8 @@ keywords: target 사용자 인터페이스;사용자 인터페이스;ui;자주 �
 description: 업데이트된 [!DNL Target]t 사용자 인터페이스에 대한 질문과 대답입니다.
 title: 업데이트된 [!DNL Target] UI에 대한 FAQ는 어디에서 찾을 수 있습니까?
 feature: Overview
+hide: true
+hidefromtoc: true
 role: User, Admin, Developer
 level: Intermediate
 exl-id: 75db4791-ca51-472d-99dd-583f7a74b222
@@ -35,14 +37,14 @@ topic_v2:
     internal-label: Measurement
   - id: d3cdead0-685a-4489-9250-4bb709942f66
     internal-label: Data collection
-source-git-commit: 9cae5f17730b26a3c4f080bb63bbd4a25e4624e0
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
-source-wordcount: '2022'
+source-wordcount: '2010'
 ht-degree: 1%
 ---
 # [!DNL Target] UI 업데이트 FAQ
 
-2025년에 새로 설계된 [!DNL Adobe Target] 사용자 인터페이스는 모든 사용자에게 보다 깨끗하고 직관적인 환경을 제공합니다. 이 FAQ에서는 탐색 변경, 기능 배치 및 임시 UI 토글 제거를 포함하여 [!DNL Target] UI 및 [!UICONTROL VEC(시각적 경험 작성기])에 대한 주요 업데이트를 다룹니다. 마케터, 개발자 또는 관리자이든, 원활한 전환과 현명한 워크플로에 대한 안내서입니다.
+2025년에 새로 설계된 [!DNL Adobe Target] 사용자 인터페이스는 모든 사용자에게 보다 깨끗하고 직관적인 환경을 제공합니다. 이 FAQ에서는 탐색 변경, 기능 배치 및 임시 UI 토글 제거를 포함하여 [!DNL Target] UI 및 **[!UICONTROL VEC(시각적 경험 작성기]**)에 대한 주요 업데이트를 다룹니다. 마케터, 개발자 또는 관리자이든, 원활한 전환과 현명한 워크플로에 대한 안내서입니다.
 
 ## Target UI 버전 사용 중단 토글 타임라인이 업데이트되었습니까?
 
@@ -85,11 +87,11 @@ ht-degree: 1%
 
 ### 업데이트된 UI에 대해 알아볼 수 있는 추가 리소스
 
-* [[!DNL Target] UI 업데이트 FAQ](/help/main/c-intro/updated-ui-faq.md): 이 FAQ는 탐색 변경, 기능 위치 및 임시 UI 버전 전환 중단 등 새 [!DNL Target] UI 및 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)에 대한 일반적인 질문을 해결합니다. 마케터, 개발자 또는 관리자이든, 이 FAQ는 원활하게 전환하고 업데이트된 UI를 최대한 활용하는 데 도움이 됩니다.
-* [[!DNL Target Standard/Premium] 25.2.1(2025년 2월 17일) 릴리스 정보](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): [!UICONTROL 활동], [!UICONTROL 권장 사항] 및 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)에 대한 [!DNL Target]의 주요 UI 변경 사항에 대한 요약을 제공합니다.
-* [[!DNL Target Standard/Premium] 25.1.1(2025년 1월 9일) 릴리스 정보](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): [!UICONTROL 오퍼 라이브러리]에 대한 [!DNL Target]의 주요 UI 변경 사항에 대한 요약을 제공합니다.
+* [[!DNL Target] UI 업데이트 FAQ](/help/main/c-intro/updated-ui-faq.md): 이 FAQ는 탐색 변경, 기능 위치 및 임시 UI 버전 전환 중단 등 새 [!DNL Target] UI 및 **[!UICONTROL 시각적 경험 작성기]**(VEC)에 대한 일반적인 질문을 해결합니다. 마케터, 개발자 또는 관리자이든, 이 FAQ는 원활하게 전환하고 업데이트된 UI를 최대한 활용하는 데 도움이 됩니다.
+* [[!DNL Target Standard/Premium] 25.2.1(2025년 2월 17일) 릴리스 정보](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-2): **[!UICONTROL 활동]**, **[!UICONTROL 권장 사항]** 및 **[!UICONTROL 시각적 경험 작성기]**(VEC)에 대한 [!DNL Target]의 주요 UI 변경 사항에 대한 요약을 제공합니다.
+* [[!DNL Target Standard/Premium] 25.1.1(2025년 1월 9일) 릴리스 정보](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): **[!UICONTROL 오퍼 라이브러리]**&#x200B;에 대한 [!DNL Target]의 주요 UI 변경 사항에 대한 요약을 제공합니다.
 * [UI 이해 [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md): [!DNL Target]에 익숙해지는 데 도움이 되는 간단한 개요를 제공하고 자세한 정보와 단계별 지침을 제공하는 링크를 제공합니다.
-* [[!UICONTROL 시각적 경험 작성기] 변경 사항](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): [!DNL Adobe Target Standard/Premium] 25.2.1 릴리스(2015년 2월 17일)에서는 업데이트된 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)를 도입했습니다. 이 문서에서는 VEC의 기존 버전과 업데이트된 버전의 차이점에 대해 설명합니다.
+* [[!UICONTROL 시각적 경험 작성기] 변경 사항](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): [!DNL Adobe Target Standard/Premium] 25.2.1 릴리스(2015년 2월 17일)에서는 업데이트된 **[!UICONTROL 시각적 경험 작성기]**(VEC)를 도입했습니다. 이 문서에서는 VEC의 기존 버전과 업데이트된 버전의 차이점에 대해 설명합니다.
 * [[!UICONTROL 시각적 경험 작성기] 옵션](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): 이 문서에서는 업데이트된 VEC UI 및 해당 옵션에 대해 설명합니다.
 
 +++
@@ -99,11 +101,11 @@ ht-degree: 1%
 +++세부 사항
 다음 리소스는 업데이트된 [!DNL Target] UI에 대한 자세한 정보를 제공합니다.
 
-* [[!DNL Target Standard/Premium] 25.1.1(2025년 1월 9일) 릴리스 정보](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): [!UICONTROL 오퍼 라이브러리]에 대한 [!DNL Target]의 주요 UI 변경 사항에 대한 요약을 제공합니다.
+* [[!DNL Target Standard/Premium] 25.1.1(2025년 1월 9일) 릴리스 정보](/help/main/r-release-notes/release-notes-for-previous-releases.md#ui-update-1): **[!UICONTROL 오퍼 라이브러리]**&#x200B;에 대한 [!DNL Target]의 주요 UI 변경 사항에 대한 요약을 제공합니다.
 
 * [UI 이해 [!DNL Target] UI](/help/main/c-intro/understand-the-target-ui.md): [!DNL Target]에 익숙해지는 데 도움이 되는 간단한 개요를 제공하고 자세한 정보와 단계별 지침을 제공하는 링크를 제공합니다.
 
-* [[!UICONTROL 시각적 경험 작성기] 변경 사항](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): [!DNL Adobe Target Standard/Premium] 25.2.1 릴리스(2015년 2월 17일)에서는 업데이트된 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)를 도입했습니다. 이 문서에서는 VEC의 기존 버전과 업데이트된 버전의 차이점에 대해 설명합니다.
+* [[!UICONTROL 시각적 경험 작성기] 변경 사항](/help/main/c-experiences/c-visual-experience-composer/vec-changes.md): [!DNL Adobe Target Standard/Premium] 25.2.1 릴리스(2015년 2월 17일)에서는 업데이트된 **[!UICONTROL 시각적 경험 작성기]**(VEC)를 도입했습니다. 이 문서에서는 VEC의 기존 버전과 업데이트된 버전의 차이점에 대해 설명합니다.
 
 * [[!UICONTROL 시각적 경험 작성기] 옵션](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md): 이 문서에서는 업데이트된 VEC UI 및 해당 옵션에 대해 설명합니다.
 
@@ -112,7 +114,7 @@ ht-degree: 1%
 ## 업데이트된 UI를 현재 모든 [!DNL Target] 고객, [!UICONTROL Standard] 및 [!UICONTROL Premium]에서 사용할 수 있습니까?
 
 +++세부 사항
-업데이트된 UI는 모든 [!DNL Target] 고객, [!UICONTROL Standard] 및 [!UICONTROL Premium]에서 사용할 수 있습니다. 업그레이드된 라이센스나 SKU는 필요하지 않습니다.
+업데이트된 UI는 모든 [!DNL Target] 고객, **[!UICONTROL Standard]** 및 **[!UICONTROL Premium]**&#x200B;에서 사용할 수 있습니다. 업그레이드된 라이센스나 SKU는 필요하지 않습니다.
 
 임시 UI 버전 전환 롤아웃 및 사용 중단에 대한 자세한 내용은 [알아야 하는 시간에 민감한 업데이트](/help/main/r-release-notes/release-notes.md#time-sensitive)를 참조하십시오.
 
@@ -152,11 +154,11 @@ UI 버전 토글을 사용하는 데에는 새 활동의 가시성, 기존 활�
 ## 업데이트된 VEC는 옵션의 재배열, 크기 조정, 이동, 숨기기 및 제거를 어떻게 처리하며 이러한 옵션은 기존 VEC와 어떻게 다릅니까? {#options}
 
 +++세부 사항
-**[!UICONTROL 다시 정렬*]*: 기존 VEC에서 다시 정렬 옵션은 오버레이를 사용하여 사용자가 동일 그룹 내의 요소를 다시 배치할 수 있도록 했습니다. 움직임은 형제 요소 간의 순서를 바꾸는 것으로 한정되었다.
+**[!UICONTROL 다시 정렬]**: 기존 VEC에서 다시 정렬 옵션은 오버레이를 사용하여 사용자가 형제 그룹 내의 요소를 다시 배치할 수 있도록 했습니다. 움직임은 형제 요소 간의 순서를 바꾸는 것으로 한정되었다.
 
 업데이트된 VEC에서 이 기능은 앞으로 이동 및 뒤로 이동 작업을 통해 간소화됩니다. 이러한 컨트롤은 겹침 순서에서 요소를 앞이나 뒤로 이동하여 레이아웃에서 요소의 위치를 가로와 세로 모두 조정합니다.
 
-**크기 조정**: [!UICONTROL 크기 조정] 기능은 [!UICONTROL 크기] 섹션 아래의 [!UICONTROL 속성] 패널에 있습니다. 사용자는 요소의 너비와 높이를 직접 조정할 수 있습니다. 고급 설정에는 다음이 포함됩니다.
+**크기 조정**: **[!UICONTROL 크기 조정]** 기능은 **[!UICONTROL 크기]** 섹션 아래의 **[!UICONTROL 속성]** 패널에 있습니다. 사용자는 요소의 너비와 높이를 직접 조정할 수 있습니다. 고급 설정에는 다음이 포함됩니다.
 
 * 최소/최대 너비 및 높이 컨트롤
 * 오버플로 비헤이비어 설정
@@ -164,17 +166,17 @@ UI 버전 토글을 사용하는 데에는 새 활동의 가시성, 기존 활�
 
 이러한 도구를 사용하면 요소 치수 및 레이아웃 동작을 정밀하게 제어할 수 있습니다.
 
-**이동**: [!UICONTROL 이동] 옵션은 [!UICONTROL 위치] 섹션 아래의 [!UICONTROL 속성] 패널에 있습니다. 이 옵션을 사용하면 다음과 같은 작업을 수행할 수 있습니다.
+**이동**: **[!UICONTROL 이동]** 옵션은 **[!UICONTROL 위치]** 섹션 아래의 **[!UICONTROL 속성]** 패널에 있습니다. 이 옵션을 사용하면 다음과 같은 작업을 수행할 수 있습니다.
 
 * 요소의 위치(예: 절대, 상대, 고정)를 설정합니다
 * 계층화를 위한 z-색인 정의
 * 위치 지정 유형 선택
 
-업데이트된 [!UICONTROL 속성] 레일은 사용자 지정 인라인 스타일을 지원하므로 사전 설정 옵션이 레이아웃 요구 사항에 맞지 않을 때 유연성을 제공합니다.
+업데이트된 **[!UICONTROL 속성]** 레일은 사용자 지정 인라인 스타일을 지원하므로 사전 설정 옵션이 레이아웃 요구 사항에 맞지 않을 때 유연성을 제공합니다.
 
-**[!UICONTROL 숨기기]**: [!UICONTROL 숨기기] 기능은 [!UICONTROL 속성] 패널에 있습니다. 요소를 선택한 후 요소를 삭제하지 않고 보기에서 제거하려면 [!UICONTROL 요소 숨기기]를 클릭하십시오. 이 기능은 디자인 또는 미리 보기 중 가시성을 관리하는 데 유용합니다.
+**[!UICONTROL 숨기기]**: **[!UICONTROL 숨기기]** 기능은 **[!UICONTROL 속성]** 패널에 있습니다. 요소를 선택한 후 요소를 삭제하지 않고 보기에서 제거하려면 **[!UICONTROL 요소 숨기기]**&#x200B;를 클릭하십시오. 이 기능은 디자인 또는 미리 보기 중 가시성을 관리하는 데 유용합니다.
 
-**[!UICONTROL 제거]**: [!UICONTROL 제거] 기능은 [!UICONTROL 속성] 패널을 통해 액세스할 수 있습니다. 요소를 선택한 후 요소 제거 를 클릭하여 페이지에서 요소를 삭제합니다. 이 작업은 레이아웃에서 요소를 영구적으로 제거합니다.
+**[!UICONTROL 제거]**: **[!UICONTROL 제거]** 기능은 **[!UICONTROL 속성]** 패널을 통해 액세스할 수 있습니다. 요소를 선택한 후 요소 제거 를 클릭하여 페이지에서 요소를 삭제합니다. 이 작업은 레이아웃에서 요소를 영구적으로 제거합니다.
 
 +++
 
@@ -182,30 +184,30 @@ UI 버전 토글을 사용하는 데에는 새 활동의 가시성, 기존 활�
 
 +++세부 사항
 
-예. 이러한 레일을 축소하여 [!UICONTROL 디자인] 캔버스를 확장하면 보다 쉽게 편집할 수 있습니다. 방법은 다음과 같습니다.
+예. 이러한 레일을 축소하여 **[!UICONTROL 디자인]** 캔버스를 확장하면 보다 쉽게 편집할 수 있습니다. 방법은 다음과 같습니다.
 
 >[!NOTE]
 >
->[!UICONTROL 구성 요소 표시] 아이콘( ![구성 요소 표시 아이콘](/help/main/assets/icons/Add.svg))과 [!UICONTROL 수정 사항 표시] 아이콘( ![수정 사항 표시 레일](/help/main/assets/icons/History.svg))은 적절한 옵션을 표시하도록 전환합니다.
+>**[!UICONTROL 구성 요소 표시]** 아이콘( ![구성 요소 표시 아이콘](/help/main/assets/icons/Add.svg))과 **[!UICONTROL 수정 사항 표시]** 아이콘( ![수정 사항 표시 레일](/help/main/assets/icons/History.svg))은 적절한 옵션을 표시하도록 전환합니다.
 
 **[!UICONTROL 구성 요소] 레일 축소**
 
-[!UICONTROL 구성 요소] 레일이 열려 있는 동안 [!UICONTROL 구성 요소] 레일을 축소하고 [!UICONTROL 디자인] 캔버스를 확대하려면 (![구성 요소 표시 아이콘](/help/main/assets/icons/Add.svg)) 아이콘을 클릭합니다.
+**[!UICONTROL 구성 요소]** 레일이 열려 있는 동안 **[!UICONTROL 구성 요소]** 레일을 축소하고 **[!UICONTROL 디자인]** 캔버스를 확대하려면 (![구성 요소 표시 아이콘](/help/main/assets/icons/Add.svg)) 아이콘을 클릭합니다.
 
 **[!UICONTROL 수정 사항] 레일 축소**
 
-[!UICONTROL 수정 사항] 레일이 열려 있는 동안 [!UICONTROL 수정 사항] 레일을 축소하고 [!UICONTROL 디자인] 캔버스를 확대하려면 [!UICONTROL 수정 사항 표시] 아이콘(![수정 사항 레일 표시](/help/main/assets/icons/History.svg) ) 아이콘을 클릭합니다.
+**[!UICONTROL 수정 사항]** 레일이 열려 있는 동안 **[!UICONTROL 수정 사항]** 레일을 축소하고 **[!UICONTROL 디자인]** 캔버스를 확대하려면 **[!UICONTROL 수정 사항 표시]** 아이콘(![수정 사항 레일 표시](/help/main/assets/icons/History.svg) ) 아이콘을 클릭합니다.
 
 **[!UICONTROL 속성] 레일 축소**
 
-[!UICONTROL 속성] 레일을 축소하고 [!UICONTROL 디자인] 캔버스를 확대하려면 레일의 오른쪽에 있는 [!UICONTROL 속성 표시/숨기기] 아이콘(![속성 아이콘](/help/main/assets/icons/Propertie.svg))을 클릭하여 [!UICONTROL 속성] 레일을 축소하거나 표시합니다.
+**[!UICONTROL 속성]** 레일을 축소하고 **[!UICONTROL 디자인]** 캔버스를 확대하려면 레일의 오른쪽에 있는 **[!UICONTROL 속성 표시/숨기기]** 아이콘(![속성 아이콘](/help/main/assets/icons/Propertie.svg))을 클릭하여 **[!UICONTROL 속성]** 레일을 축소하거나 표시합니다.
 
 +++
 
 ## [!UICONTROL 초안으로 저장] 및 [!UICONTROL 동기화 중] 상태를 계속 사용할 수 있습니까?
 
 +++세부 사항
-사용자 인터페이스에 대한 최신 업데이트를 통해 [!UICONTROL 초안으로 저장] 및 [!UICONTROL 동기화 중] 상태를 더 이상 사용할 수 없습니다. 자세한 내용은 *[!UICONTROL 활동 개요]*&#x200B;의 [활동 목록에 필터 적용](/help/main/c-activities/activities.md#filters) 아래의 상태를 참조하십시오.
+사용자 인터페이스에 대한 최신 업데이트를 통해 **[!UICONTROL 초안으로 저장]** 및 **[!UICONTROL 동기화 중]** 상태를 더 이상 사용할 수 없습니다. 자세한 내용은 [활동 목록에 필터 적용](/help/main/c-activities/activities.md#filters) 아래의 상태를 참조하십시오.
 
 +++
 
@@ -219,21 +221,21 @@ UI 버전 토글을 사용하는 데에는 새 활동의 가시성, 기존 활�
 ## 기존 UI에서 오퍼를 만드는 것과 업데이트된 UI의 차이점은 무엇입니까? 추가 속성이 필요합니까?
 
 +++세부 사항
-[!UICONTROL 오퍼 라이브러리] UI에는 모든 오퍼에 대해 일관된 특성 정의가 필요합니다. 활동 전용(애드혹) 오퍼를 생성할 때 사용자는 오퍼 이름도 지정해야 합니다. 이 정보는 [!UICONTROL 양식 기반 경험 작성기]에 표시되므로 코드나 콘텐츠를 검토하지 않고도 오퍼를 보다 쉽게 식별할 수 있습니다.
+**[!UICONTROL 오퍼 라이브러리]** UI에는 모든 오퍼에 대해 일관된 특성 정의가 필요합니다. 활동 전용(애드혹) 오퍼를 생성할 때 사용자는 오퍼 이름도 지정해야 합니다. 이 정보는 **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;에 표시되므로 코드나 콘텐츠를 검토하지 않고도 오퍼를 보다 쉽게 식별할 수 있습니다.
 
 +++
 
 ## 업데이트된 UI의 오퍼 미리보기 링크는 어떻게 됩니까?
 
 +++세부 사항
-[!UICONTROL 경험 조각] 미리 보기 링크는 선택한 조각에 해당하는 정보 아이콘(![정보 아이콘](/help/main/assets/icons/InfoOutline.svg) )을 클릭할 때 표시되는 [!UICONTROL 빠른 정보] 팝오버에서 사용할 수 있습니다.
+**[!UICONTROL 경험 조각]** 미리 보기 링크는 선택한 조각에 해당하는 정보 아이콘(![정보 아이콘](/help/main/assets/icons/InfoOutline.svg) )을 클릭할 때 표시되는 **[!UICONTROL 빠른 정보]** 팝오버에서 사용할 수 있습니다.
 
 +++
 
 ## 업데이트된 UI로 기존 활동을 편집할 때 [!UICONTROL 향상된 경험 작성기]를 비활성화해야 합니다. [!DNL Adobe]님이 다른 고객과 유사한 행동을 관찰했습니까?
 
 +++세부 사항
-예. [!DNL Adobe Experience Cloud] [!DNL Visual Editing Helper extension]을(를) 사용하는 경우 [!UICONTROL 고급 경험 작성기]&#x200B;(EEC) 을 비활성화해야 할 수 있습니다.
+예. [!DNL Adobe Experience Cloud] [!DNL Visual Editing Helper extension]을(를) 사용하는 경우 **[!UICONTROL 고급 경험 작성기]**(EEC) 을 비활성화해야 할 수 있습니다.
 
 추가 정보는 [Visual Editing Helper 확장 기능](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/visual-editing-helper-extension.md)을 참조하십시오.
 
@@ -244,7 +246,7 @@ UI 버전 토글을 사용하는 데에는 새 활동의 가시성, 기존 활�
 +++세부 사항
 허용 목록에 추가하다할 수 있는 IP 주소에 대한 자세한 내용은 다음 문서를 참조하십시오.
 
-* **향상된 경험 작성기(EEC)**: [EEC가 공용 IP에서 액세스할 수 없는 내부 QA URL을 로드하지 않습니다.](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)(*향상된 경험 작성기 관련 문제 해결*)
+* **EEC(고급 경험 작성기)**: [EEC가 공용 IP에서 액세스할 수 없는 내부 QA URL을 로드하지 않습니다](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)
 * **[!UICONTROL 권장 사항]**: [권장 사항 피드 처리 서버에서 사용하는 IP 주소](/help/main/c-recommendations/c-recommendations-faq/ip-addresses-marketing-cloud.md)를 참조하세요.
 
 +++
@@ -252,7 +254,7 @@ UI 버전 토글을 사용하는 데에는 새 활동의 가시성, 기존 활�
 ## 환경이 새 권장 사항 UI에서 기본적으로 스테이징으로 재설정됩니까?
 
 +++세부 사항
-이제 환경은 고객이 사용한 마지막 환경으로 기본 설정됩니다. 환경을 전환하려면 [!UICONTROL 카탈로그 검색] UI의 오른쪽 위 모서리에 있는 [!UICONTROL 환경] 선택기를 사용하십시오.
+이제 환경은 고객이 사용한 마지막 환경으로 기본 설정됩니다. 환경을 전환하려면 **[!UICONTROL 카탈로그 검색]** UI의 오른쪽 위 모서리에 있는 **[!UICONTROL 환경]** 선택기를 사용하십시오.
 
 ![환경 스위치](/help/main/c-intro/assets/environmnent.png)
 
@@ -264,7 +266,7 @@ UI 버전 토글을 사용하는 데에는 새 활동의 가시성, 기존 활�
 [!DNL Adobe Analytics]&#x200B;(AA) 또는 [!DNL Customer Journey Analytics]&#x200B;(CJA)을(를) [!DNL Target]과(와) 통합하는 범위는 현재 설정에 따라 중간에서 고급 작업까지 다양할 수 있습니다. [!DNL Adobe Experience Platform]을(를) 사용하고 [!DNL Platform Web SDK]을(를) 구현한 경우 통합이 보다 간소화됩니다. 그러나 at.js 또는 AppMeasurement을 사용하는 기존 구현에는 다음을 포함한 추가 구성이 필요할 수 있습니다.
 
 * [Analytics for Target(A4T) 통합 사용](/help/main/c-integrating-target-with-mac/a4t/a4t.md)
-* [!DNL Adobe Customer Journey Analytics]&#x200B;[&#128279;](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)에서 [!DNL Target] 보고 통합.
+*  [!DNL Adobe Customer Journey Analytics]](/help/main/c-integrating-target-with-mac/cja/target-reporting-in-cja.md)에서 [[!DNL Target] 보고 통합.
 * 보고서 세트 및 데이터 보기 매핑
 * 일관된 ID 확인(ECID)
 * 데이터 수집 및 속성 설정 유효성 검사

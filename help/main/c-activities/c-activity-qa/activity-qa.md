@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -108,7 +108,7 @@ ht-degree: 12%
 
 ### [!DNL Adobe Experience Platform Web SDK]
 
-사이트에 [[!UICONTROL Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ko){target=_blank}이(가) 배포된 경우 `at_qa_mode` 매개 변수를 빈 값으로 설정하여 사이트에서 페이지를 로드하여 수동으로 나올 수 있습니다. 예:
+사이트에 [[!UICONTROL Platform Web SDK]](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html){target=_blank}이(가) 배포된 경우 `at_qa_mode` 매개 변수를 빈 값으로 설정하여 사이트에서 페이지를 로드하여 수동으로 나올 수 있습니다. 예:
 
 `https://www.mysite.com/?at_qa_mode=`
 
@@ -156,7 +156,7 @@ ht-degree: 12%
 
 +++ 서드파티 쿠키를 차단하는 브라우저(at.js 1.*x*)
 
-Safari를 사용하거나 서드파티 쿠키를 차단하는 다른 브라우저를 사용하는 경우 at.js 1.*x*&#x200B;이(가) 있는 경우 **[!UICONTROL 활동 QA]** 모드가 페이지 간에 지속되지 않습니다. 이러한 경우 탐색하는 각 URL에 미리보기 매개 변수를 추가해야 합니다. [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html?lang=ko){target=_blank}을(를) 구현한 경우에도 마찬가지입니다.
+Safari를 사용하거나 서드파티 쿠키를 차단하는 다른 브라우저를 사용하는 경우 at.js 1.*x*&#x200B;이(가) 있는 경우 **[!UICONTROL 활동 QA]** 모드가 페이지 간에 지속되지 않습니다. 이러한 경우 탐색하는 각 URL에 미리보기 매개 변수를 추가해야 합니다. [CNAME](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/implement-cname-support-in-target.html){target=_blank}을(를) 구현한 경우에도 마찬가지입니다.
 
 +++
 
@@ -198,7 +198,7 @@ Safari를 사용하거나 서드파티 쿠키를 차단하는 다른 브라우�
 | `at_preview_evaluate_as_true_audience_ids` | 문자열 | Empty | [!DNL Target] 요청 범위에서 항상(타깃팅 및 보고 수준에서) &quot;true&quot;로 평가되어야 하는 세그먼트 ID의 밑줄로 구분된(&quot;_&quot;) 목록입니다. |
 | `_AT_Debug` | 문자열 | 창 또는 콘솔 | 콘솔 로깅 또는 새 창입니다. |
 | `adobe_mc_ref` |  |  | 기본 페이지의 참조 URL을 새 페이지에 전달합니다. `AppMeasurement.js` 버전 2.1 이상에서 사용하는 경우 [!DNL Adobe Analytics]는 이 매개 변수값을 새 페이지의 참조 URL로 사용합니다. |
-| `adobe_mc_sdid` |  |  | [!DNL Supplemental Data Id]&#x200B;(SDID) 및 [!DNL Experience Cloud Org Id]을(를) 기본 페이지에서 새 페이지로 전달합니다. 이 ID를 전달하면 [!UICONTROL Analytics for Target]&#x200B;(A4T)에서 기본 페이지의 [!DNL Target] 요청을 새 페이지의 [!DNL Analytics] 요청과 함께 &quot;결합&quot;할 수 있습니다. |
+| `adobe_mc_sdid` |  |  | [!DNL Supplemental Data Id]&#x200B;(SDID) 및 [!DNL Experience Cloud Org Id]을(를) 기본 페이지에서 새 페이지로 전달합니다. 이 ID를 전달하면 **[!UICONTROL Analytics for Target]**(A4T)에서 기본 페이지의 [!DNL Target] 요청을 새 페이지의 [!DNL Analytics] 요청과 함께 &quot;결합&quot;할 수 있습니다. |
 
 +++
 
@@ -206,20 +206,20 @@ Safari를 사용하거나 서드파티 쿠키를 차단하는 다른 브라우�
 
 [!DNL Target]은(는) 다음 JavaScript 라이브러리를 지원합니다.
 
-* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=ko)
-* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html?lang=ko)
-* [Adobe Experience Platform 웹 SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html?lang=ko)
+* [at.js 1.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [at.js 2.x](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/at-js-implementation/at-js/how-atjs-works.html)
+* [Adobe Experience Platform 웹 SDK](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/aep-web-sdk.html)
 
 다음 표는 다양한 활동 유형을 나열하고 각 라이브러리에 대해 **[!UICONTROL 활동 QA]** 모드가 지원되는지 여부를 나타냅니다.
 
 | 활동 유형 | at.js 1.x | at.js 2.x | Platform Web SDK |
 | --- | --- | --- | --- |
-| [!UICONTROL A/B 테스트] | 예 | 예 | 예 |
-| [!UICONTROL 자동 할당] | 예 | 예 | 예 |
-| [!UICONTROL 자동 타깃팅] | 예 | 예 | 예 |
-| [!UICONTROL Automated Personalization] (AP) | 예 | 예 | 예 |
-| [!UICONTROL 경험 타기팅] (XT) | 예 | 예 | 예 |
-| [!UICONTROL 다변량 테스트] (MVT) | 예 | 예 | 예 |
-| [!UICONTROL 추천] | 예 | 예 | 예 |
+| **[!UICONTROL A/B 테스트]** | 예 | 예 | 예 |
+| **[!UICONTROL 자동 할당]** | 예 | 예 | 예 |
+| **[!UICONTROL 자동 타깃팅]** | 예 | 예 | 예 |
+| **[!UICONTROL Automated Personalization]** (AP) | 예 | 예 | 예 |
+| **[!UICONTROL 경험 타기팅]** (XT) | 예 | 예 | 예 |
+| **[!UICONTROL 다변량 테스트]** (MVT) | 예 | 예 | 예 |
+| **[!UICONTROL 추천]** | 예 | 예 | 예 |
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '456'
 ht-degree: 26%
@@ -33,7 +33,7 @@ ht-degree: 26%
 
    ![target_timeframe_dialog 이미지](assets/target_timeframe_dialog.png)
 
-1. 대상의 [!UICONTROL 시작] 및 [!UICONTROL 종료] 날짜 및 시간을 지정하십시오.
+1. 대상의 **[!UICONTROL 시작]** 및 **[!UICONTROL 종료]** 날짜 및 시간을 지정하십시오.
 
    활동의 일정에 따라 타깃팅을 시작하려면 시작 날짜를 비워 두십시오. 활동의 종료 날짜 및 시간까지 계속 타깃팅하려면 종료 날짜를 비워 두십시오.
 
@@ -51,13 +51,13 @@ ht-degree: 26%
 
    ![주/요일 분할](assets/week_and_day_parting.png)
 
-   예를 들어, [!UICONTROL 빈도] 옵션을 사용하여 콜센터가 근무하는 날 및 시간 동안에만 &quot;채팅 지금&quot; 옵션을 방문자에게 표시할 수 있습니다.
+   예를 들어, **[!UICONTROL 빈도]** 옵션을 사용하여 콜센터가 근무하는 날 및 시간 동안에만 &quot;채팅 지금&quot; 옵션을 방문자에게 표시할 수 있습니다.
 
    요일을 하나 이상 선택한 다음, 시작 및 종료 시간을 설정하십시오. 원하는 대로 추가적인 패턴을 지정하려면 **[!UICONTROL 빈도 추가]**&#x200B;를 클릭하십시오.
 
    >[!NOTE]
    >
-   >[!UICONTROL 주/요일 분할]에 대한 시간대는 GMT +/- NN:NN(으)로 표시됩니다. 여기서 NN:NN은(는) GMT로부터의 오프셋으로서, 방문자의 시간대가 아닌 계정 수준 시간대를 반영합니다. 예를 들어 태평양 일광 절약 시간제에 대한 캘리포니아 시간대는 GMT -07:00로 표시됩니다.
+   >**[!UICONTROL 주/요일 분할]**&#x200B;에 대한 시간대는 GMT +/- NN:NN(으)로 표시됩니다. 여기서 NN:NN은(는) GMT로부터의 오프셋으로서, 방문자의 시간대가 아닌 계정 수준 시간대를 반영합니다. 예를 들어 태평양 일광 절약 시간제에 대한 캘리포니아 시간대는 GMT -07:00로 표시됩니다.
 
 1. (선택 사항) 대상에 대한 추가 규칙을 설정합니다.
 
@@ -72,6 +72,6 @@ ht-degree: 26%
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-time-frame.md}}

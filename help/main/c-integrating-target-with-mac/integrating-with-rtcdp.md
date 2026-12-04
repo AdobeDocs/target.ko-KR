@@ -1,6 +1,6 @@
 ---
 keywords: Real-Time Customer Data Platform;rtcdp;개인화;aep 대상자;adobe experience platform 대상자;프로필 속성
-description: '[!DNL Target]/[!DNL Real-Time Customer Data Platform] (RTCDP) 통합을 사용하여 더 풍부한 고객 데이터와 보다 효과적인 개인화를 제공하는 방법에 대해 알아봅니다.'
+description: '[!DNL Target]/[!DNL Real-Time Customer Data Platform](RTCDP) 통합을 사용하여 더 풍부한 고객 데이터와 보다 효과적인 개인화를 제공하는 방법에 대해 알아봅니다.'
 title: Real-Time Customer Data Platform과 통합
 feature: Integrations
 role: User, Admin, Developer
@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -50,11 +50,11 @@ ht-degree: 40%
 
 [!DNL Adobe Experience Platform] 플랫폼을 기반으로 구축된 [!DNL Real-Time Customer Data Platform] (RTCDP)은 기업이 여러 엔터프라이즈 소스의 알려진 데이터와 익명 데이터를 통합할 수 있도록 지원합니다. RTCDP을 사용하면 모든 채널 및 디바이스에서 실시간으로 개인화된 고객 경험을 제공하는 데 사용할 수 있는 고객 프로필을 만들 수 있습니다.
 
-RTCDP에 대한 자세한 내용은 [Real-Time Customer Data Platform 개요](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html?lang=ko){target=_blank}를 참조하십시오.
+RTCDP에 대한 자세한 내용은 [Real-Time Customer Data Platform 개요](https://experienceleague.adobe.com/docs/experience-platform/rtcdp/overview.html){target=_blank}를 참조하십시오.
 
 >[!NOTE]
 >
->이 페이지에서는 [!DNL Target]/RTCDP 통합에 중점을 둡니다. 2026년 8월부터 Experience Platform 대상 카탈로그의 기본 **[!UICONTROL Adobe Target]** 대상은 Real-Time CDP이 없는 [!DNL Adobe Journey Optimizer]을(를) 가진 조직에서도 사용할 수 있습니다. 각 권한 유형에 사용할 수 있는 기능에 대한 자세한 내용은 [권한](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=ko#entitlement){target=_blank}을 참조하세요.
+>이 페이지에서는 [!DNL Target]/RTCDP 통합에 중점을 둡니다. 2026년 8월부터 Experience Platform 대상 카탈로그의 기본 **[!UICONTROL Adobe Target]** 대상은 Real-Time CDP이 없는 [!DNL Adobe Journey Optimizer]을(를) 가진 조직에서도 사용할 수 있습니다. 각 권한 유형에 사용할 수 있는 기능에 대한 자세한 내용은 [권한](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html#entitlement){target=_blank}을 참조하세요.
 
 주요 기능은 다음과 같습니다.
 
@@ -68,13 +68,13 @@ RTCDP에 대한 자세한 내용은 [Real-Time Customer Data Platform 개요](ht
 
 | 구현 | 솔루션 | 사용 사례 활성화됨 |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) 및 [!DNL Target] | 다음 세션 개인화 |
-| [!UICONTROL at.js] | [!DNL RTCDP] (Premium 또는 Ultimate) 및 [!DNL Target] | 다음 세션 개인화 |
-| [!UICONTROL at.js] | [!DNL RTCDP] (모든 SKU), [!DNL AAM] 및 [!DNL Target] | 다음 세션 개인화 |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager] (AAM) 및 [!DNL Target] | 다음 세션 개인화 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (Premium 또는 Ultimate) 및 [!DNL Target] | 다음 세션 개인화 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (모든 SKU), [!DNL AAM] 및 [!DNL Target] | 다음 세션 개인화 |
 | [!DNL Adobe Experience Platform Web SDK] 또는 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (모든 SKU) 및 [!DNL Target] | <ul><li>다음 세션 개인화</li><li>에지를 통한 동일 페이지 개인화</li><li>세그먼트 공유 시 적용되는 거버넌스</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK] 또는 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (모든 SKU), [!DNL AAM] 및 [!DNL Target] | <ul><li>다음 세션 개인화<ul><li>[!DNL AAM] 세그먼트</li><li>[!DNL AAM]을 통한 서드파티 세그먼트</li></ul></li><li>에지를 통한 동일 페이지 개인화<ul><li>[!DNL RTCDP] 세그먼트</li><li>세그먼트 공유 시 적용되는 거버넌스</li></ul></li></ul> |
-| [!UICONTROL at.js]와(과) [!DNL Platform Web SDK]의 혼합 | [!DNL RTCDP] (모든 SKU) 및 [!DNL Target] | <ul><li>다음 세션 개인화<ul><li>[!UICONTROL at.js]가 있는 모든 페이지의 경우</li></ul></li><li>동일 페이지 개인화<ul><li>[!DNL Platform Web SDK]가 포함된 모든 페이지의 경우</li></ul></li></ul> |
-| [!UICONTROL at.js]와(과) [!DNL Platform Web SDK]의 혼합 | [!DNL RTCDP] (모든 SKU), [!DNL AAM] 및 [!DNL Target] | <ul><li>다음 세션 개인화<ul><li>[!UICONTROL at.js]가 있는 모든 페이지의 경우</li><li>[!DNL AAM] 세그먼트</li><li>[!DNL AAM]을 통한 서드파티 세그먼트</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;와(과) [!DNL Platform Web SDK]의 혼합 | [!DNL RTCDP] (모든 SKU) 및 [!DNL Target] | <ul><li>다음 세션 개인화<ul><li>**[!UICONTROL at.js]**&#x200B;가 있는 모든 페이지의 경우</li></ul></li><li>동일 페이지 개인화<ul><li>[!DNL Platform Web SDK]가 포함된 모든 페이지의 경우</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;와(과) [!DNL Platform Web SDK]의 혼합 | [!DNL RTCDP] (모든 SKU), [!DNL AAM] 및 [!DNL Target] | <ul><li>다음 세션 개인화<ul><li>**[!UICONTROL at.js]**&#x200B;가 있는 모든 페이지의 경우</li><li>[!DNL AAM] 세그먼트</li><li>[!DNL AAM]을 통한 서드파티 세그먼트</li></ul></li></ul> |
 
 ## 세그먼트 평가 시간 {#segment-evaluation-time}
 
@@ -83,7 +83,7 @@ RTCDP에 대한 자세한 내용은 [Real-Time Customer Data Platform 개요](ht
 | 시나리오 | 에지 세그먼트 (밀리초 평가) | 스트리밍 세그먼트 (분 평가) | 배치 세그먼트 평가 |
 | --- | --- | --- | --- |
 | DNL [!DNL Adobe Experience Platform] SDK의 이벤트/데이터 | 예 | 예 | 해당 사항 없음 |
-| [!UICONTROL at.js]의 이벤트 | 아니오 | 예 | 해당 사항 없음 |
+| **[!UICONTROL at.js]**&#x200B;의 이벤트 | 아니오 | 예 | 해당 사항 없음 |
 | [!DNL Target Mobile] SDK 이벤트 | 아니오 | 예 | 해당 사항 없음 |
 | 배치 업로드 이벤트 | 아니요 | 아니오 | 예 |
 | 오프라인 데이터 이벤트 (스트림) | 아니오 | 예 | 예 |
@@ -131,11 +131,11 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 자세한 내용은 다음 주제를 참조하십시오.
 
 * [대상 릴리스 노트](https://experienceleague.adobe.com/docs/experience-platform/release-notes/latest.html?lang=ko#destinations){target=_blank}
-* [동일 페이지 및 다음 페이지 개인화를 위한 개인화 대상 구성](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/configure-personalization-destinations.html?lang=ko){target=_blank}
-* [Adobe Target 연결](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html?lang=ko){target=_blank}
+* [동일 페이지 및 다음 페이지 개인화를 위한 개인화 대상 구성](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/configure-personalization-destinations.html){target=_blank}
+* [Adobe Target 연결](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html){target=_blank}
 * [속성 매핑](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=ko#map-attributes){target=_blank}
-* [Edge 개인화 대상에 대한 대상자 활성화](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html?lang=ko){target=_blank}
-* [&#x200B; [!DNL Adobe Target]  및 사용자 지정 Personalization 대상을 통한 동일 페이지 및 다음 페이지 개인화](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=ko#same-next-page-personalization){target=_blank}
+* [Edge 개인화 대상에 대한 대상자 활성화](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html){target=_blank}
+* [ [!DNL Adobe Target]  및 사용자 지정 Personalization 대상을 통한 동일 페이지 및 다음 페이지 개인화](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=en#same-next-page-personalization){target=_blank}
 
 ## 비디오 및 블로그 게시물 {#videos-blogs}
 
@@ -145,9 +145,9 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 
 이 비디오는 [!DNL Real-Time Customer Data Platform] 및 [!DNL Adobe Target]을(를) 사용하여 다음 히트를 개인화하는 방법을 보여 줍니다. [!DNL Real-Time CDP]의 [!DNL Adobe Target] 대상을 사용하면 거버넌스 및 개인 정보 보호 지원을 통해 동일한 페이지 개인화 및 다음 페이지 개인화에 [!DNL Adobe Target]의 [!DNL Experience Platform] 세그먼트를 사용할 수 있습니다.
 
-자세한 내용은 [Real-Time CDP 및 Adobe Target을 사용한 다음 히트 개인화](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=ko){target=_blank}를 참조하십시오.
+자세한 내용은 [Real-Time CDP 및 Adobe Target을 사용한 다음 히트 개인화](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html){target=_blank}를 참조하십시오.
 
->[!VIDEO](https://video.tv.adobe.com/v/342980?captions=kor&quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
 
 +++
 
@@ -155,7 +155,7 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 
 이 비디오는 [!DNL Real-Time CDP]에서 [!DNL Target]&#x200B;(으)로 세그먼트 및 프로필 특성 전송을 시작하기 위해 [!DNL Real-Time Customer Data Platform]에서 [!DNL Adobe Target] 대상을 구성하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3449800/?captions=kor&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 
 이 비디오는 [!DNL Adobe Real-Time Customer Data Platform]에서 [!DNL Adobe Target]&#x200B;(으)로 세그먼트 및 프로필 특성을 활성화하여 웹 사이트, 모바일 앱 및 기타 디지털 속성에 실시간으로 개인화된 콘텐츠를 표시하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3447362/?captions=kor&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 
 이 비디오는 [!DNL Adobe Target]의 [!DNL Real-Time Customer Data Platform] 세그먼트를 사용하여 웹 사이트 및 모바일 앱에서 개인화된 경험을 전달하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3446834/?captions=kor&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 
 이 비디오는 [!DNL Adobe Target]에서 [!DNL Adobe Real-Time Customer Data Platform] 프로필 속성을 사용하여 웹 사이트 및 모바일 앱에서 개인화된 경험을 전달하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3451900/?captions=kor&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
 
 +++
 

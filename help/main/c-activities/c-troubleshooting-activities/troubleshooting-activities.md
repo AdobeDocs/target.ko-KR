@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '929'
 ht-degree: 7%
@@ -167,7 +167,7 @@ ht-degree: 7%
 [!DNL Target]에서 사용자로 추가된 후 활동을 만들려면 **[!UICONTROL 승인자]** 역할이 필요합니다.
 
 * 계정 관리자에게 승인자로 지정해 달라고 요청하십시오.
-* 관리자인 경우 [!DNL Target]의 **[!UICONTROL 관리]** > **[!UICONTROL 사용자]**&#x200B;에서 자신에게 **[!UICONTROL 승인자]** 역할을 지정하십시오. [자신에게 승인자 역할 할당](/help/main/administrating-target/start-target.md#task_15CAA437A71444E2932B333D5E66A3C7)을 참조하세요.
+* 관리자인 경우 [!DNL Target]의 **[!UICONTROL 관리]** > **[!UICONTROL 사용자]**&#x200B;에서 자신에게 **[!UICONTROL 승인자]** 역할을 지정하십시오. [자신에게 승인자 역할 할당](/help/main/administrating-target/start-target.md#assign-approver)을 참조하세요.
 
 +++
 
