@@ -90,7 +90,7 @@ ht-degree: 16%
 | 주문 금액 | 주문 mbox를 삽입한 경우 사용할 수 있습니다. |
 | 주문 플래그 | 중복 또는 예외적인 주문을 나타냅니다. 주문이 예외로 플래그가 지정된 시기를 결정하는 규칙에 대해서는 [예외적인 값 제외](/help/main/c-reports/c-report-settings/excluding-extreme-orders.md#exclude-extreme-values)를 참조하십시오. |
 | 제품 ID | 쉼표로 연결된 제품 ID의 총 길이는 255자를 초과할 수 없습니다. 그렇지 않으면 ID가 보고서에 제대로 표시되지 않습니다. 예를 들어 주문에 ID가 &quot;aa, bb&quot;인 제품이 있다면 총 길이는 &quot;aa,bb&quot; = 5입니다. |
-| 경험 | **[!UICONTROL A/B 테스트]**, **[!UICONTROL 경험 타깃팅]**(XT) 및 **[!UICONTROL 다변량 테스트]**(MVT) 활동에 대한 **[!UICONTROL 주문 세부 사항]** 보고서에서 **[!UICONTROL 경험]** 열에 경험 `localId`이(가) 포함됩니다. 이것은 오퍼 토큰에 있는 `$campaign.recipe.id`의 값 출력입니다.<br>**[!UICONTROL Automated Personalization ]**(AP) 활동에**[!UICONTROL &#x200B;경험&#x200B;]**열이 없습니다.**[!UICONTROL &#x200B;알고리즘 이름&#x200B;]**열은 [!DNL Target]의 다른 곳에 표시된 대로 &quot;통제&quot; 및 &quot;타깃팅된&quot; 용어로 대체되었습니다.<br>**[!UICONTROL 권장 사항]** 활동은 영향을 받지 않았습니다. |
+| 경험 | **[!UICONTROL A/B 테스트]**, **[!UICONTROL 경험 타깃팅]**(XT) 및 **[!UICONTROL 다변량 테스트]**(MVT) 활동에 대한 **[!UICONTROL 주문 세부 사항]** 보고서에서 **[!UICONTROL 경험]** 열에 경험 `localId`이(가) 포함됩니다. 이것은 오퍼 토큰에 있는 `$campaign.recipe.id`의 값 출력입니다.<br>**[!UICONTROL Automated Personalization &#x200B;]**(AP) 활동에&#x200B;**[!UICONTROL &#x200B;경험&#x200B;]**&#x200B;열이 없습니다.**[!UICONTROL &#x200B;알고리즘 이름&#x200B;]**&#x200B;열은 [!DNL Target]의 다른 곳에 표시된 대로 &quot;통제&quot; 및 &quot;타깃팅된&quot; 용어로 대체되었습니다.<br>**[!UICONTROL 권장 사항]** 활동은 영향을 받지 않았습니다. |
 
 >[!NOTE]
 >

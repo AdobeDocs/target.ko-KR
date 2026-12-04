@@ -46,7 +46,7 @@ ht-degree: 19%
 
 >[!ENDSHADEBOX]
 
-두 개의 전문 보고서는 **[!UICONTROL AP(Automated Personalization]**) 및 AT(Auto-Target ]**) 활동인 [**[!UICONTROL 자동화된 세그먼트]** 보고서](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) 및 [**[!UICONTROL 중요 특성&#x200B;]**보고서](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)의 사용자가 사용할 수 있습니다.**[!UICONTROL  AP 및 AT 활동 이면의 [!DNL Target] 개인화 모델이 방문자 트래픽을 개인화하는 방법에 대한 자세한 정보를 제공합니다. [Random Forest 알고리즘](/help/main/c-activities/t-automated-personalization/algo-random-forest.md)은(는) 이러한 모델의 기본입니다.
+두 개의 전문 보고서는 **[!UICONTROL AP(Automated Personalization]**) 및 AT(Auto-Target **) 활동인 [**&#x200B;[!UICONTROL 자동화된 세그먼트] **&#x200B; 보고서](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md) 및 [**&#x200B;[!UICONTROL 중요 특성&#x200B;]&#x200B;**보고서](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md)의 사용자가 사용할 수 있습니다.** AP 및 AT 활동 이면의 [!DNL Target] 개인화 모델이 방문자 트래픽을 개인화하는 방법에 대한 자세한 정보를 제공합니다. [Random Forest 알고리즘](/help/main/c-activities/t-automated-personalization/algo-random-forest.md)은(는) 이러한 모델의 기본입니다.
 
 두 개의 **[!UICONTROL Personalization Insights]** 보고서를 사용할 수 있습니다.
 

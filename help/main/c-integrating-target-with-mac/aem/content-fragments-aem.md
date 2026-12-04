@@ -79,7 +79,7 @@ ht-degree: 13%
 
 ### 활동에서 콘텐츠 조각 사용 {#consume-fragments}
 
-**[!UICONTROL 콘텐츠 조각]**&#x200B;은(는) [양식 기반 경험 작성기](/help/main/c-experiences/form-experience-composer.md)만 사용하여 [!DNL Target] 활동에서 사용할 수 있습니다. **[!UICONTROL 콘텐츠 조각]**&#x200B;이(가) [!DNL Target]에서 JSON으로 내보내지고 [VEC](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md)을(를) 사용하여 만든 활동에서 사용할 수 없으므로 *VEC(시각적 경험 작성기&#x200B;]**)를 사용하여 [!DNL Target] 활동에서**[!UICONTROL 사용할 수 없습니다*.
+**[!UICONTROL 콘텐츠 조각]**&#x200B;은(는) [양식 기반 경험 작성기](/help/main/c-experiences/form-experience-composer.md)만 사용하여 [!DNL Target] 활동에서 사용할 수 있습니다. **[!UICONTROL 콘텐츠 조각]**&#x200B;이(가) [!DNL Target]에서 JSON으로 내보내지고 [VEC](/help/main/c-experiences/c-visual-experience-composer/visual-experience-composer.md)을(를) 사용하여 만든 활동에서 사용할 수 없으므로 *VEC(시각적 경험 작성기&#x200B;**)를 사용하여 [!DNL Target] 활동에서**&#x200B;사용할 수 없습니다*.
 
 >[!TIP]
 >

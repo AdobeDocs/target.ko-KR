@@ -1,6 +1,6 @@
 ---
 keywords: Real-Time Customer Data Platform;rtcdp;개인화;aep 대상자;adobe experience platform 대상자;프로필 속성
-description: '[!DNL Target]/[!DNL Real-Time Customer Data Platform](RTCDP) 통합을 사용하여 더 풍부한 고객 데이터와 보다 효과적인 개인화를 제공하는 방법에 대해 알아봅니다.'
+description: '[!DNL Target]/[!DNL Real-Time Customer Data Platform] (RTCDP) 통합을 사용하여 더 풍부한 고객 데이터와 보다 효과적인 개인화를 제공하는 방법에 대해 알아봅니다.'
 title: Real-Time Customer Data Platform과 통합
 feature: Integrations
 role: User, Admin, Developer
@@ -135,7 +135,7 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 * [Adobe Target 연결](https://experienceleague.adobe.com/docs/experience-platform/destinations/catalog/personalization/adobe-target-connection.html){target=_blank}
 * [속성 매핑](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-profile-request-destinations.html?lang=ko#map-attributes){target=_blank}
 * [Edge 개인화 대상에 대한 대상자 활성화](https://experienceleague.adobe.com/docs/experience-platform/destinations/ui/activate/activate-edge-personalization-destinations.html){target=_blank}
-* [ [!DNL Adobe Target]  및 사용자 지정 Personalization 대상을 통한 동일 페이지 및 다음 페이지 개인화](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=en#same-next-page-personalization){target=_blank}
+* [&#x200B; [!DNL Adobe Target]  및 사용자 지정 Personalization 대상을 통한 동일 페이지 및 다음 페이지 개인화](https://experienceleague.adobe.com/docs/experience-platform/destinations/destinations-faq.html?lang=en#same-next-page-personalization){target=_blank}
 
 ## 비디오 및 블로그 게시물 {#videos-blogs}
 

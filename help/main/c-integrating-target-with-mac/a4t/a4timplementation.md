@@ -1,6 +1,6 @@
 ---
 keywords: A4T;Adobe Analytics;Analytics 기반 활동;Analytics 보고서 세트;보고서 세트;Analytics Target 통합;보고서 세트 구성;at.js;atjs;adobe experience platform web sdk;aep web sdk;platform web sdk
-description: Adobe [!DNL Target] 및 Adobe Analytics에서 Analytics for [!DNL Target](A4T)을 구현하는 데 필요한 단계를 알아봅니다.
+description: Adobe [!DNL Target] 및 Adobe Analytics에서 Analytics for [!DNL Target] (A4T)을 구현하는 데 필요한 단계를 알아봅니다.
 title: '[!DNL Target] 구현에 대한 분석'
 feature: Analytics for Target (A4T)
 role: Admin, Developer

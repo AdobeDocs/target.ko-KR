@@ -53,8 +53,8 @@ ht-degree: 5%
    |--- |--- |
    | **[!UICONTROL 테이블 보기]**( ![테이블 보기 아이콘](/help/main/assets/icons/Table.svg) ) | 보고서를 표로 표시합니다. [테이블 보기](#table-view)를 참조하세요. |
    | **[!UICONTROL 그래프 보기]**( ![그래프 보기 아이콘](/help/main/assets/icons/GraphTrend.svg) ) | 보고서를 그래프로 표시합니다. [그래프 보기](#graph-view)를 참조하세요. |
-   | **[!UICONTROL 자동화된 세그먼트]**( ![자동화된 세그먼트 보고서](/help/main/assets/icons/AutomatedSegment.svg) ) | [**[!UICONTROL 자동화된 세그먼트&#x200B;]**보고서](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). |
-   | **[!UICONTROL 중요 특성]**( ![중요 특성 아이콘](/help/main/assets/icons/ViewList.svg) ) | [**[!UICONTROL 중요 특성&#x200B;]**보고서](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). |
+   | **[!UICONTROL 자동화된 세그먼트]**( ![자동화된 세그먼트 보고서](/help/main/assets/icons/AutomatedSegment.svg) ) | [**[!UICONTROL 자동화된 세그먼트&#x200B;]**&#x200B;보고서](/help/main/c-reports/c-personalization-insights-reports/automated-segments-report.md). |
+   | **[!UICONTROL 중요 특성]**( ![중요 특성 아이콘](/help/main/assets/icons/ViewList.svg) ) | [**[!UICONTROL 중요 특성&#x200B;]**&#x200B;보고서](/help/main/c-reports/c-personalization-insights-reports/important-attributes-report.md). |
 
 ## 표 보기 {#table-view}
 

@@ -183,7 +183,7 @@ JavaScript 대상은 [!DNL Target Classic] UI에서 더 이상 사용되지 않�
 
   ![휴대폰이 아님](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **브라우저가 iPad과 일치하지 않음**: **[!UICONTROL 모바일]** > **[!UICONTROL 장치 공급업체]** **[!UICONTROL 이(가)**[!UICONTROL &#x200B;모바일&#x200B;]**>**[!UICONTROL &#x200B;태블릿임&#x200B;]**이(가) 포함된 Or 컨테이너와]** **[!UICONTROL Apple]**&#x200B;이(가) 일치하지 않습니다&#x200B;**[!UICONTROL false]**.
+* **브라우저가 iPad과 일치하지 않음**: **[!UICONTROL 모바일]** > **[!UICONTROL 장치 공급업체]** **[!UICONTROL 이(가)**&#x200B;[!UICONTROL &#x200B;모바일&#x200B;]&#x200B;**>**&#x200B;[!UICONTROL &#x200B;태블릿임&#x200B;]&#x200B;**이(가) 포함된 Or 컨테이너와]** **[!UICONTROL Apple]**&#x200B;이(가) 일치하지 않습니다&#x200B;**[!UICONTROL false]**.
 
   ![태블릿 아님](/help/main/r-release-notes/assets/tablet-false.png)
 

@@ -99,7 +99,7 @@ ht-degree: 9%
 >
 >[!DNL Recommendations] 사용자는 호스트가 호스트 그룹을 전환할 경우 자신들의 행동 데이터베이스와 제품 데이터베이스를 다시 구축해야 합니다.
 >
-> [!DNL Adobe Experience Platform] 데이터 스트림](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}에 [기본 환경이 지정된 경우 이 설정은 [!DNL Target]의 설정을 무시합니다.
+> [!DNL Adobe Experience Platform] 데이터 스트림[&#128279;](https://experienceleague.adobe.com/docs/experience-platform/datastreams/configure.html?lang=en#target){target=_blank}에 기본 환경이 지정된 경우 이 설정은 [!DNL Target]의 설정을 무시합니다.
 
 ## [!BADGE Premium]{type=Positive url="/help/main/c-intro/intro.md#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."} 권장 사항: 환경(호스트 그룹)별로 컬렉션 및 제외 필터링 {#recs-environment}
 

@@ -1,6 +1,6 @@
 ---
 keywords: 추천
-description: Analytics for [!DNL Target](A4T)에 대한 구현 요구 사항과 이 통합을 구현하기 전에 고려해야 할 사항에 대해 알아봅니다.
+description: Analytics for [!DNL Target] (A4T)에 대한 구현 요구 사항과 이 통합을 구현하기 전에 고려해야 할 사항에 대해 알아봅니다.
 title: at.js로 A4T를 구현하기 전
 feature: Analytics for Target (A4T)
 role: Admin, Developer
