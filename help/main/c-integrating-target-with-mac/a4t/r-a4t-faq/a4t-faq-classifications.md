@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '343'
 ht-degree: 7%
@@ -33,7 +33,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL 분류 가져오기]를 사용하여 분류를 다운로드한 후 `post_tnt_action` 값을 활동 이름과 일치시킬 수 있습니다. 이 페이지에서는 TNT 문자열의 생성 방법과 형식을 설명합니다.
+**[!UICONTROL 분류 가져오기]**&#x200B;를 사용하여 분류를 다운로드한 후 `post_tnt_action` 값을 활동 이름과 일치시킬 수 있습니다. 이 페이지에서는 TNT 문자열의 생성 방법과 형식을 설명합니다.
 
 ## 분류 다운로드
 
@@ -50,7 +50,7 @@ TNT 문자열의 형식은 활동 유형에 따라 다릅니다.
 | 표준 **[!UICONTROL A/B 테스트]** 및 **[!UICONTROL 경험 타깃팅]**(XT) | `activityID:experienceID:targettype\|event` |
 | **[!UICONTROL 자동 할당]** 및 **[!UICONTROL 자동 타겟]** | `activityId:experienceId:targettype:algorithmId\|event` |
 
-`targettype` 및 `algorithmId` 값은 [!UICONTROL 자동 할당] 및 [!UICONTROL 자동 타겟] 활동에 사용되는 내부 식별자입니다.
+`targettype` 및 `algorithmId` 값은 **[!UICONTROL 자동 할당]** 및 **[!UICONTROL 자동 타겟]** 활동에 사용되는 내부 식별자입니다.
 
 `event` 값은 다음 중 하나입니다.
 

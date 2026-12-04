@@ -12,7 +12,7 @@ product_v2:
 feature_v2:
   - id: e8a43148-398f-56c7-9433-6564f96999c2
     internal-label: Reports
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '914'
 ht-degree: 59%
@@ -23,11 +23,11 @@ ht-degree: 59%
 
 >[!NOTE]
 >
->이 기능은 [!UICONTROL 테이블] 보기에서 보고서를 볼 때만 사용할 수 있습니다. 이 기능은 [Analytics를 보고 소스로 사용(A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)하는 활동에는 사용할 수 없습니다.
+>이 기능은 **[!UICONTROL 테이블]** 보기에서 보고서를 볼 때만 사용할 수 있습니다. 이 기능은 [Analytics를 보고 소스로 사용(A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)하는 활동에는 사용할 수 없습니다.
 
 ## 데이터 해석 {#section_62C0D7E76F3D49A7B3C371C82AEF27D5}
 
-다음 그림은 [!UICONTROL 상승도 한계 및 신뢰 수준] 정보를 보여줍니다.
+다음 그림은 **[!UICONTROL 상승도 한계 및 신뢰 수준]** 정보를 보여줍니다.
 
 ![평균 리프트 및 신뢰 수준 보고서](/help/main/c-reports/c-report-settings/assets/lift-screenshot-new.png)
 
@@ -122,6 +122,6 @@ ht-degree: 59%
 경우에 따라 [!DNL Target]에 리프트 경계가 표시되지 않습니다.
 
 * 어떤 활동에 대해서든 방문 또는 방문자의 총 수가 30 미만일 때 표시되지 않습니다.
-* [!UICONTROL 자동 할당] 활동의 경우 한 경험이 60% 신뢰도에 도달할 때까지 상승도 경계가 표시되지 않습니다.
+* **[!UICONTROL 자동 할당]** 활동의 경우 한 경험이 60% 신뢰도에 도달할 때까지 상승도 경계가 표시되지 않습니다.
 
 {{$include /help/_includes/do-not-localize/c-reports/ai-augmented-c-report-settings-average-lift-bounds-and-confidence-interval.md}}

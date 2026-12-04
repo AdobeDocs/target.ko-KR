@@ -22,7 +22,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '3560'
 ht-degree: 10%
@@ -39,7 +39,7 @@ ht-degree: 10%
 
 +++ API를 통해 만든 [!DNL Recommendations]개의 개체가 [!DNL Target] UI에 표시됩니까?
 
-예. API를 통해 만든 [!UICONTROL 권장 사항] 개체(**[!UICONTROL 기준]**, **[!UICONTROL 디자인]**, **[!UICONTROL 컬렉션]**, **[!UICONTROL 제외]**)는 UI에서 사용할 수 있으며 API 또는 [!DNL Target] UI를 통해 편집할 수 있습니다.
+예. API를 통해 만든 **[!UICONTROL 권장 사항]** 개체(**[!UICONTROL 기준]**, **[!UICONTROL 디자인]**, **[!UICONTROL 컬렉션]**, **[!UICONTROL 제외]**)는 UI에서 사용할 수 있으며 API 또는 [!DNL Target] UI를 통해 편집할 수 있습니다.
 
 +++
 
@@ -163,7 +163,7 @@ ht-degree: 10%
 호환되지 않는 기준 필터링 옵션이 강조 표시된 ![권장 사항 설정 페이지](assets/recs_settings_filter.png)
 
 * **[!UICONTROL 호환되지 않는 기준 필터링]** 설정이 사용되지 않는 경우 [!DNL Target]이(가) 알고리즘 선택기에서 알고리즘을 필터링하지 않고 모든 알고리즘이 표시됩니다.
-* 이 설정을 사용하면 [!UICONTROL VEC(시각적 경험 작성기) &#x200B;] 활동에서 [!DNL Target]이(가) 선택한 위치에서 entityId와 범주 ID를 읽습니다. 그러면 각 값이 해당 위치에 있는 경우 `currentItem|currentCategory`을(를) 기반으로 하는 알고리즘을 표시합니다. 따라서 선택한 위치와 호환되는 알고리즘만 기본적으로 알고리즘 선택기에 표시됩니다. 기준을 선택하는 동안 **[!UICONTROL 호환]** 확인란 선택을 취소하여 호환되지 않는 알고리즘을 계속 볼 수 있습니다.
+* 이 설정을 사용하면 **[!UICONTROL VEC(시각적 경험 작성기)]** 활동에서 [!DNL Target]이(가) 선택한 위치에서 entityId와 범주 ID를 읽습니다. 그러면 각 값이 해당 위치에 있는 경우 `currentItem|currentCategory`을(를) 기반으로 하는 알고리즘을 표시합니다. 따라서 선택한 위치와 호환되는 알고리즘만 기본적으로 알고리즘 선택기에 표시됩니다. 기준을 선택하는 동안 **[!UICONTROL 호환]** 확인란 선택을 취소하여 호환되지 않는 알고리즘을 계속 볼 수 있습니다.
 
   ![호환 확인란이 강조 표시된 기준 선택 화면](assets/compatible_checkbox.png)
 
@@ -176,7 +176,7 @@ ht-degree: 10%
 
 >[!NOTE]
 >
->**[!UICONTROL 호환되지 않는 기준 필터링]** 설정은 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)에서 만들어진 활동에만 적용됩니다. [!DNL Target]에 위치 컨텍스트가 없으므로 이 설정은 **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;에서 만들어진 활동에는 적용되지 않습니다.
+>**[!UICONTROL 호환되지 않는 기준 필터링]** 설정은 **[!UICONTROL 시각적 경험 작성기]**(VEC)에서 만들어진 활동에만 적용됩니다. [!DNL Target]에 위치 컨텍스트가 없으므로 이 설정은 **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;에서 만들어진 활동에는 적용되지 않습니다.
 
 +++
 
@@ -351,7 +351,7 @@ names.push("$escaper.escapeJavaScript($entity4.name)")
 
 ## 알려진 문제 {#known-issues}
 
-다음은 [!UICONTROL 권장 사항] 활동에 대한 알려진 문제입니다.
+다음은 **[!UICONTROL 권장 사항]** 활동에 대한 알려진 문제입니다.
 
 * [!DNL Target]이(가) `getOffer()`과(와) 함께 JSON 오퍼를 반환하면 JSON 형식을 반환합니다. 그러나 JSON [!DNL Recommendations] 디자인은 HTML 형식을 반환합니다.
 * 피드나 API를 통해 업데이트를 받지 못한 후 60일이 지나면 만료된 엔티티가 올바르게 만료됩니다. 그러나 만료된 엔터티는 만료 후 **[!UICONTROL 카탈로그 검색]** 인덱스에서 제거되지 않습니다. 피드 또는 API를 통해 삭제된 엔터티도 현재 **[!UICONTROL 카탈로그 검색]** 색인에서 제거되지 않습니다. (IRI-857)

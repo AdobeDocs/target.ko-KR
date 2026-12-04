@@ -1,7 +1,7 @@
 ---
 keywords: 설정;설정;설정;설정;관리
 description: 환경 설정, 구현, 사용자 관리, 속성, Scene7 구성, 호스트 관리 및 응답 토큰을 포함하여 Adobe Target을 설정합니다.
-title: Target을 관리하려면 어떻게 해야 합니까?
+title: '[!DNL Target] 관리 시작'
 feature: Administration & Configuration
 role: Admin
 exl-id: 89023213-b109-4d07-af4e-4b8da481806d
@@ -30,21 +30,27 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: de439134b0ee5aa795ae255bba852b9b6f10da12
+source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
 workflow-type: tm+mt
-source-wordcount: '240'
-ht-degree: 5%
+source-wordcount: '250'
+ht-degree: 4%
 ---
-# [!DNL Target] 관리 시작
+# [!DNL Target] 관리 시작 {#administer-target}
 
-**[!UICONTROL 관리]**&#x200B;를 사용하여 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC), 보고, 배달 인프라, 액세스 제어 및 [!DNL Recommendations]에 대한 계정 전체 기본값을 구성하십시오.
+>[!BEGINSHADEBOX]
 
-[!DNL Target]을(를) 처음 설정하는 경우 [관리자 첫 번째 단계](/help/main/administrating-target/start-target.md)로 시작합니다. 업데이트된 인터페이스에서 **[!UICONTROL 관리]**&#x200B;를 찾는 데 도움이 필요하면 [UI 이해 [!DNL Target] 를 참조하십시오](/help/main/c-intro/understand-the-target-ui.md).
+**이 페이지에서:** **[!UICONTROL 관리]** 설정을 찾을 수 있는 위치와 각 탭이 구성하는 내용을 알아봅니다.
 
-관리 페이지를 열려면 상단 메뉴 모음에서 **[!UICONTROL 관리]**&#x200B;를 클릭한 다음 왼쪽에서 원하는 탭을 클릭합니다.
+>[!ENDSHADEBOX]
+
+**[!UICONTROL 관리]**&#x200B;를 사용하여 **[!UICONTROL 시각적 경험 작성기]**(VEC), 보고, 배달 인프라, 액세스 제어 및 [!DNL Recommendations]에 대한 계정 전체 기본값을 구성하십시오.
+
+[!DNL Target]을(를) 처음 설정할 때 [관리자 첫 번째 단계](/help/main/administrating-target/start-target.md)(으)로 시작합니다. 업데이트된 인터페이스에서 **[!UICONTROL 관리]**&#x200B;를 찾는 데 도움이 필요하면 [UI 이해 [!DNL Target] 를 참조하십시오](/help/main/c-intro/understand-the-target-ui.md).
+
+관리 페이지를 열려면 상단 메뉴 모음에서 **[!UICONTROL 관리]**&#x200B;를 클릭한 다음 왼쪽의 탭을 클릭합니다.
 
 | 관리 탭 | 설명 |
-| --- | --- |
+|---|---|
 | [시각적 경험 작성기](/help/main/administrating-target/visual-experience-composer-set-up.md) | VEC에서 경험을 작성할 때 사용되는 기본 페이지 URL 및 옵션을 설정합니다. |
 | [보고](/help/main/administrating-target/reporting.md) | 조직의 보고 솔루션, 시간대, 통화 및 기타 보고 기본값을 선택합니다. [매출 상승도 평가](/help/main/administrating-target/r-target-account-preferences/estimating-lift-in-revenue.md)도 참조하세요. |
 | [Scene7 구성](/help/main/administrating-target/scene7-settings.md) | 오퍼 및 경험에서 이미지 전달을 위해 [!DNL Dynamic Media]&#x200B;(Scene7)을(를) 연결합니다. |
@@ -54,5 +60,5 @@ ht-degree: 5%
 | [허용 목록에추가된 URL](/help/main/administrating-target/allowlisted-urls.md) | 원격 오퍼 및 관련 유효성 검사에 대한 신뢰할 수 있는 URL 패턴을 관리합니다. |
 | [응답 토큰](/help/main/administrating-target/response-tokens.md) | 디버깅 및 통합을 위해 [!DNL Target] 응답에 프로필 및 활동 데이터를 포함합니다. |
 | [속성](/help/main/administrating-target/c-user-management/property-channel/property-channel.md) | 작업 공간을 만들고 Enterprise 역할을 할당합니다([Target Premium](/help/main/c-intro/intro.md#premium)만). |
-| [사용자 &#x200B;](/help/main/administrating-target/c-user-management/user-management.md) | 사용자를 추가하고 [!DNL Target]개의 역할 및 권한을 할당하십시오. |
+| [사용자 &#x200B;](/help/main/administrating-target/c-user-management/c-user-management/user-management.md) | 사용자를 추가하고 [!DNL Target]개의 역할 및 권한을 할당하십시오. |
 | [추천](/help/main/administrating-target/recommendations-settings.md) | [!DNL Recommendations] 활동에 대한 기본 설정을 구성하십시오. |

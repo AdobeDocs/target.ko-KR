@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1007'
 ht-degree: 49%
@@ -51,11 +51,11 @@ Target은 활동을 만드는 동안 대상 URL 타깃팅을 사용하는지 또
 
 URL의 대상 타겟팅 외에 쿼리에 있을 수 있는 특정 값을 지정할 수도 있습니다.
 
-[!UICONTROL 템플릿 규칙]을 통해 추가된 대상자 URL 타겟팅 및 URL 타겟팅은 URL 타겟팅으로 평가됩니다(아래 URL 타겟팅 참조).
+**[!UICONTROL 템플릿 규칙]**&#x200B;을 통해 추가된 대상자 URL 타겟팅 및 URL 타겟팅은 URL 타겟팅으로 평가됩니다(아래 URL 타겟팅 참조).
 
 ### URL 타겟팅 {#url-targeting}
 
-대상을 만드는 동안 URL 타깃팅을 적용하려면 **[!UICONTROL 사이트 페이지]**&#x200B;를 클릭하고 [!UICONTROL 대상 만들기] 창으로 끌어 놓은 다음 **[!UICONTROL 사이트 페이지]**&#x200B;를 클릭하고 첫 번째 드롭다운 목록([!UICONTROL 현재 페이지], [!UICONTROL 이전 페이지] 또는 [!UICONTROL 랜딩 페이지])에서 옵션을 선택한 다음 두 번째 드롭다운 목록에서 [!UICONTROL URL]을 선택하고 평가자를 지정한 다음 원하는 URL을 지정하십시오.
+대상을 만드는 동안 URL 타깃팅을 적용하려면 **[!UICONTROL 사이트 페이지]**&#x200B;를 클릭하고 **[!UICONTROL 대상 만들기]** 창으로 끌어 놓은 다음 **[!UICONTROL 사이트 페이지]**&#x200B;를 클릭하고 첫 번째 드롭다운 목록(**[!UICONTROL 현재 페이지]**, **[!UICONTROL 이전 페이지]** 또는 **[!UICONTROL 랜딩 페이지]**)에서 옵션을 선택한 다음 두 번째 드롭다운 목록에서 **[!UICONTROL URL]**&#x200B;을 선택하고 평가자를 지정한 다음 원하는 URL을 지정하십시오.
 
 ![사이트 페이지 > 현재 페이지 > URL](/help/main/c-target/c-troubleshooting-targets-and-audiences/assets/site-url.png)
 
@@ -92,7 +92,7 @@ URL 문자열에서 동일한 매개 변수 이름을 두 번 이상 사용하�
 
 ## 사용자가 여러 개의 적절한 대상이 있는 여러 경험을 포함하는 활동에 적합한 경우 어느 경험이 표시됩니까? {#section_94A60B11212D48FD8AB0803C6C7E7253}
 
-사용자는 활동의 [!UICONTROL 타겟] 페이지에 표시되는 첫 번째 경험/대상에 대한 자격이 있습니다.
+사용자는 활동의 **[!UICONTROL 타겟]** 페이지에 표시되는 첫 번째 경험/대상에 대한 자격이 있습니다.
 
 예를 들어 경험/대상이 창을 경험 A로, iOS을 경험 B로, 캘리포니아를 경험 C로 나열한다고 가정해 보겠습니다. Windows 장치를 사용하는 캘리포니아 출신의 사용자는 경험 A(Windows 대상자)와 경험 C(캘리포니아 대상자) 모두에 대한 자격이 있습니다. 타겟 페이지의 목록에서 경험 A가 경험 C의 위에 표시되므로 이 사용자에게는 경험 A가 표시됩니다.
 
@@ -108,7 +108,7 @@ URL 문자열에서 동일한 매개 변수 이름을 두 번 이상 사용하�
 
 ## 모든 프로필 매개 변수가 [!DNL Target] 사용자 인터페이스에 표시되지 않는 이유는 무엇입니까? {#section_3CD947D15C984EE9AD19550220E0E8BD}
 
-[!DNL Target]의 mbox 호출당 고유한 프로필 속성 제한은 50개입니다. [!DNL Target]에 50개가 넘는 프로필 특성을 전달해야 하는 경우 [!UICONTROL 프로필 업데이트] API 메서드를 사용하여 전달할 수 있습니다. 자세한 내용은 Adobe Target API 설명서의 [프로필 업데이트](https://developers.adobetarget.com/api/#authentication-tokens)를 참조하십시오.
+[!DNL Target]의 mbox 호출당 고유한 프로필 속성 제한은 50개입니다. [!DNL Target]에 50개가 넘는 프로필 특성을 전달해야 하는 경우 **[!UICONTROL 프로필 업데이트]** API 메서드를 사용하여 전달할 수 있습니다. 자세한 내용은 Adobe Target API 설명서의 [프로필 업데이트](https://developers.adobetarget.com/api/#authentication-tokens)를 참조하십시오.
 
 ## 방문자에게 표시되지 않아야 하는 AP 활동에 대한 경험이 방문자에게 표시되는 이유는 무엇입니까? {#section_41CECEAE0881446A8D9F3B016857914B}
 

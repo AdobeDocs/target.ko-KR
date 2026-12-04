@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Security
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1278'
 ht-degree: 6%
@@ -51,7 +51,7 @@ ht-degree: 6%
 
 >[!NOTE]
 >
->원격 오퍼는 **[!UICONTROL 오퍼]** > **[!UICONTROL 코드 오퍼]** 페이지 또는 [양식 기반 경험 작성기](/help/main/c-experiences/form-experience-composer.md)에서 만들 수 있습니다. 콘텐츠가 [!DNL Target] 요청 위치에 삽입되기 때문에 [!UICONTROL VEC(시각적 경험 작성기])에서 만들거나 적용할 수 없습니다. 이는 전역 [!DNL Target] 요청에 적합하지 않을 수 있습니다.
+>원격 오퍼는 **[!UICONTROL 오퍼]** > **[!UICONTROL 코드 오퍼]** 페이지 또는 [양식 기반 경험 작성기](/help/main/c-experiences/form-experience-composer.md)에서 만들 수 있습니다. 콘텐츠가 [!DNL Target] 요청 위치에 삽입되기 때문에 **[!UICONTROL VEC(시각적 경험 작성기]**)에서 만들거나 적용할 수 없습니다. 이는 전역 [!DNL Target] 요청에 적합하지 않을 수 있습니다.
 
 ## 원격 오퍼 사용 우수 사례 {#section_7718512D08E14121B6F6B8C38134F4BC}
 
@@ -71,7 +71,7 @@ ht-degree: 6%
 * 오퍼가 [!DNL Target] 요청과 동일한 도메인에 있는 경우 **[!UICONTROL 온사이트 캐시]** 옵션을 사용하면 오퍼 위치에 대한 상대 URL을 사용할 수 있습니다. 활동이 스테이징 서버에서 프로덕션으로 이동하면 URL을 수동으로 변경하지 않고도 콘텐츠에 계속 액세스할 수 있습니다.
 
 * 서버에서 동적으로 생성된 데이터가 포함된 테스트의 경우 **[!UICONTROL 온사이트 동적]** 옵션이 올바른 선택일 수 있습니다.
-* 기존 원격 오퍼 콘텐츠의 모양만 테스트하려면 [!UICONTROL 시각적 경험 작성기]를 사용하여 콘텐츠 관리 시스템에서 반환된 콘텐츠의 모양과 느낌을 변경하십시오.
+* 기존 원격 오퍼 콘텐츠의 모양만 테스트하려면 **[!UICONTROL 시각적 경험 작성기]**&#x200B;를 사용하여 콘텐츠 관리 시스템에서 반환된 콘텐츠의 모양과 느낌을 변경하십시오.
 * [원격 오퍼 선택 표](#reference_B23BEDD29DDD47709A7651AFD27E776B)를 사용하면 특정 사례에 가장 적합한 오퍼 유형을 선택할 수 있습니다. 질문이 있는 경우 계정 담당자에게 문의하십시오.
 
 ## [!UICONTROL 온사이트 캐시됨] 및 [!UICONTROL 온사이트 동적] URL {#url-type}
@@ -126,7 +126,7 @@ ht-degree: 6%
 
 ## [!UICONTROL 코드 오퍼] 페이지에서 원격 오퍼를 만듭니다. {#create-from-code-offers}
 
-[!UICONTROL 코드 오퍼] 페이지에서 만든 원격 오퍼가 CMS 또는 다른 시스템에서 호스팅되는 콘텐츠를 참조하므로 [!DNL Target]이(가) 활동에서 이 콘텐츠를 제공할 수 있습니다.
+**[!UICONTROL 코드 오퍼]** 페이지에서 만든 원격 오퍼가 CMS 또는 다른 시스템에서 호스팅되는 콘텐츠를 참조하므로 [!DNL Target]이(가) 활동에서 이 콘텐츠를 제공할 수 있습니다.
 
 1. **[!UICONTROL 오퍼]**&#x200B;를 클릭한 다음, **[!UICONTROL 코드 오퍼]** 탭을 선택합니다.
 1. **[!UICONTROL 오퍼 만들기]** > **[!UICONTROL 원격 오퍼 만들기]**&#x200B;를 클릭합니다.
@@ -135,9 +135,9 @@ ht-degree: 6%
 
 1. **[!UICONTROL 원격 오퍼 만들기]** 대화 상자에서 오퍼를 설명하는 이름을 입력합니다.
 
-   수사적 이름을 사용하면 사용자가 [!UICONTROL 오퍼] 라이브러리에서 오퍼를 빠르게 찾을 수 있습니다.
+   수사적 이름을 사용하면 사용자가 **[!UICONTROL 오퍼]** 라이브러리에서 오퍼를 빠르게 찾을 수 있습니다.
 
-1. (조건부) [[!DNL Target Premium] 계정](/help/main/c-intro/intro.md#premium)의 경우 [작업 공간](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)을(를) 선택하십시오.
+1. (조건부) [[!DNL Target Premium] 계정](/help/main/c-intro/intro.md#premium)의 경우 [작업 공간](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)을(를) 선택하십시오.
 
 1. URL 유형, **[!UICONTROL 온사이트 캐시됨]** 또는 **[!UICONTROL 온사이트 동적]**&#x200B;을(를) 선택하십시오. [온사이트 캐시 및 온사이트 동적 URL](#url-type)을(를) 참조하십시오.
 
@@ -163,9 +163,9 @@ ht-degree: 6%
 
 1. 오퍼를 설명하는 이름을 입력합니다.
 
-   수사적 이름을 사용하면 사용자가 [!UICONTROL Assets] 라이브러리에서 오퍼를 빠르게 찾을 수 있습니다.
+   수사적 이름을 사용하면 사용자가 **[!UICONTROL Assets]** 라이브러리에서 오퍼를 빠르게 찾을 수 있습니다.
 
-1. (조건부) [[!DNL Target Premium] 계정](/help/main/c-intro/intro.md#premium)의 경우 [작업 공간](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#section_B82EB409B67C4D9D9D20CE30E48DB1DC)을(를) 선택하십시오.
+1. (조건부) [[!DNL Target Premium] 계정](/help/main/c-intro/intro.md#premium)의 경우 [작업 공간](/help/main/administrating-target/c-user-management/property-channel/properties-overview.md#create-workspace)을(를) 선택하십시오.
 
 1. URL 유형, **[!UICONTROL 온사이트 캐시됨]** 또는 **[!UICONTROL 온사이트 동적]**&#x200B;을(를) 선택하십시오. [온사이트 캐시 및 온사이트 동적 URL](#url-type)을(를) 참조하십시오.
 
@@ -177,9 +177,9 @@ ht-degree: 6%
 
 ## 활동에서 원격 오퍼 사용 {#use-remote-offers}
 
-원격 오퍼는 경험 및 오퍼를 만들기 위한 비시각적 인터페이스인 [[!UICONTROL 양식 기반 경험 작성기]](/help/main/c-experiences/form-experience-composer.md)에 적용됩니다. 작성기는 [!UICONTROL 시각적 경험 작성기]를 사용할 수 없거나 실용적이지 않은 경우(예: 원격 오퍼를 사용하는 경험 만들기) [!UICONTROL A/B 테스트], [!UICONTROL 경험 타깃팅]&#x200B;(XT), [!UICONTROL Automated Personalization]&#x200B;(AP) 및 [!UICONTROL 권장 사항] 활동에 유용합니다. 원격 오퍼는 현재 VEC([!UICONTROL 시각적 경험 작성기])에서 적용할 수 없습니다.
+원격 오퍼는 경험 및 오퍼를 만들기 위한 비시각적 인터페이스인 [[!UICONTROL 양식 기반 경험 작성기]](/help/main/c-experiences/form-experience-composer.md)에 적용됩니다. 작성기는 **[!UICONTROL 시각적 경험 작성기]**&#x200B;를 사용할 수 없거나 실용적이지 않은 경우(예: 원격 오퍼를 사용하는 경험 만들기) **[!UICONTROL A/B 테스트]**, **[!UICONTROL 경험 타깃팅]**(XT), **[!UICONTROL Automated Personalization]**(AP) 및 **[!UICONTROL 권장 사항]** 활동에 유용합니다. 원격 오퍼는 현재 VEC(**[!UICONTROL 시각적 경험 작성기]**)에서 적용할 수 없습니다.
 
-1. [!UICONTROL 양식 기반 경험 작성기]에서 활동을 만들거나 편집합니다.
+1. **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;에서 활동을 만들거나 편집합니다.
 
    자세한 단계별 지침은 [양식 기반 경험 작성기](/help/main/c-experiences/form-experience-composer.md)를 참조하십시오.
 

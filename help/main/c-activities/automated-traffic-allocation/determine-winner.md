@@ -21,9 +21,9 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1357'
+source-wordcount: '1347'
 ht-degree: 3%
 ---
 # [!UICONTROL 자동 할당] 보고서 해석 {#interpret-auto-allocate-reports}
@@ -106,7 +106,7 @@ A/B 활동이 끝날 때 **[!UICONTROL 자동 할당]**&#x200B;은(는) 결정�
 
 **[!UICONTROL 활동]** 목록의 활동 정보 팝업에 &quot;아직 우승자 없음&quot; 및 &quot;우승자&quot; 배지가 나타납니다. 이러한 데이터는 [!DNL Analysis Workspace]의 **[!UICONTROL A4T]** 패널에 나타나지 않거나 [!DNL Target]에서 동일한 보고서를 볼 때 나타나지 않습니다. A4T **[!UICONTROL 자동 할당]** 활동에 대한 [!DNL Target] 보고서에 우승자 &quot;별&quot; 배지가 표시되면 무시하십시오.
 
-이 제한 사항과 기타 제한 사항 및 메모에 대한 자세한 내용은 [!UICONTROL 자동 할당] 및 [!UICONTROL 자동 타겟] 활동&#x200B;*에 대한* A4T 지원의 [자동 할당](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)을 참조하십시오.
+이 제한 사항과 기타 제한 사항 및 메모에 대한 자세한 내용은 [자동 할당](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md#aa)을 참조하십시오.
 
 +++
 

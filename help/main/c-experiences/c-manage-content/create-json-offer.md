@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '540'
 ht-degree: 3%
@@ -42,13 +42,13 @@ ht-degree: 3%
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL 양식 기반 경험 작성기]에서 사용할 JSON 오퍼가 [!DNL Adobe Target]의 [!UICONTROL 오퍼 라이브러리]에 만들어집니다. 양식 기반 활동에서는 SPA 프레임워크 또는 서버측 통합에서 사용하기 위해 [!DNL Target] 의사 결정에서 JSON 형식으로 오퍼를 보내야 하는 사용 사례를 지원합니다.
+**[!UICONTROL 양식 기반 경험 작성기]**&#x200B;에서 사용할 JSON 오퍼가 [!DNL Adobe Target]의 **[!UICONTROL 오퍼 라이브러리]**&#x200B;에 만들어집니다. 양식 기반 활동에서는 SPA 프레임워크 또는 서버측 통합에서 사용하기 위해 [!DNL Target] 의사 결정에서 JSON 형식으로 오퍼를 보내야 하는 사용 사례를 지원합니다.
 
 ## JSON 고려 사항
 
 다음 정보는 JSON 오퍼에 적용됩니다.
 
-* JSON 오퍼는 현재 [!UICONTROL A/B 테스트], [!UICONTROL Automated Personalization]&#x200B;(AP) 및 [!UICONTROL 경험 타깃팅]&#x200B;(XT) 활동에만 사용할 수 있습니다.
+* JSON 오퍼는 현재 **[!UICONTROL A/B 테스트]**, **[!UICONTROL Automated Personalization]**(AP) 및 **[!UICONTROL 경험 타깃팅]**(XT) 활동에만 사용할 수 있습니다.
 * JSON 오퍼는 [양식 기반 활동](/help/main/c-experiences/form-experience-composer.md)에서만 사용할 수 있습니다.
 * JSON 오퍼는 [Server Side API 및 Mobile Node.js, Java, .NET 및 Python SDK](https://experienceleague.adobe.com/ko/docs/target-dev/developer/server-side/server-side-overview){target=_blank}를 사용하여 직접 검색할 수 있습니다.
 * 브라우저에서 `setJson` 작업에 대한 작업을 필터링하여 [getOffer()](https://experienceleague.adobe.com/en/docs/target-dev/developer/client-side/at-js-implementation/functions-overview/adobe-target-getoffer){target=_blank}을(를) 통해 at.js 1.2.3 이상에서만 JSON 오퍼를 검색할 수 있습니다.
@@ -67,7 +67,7 @@ JSON 오퍼에는 [!DNL Target] 의사 결정이 SPA 프레임워크 또는 서�
 
 1. 오퍼의 이름을 입력합니다.
 
-1. (조건부) [[!DNL Target Premium] 계정](/help/main/c-intro/intro.md#premium)의 경우 [작업 공간](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#workspace)을(를) 선택하십시오.
+1. (조건부) [[!DNL Target Premium] 계정](/help/main/c-intro/intro.md#premium)의 경우 [작업 공간](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)을(를) 선택하십시오.
 1. (조건부) 프로필 속성을 선택합니다.
 
    Real-Time CDP 프로필 특성은 HTML 및 JSON 오퍼에서 사용할 수 있도록 [!DNL Target]과(와) 공유할 수 있습니다. [공유 [!DNL Target]](/help/main/c-integrating-target-with-mac/integrating-with-rtcdp.md#rtcdp-profile-attributes)와(과) Real-Time CDP 프로필 특성을 참조하십시오.
@@ -78,7 +78,7 @@ JSON 오퍼에는 [!DNL Target] 의사 결정이 SPA 프레임워크 또는 서�
 
 1. **[!UICONTROL 만들기]**&#x200B;를 클릭합니다.
 
-[!UICONTROL 오퍼] 라이브러리에 JSON 오퍼만 표시하려면 **[!UICONTROL 필터 표시]** 아이콘(![필터 표시 아이콘](/help/main/assets/icons/Filter.svg))을 클릭한 다음 **[!UICONTROL JSON 오퍼]** 확인란을 선택하십시오.
+**[!UICONTROL 오퍼]** 라이브러리에 JSON 오퍼만 표시하려면 **[!UICONTROL 필터 표시]** 아이콘(![필터 표시 아이콘](/help/main/assets/icons/Filter.svg))을 클릭한 다음 **[!UICONTROL JSON 오퍼]** 확인란을 선택하십시오.
 
 ## 작업 배열 구조 {#section_A54F7BB2B55D4B7ABCD5002E0C72D8C9}
 

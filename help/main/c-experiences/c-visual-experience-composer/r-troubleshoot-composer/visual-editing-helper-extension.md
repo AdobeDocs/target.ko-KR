@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '829'
 ht-degree: 4%
@@ -58,12 +58,12 @@ ht-degree: 4%
 * 웹 사이트가 iframe으로 되어 있습니다.
 * 고객의 QA 또는 스테이징 사이트는 내부에 있으며 네트워크 외부에서 사용할 수 없습니다.
 
-확장은 고객이 [향상된 경험 작성기](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) 또는 Requestly와 같은 타사 확장에 의존하는 이러한 사이트 로드 문제를 해결합니다.
+확장은 고객이 [향상된 경험 작성기](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) 또는 Requestly와 같은 타사 확장에 의존하는 이러한 사이트 로드 문제를 해결합니다.
 
 ## 확장의 이점
 
 * **Iframe 버스팅 헤더가 제거됨:** 확장에서 `X-Frame-Options` 및 `Content-Security-Policy`과(와) 같은 헤더를 웹 사이트에서 묵시적으로 제거하므로 복잡한 Requestly 규칙이 필요하지 않습니다.
-* **at.js 삽입:** 웹 페이지에 아직 [!DNL Target] at.js 라이브러리가 포함되지 않은 경우 확장 프로그램에서 삽입할 수 있습니다. 그런 다음 웹 사이트에 대한 경험을 작성할 수 있으며 활동을 만들고 미리보기 링크로 확인할 수 있습니다. EEC([고급 경험 작성기](/help/main/administrating-target/visual-experience-composer-set-up.md#eec))를 사용하면 확장 기능이 at.js에 삽입되지는 않지만 SameSite 쿠키 기능은 유지됩니다. 웹 페이지에서 at.js를 삽입하려면 EEC를 끕니다.
+* **at.js 삽입:** 웹 페이지에 아직 [!DNL Target] at.js 라이브러리가 포함되지 않은 경우 확장 프로그램에서 삽입할 수 있습니다. 그런 다음 웹 사이트에 대한 경험을 작성할 수 있으며 활동을 만들고 미리보기 링크로 확인할 수 있습니다. EEC([고급 경험 작성기](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings))를 사용하면 확장 기능이 at.js에 삽입되지는 않지만 SameSite 쿠키 기능은 유지됩니다. 웹 페이지에서 at.js를 삽입하려면 EEC를 끕니다.
 * **모바일 뷰포트:** [모바일 뷰포트](/help/main/c-experiences/c-visual-experience-composer/mobile-viewports.md)은(는) EEC(**[!UICONTROL 고급 경험 작성기]**) 없이도 지원됩니다.
 * **새 [!DNL Target] 고객:** 확장을 사용하면 IT 개발자가 아직 웹 사이트에 [!DNL Target]을(를) 구현하지 않은 경우에도 [!DNL Target]을(를) 실험할 수 있습니다.
 * **파트너:** 웹 사이트와 여러 고객의 [!DNL Target] 계정을 서비스하는 파트너는 서드파티 도구의 여러 규칙 대신 VEC 로드를 지원하는 단일 메커니즘을 사용할 수 있습니다.

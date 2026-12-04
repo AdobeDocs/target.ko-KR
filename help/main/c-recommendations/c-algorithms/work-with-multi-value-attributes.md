@@ -19,9 +19,9 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '502'
+source-wordcount: '498'
 ht-degree: 2%
 ---
 # 다중 값 속성 관련 작업 {#multi-value-attributes}
@@ -44,7 +44,7 @@ ht-degree: 2%
 
 [!DNL Recommendations]이(가) 다중 값 데이터를 식별하도록 하려면 JSON 배열로 전송해야 합니다.
 
-JavaScript(`targetPageParams`)의 다중 값 매개 변수에 대해서는 *사용자 지정 엔터티 특성*&#x200B;에서 [다중 값 특성 구현](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14)을 참조하십시오.
+JavaScript(`targetPageParams`)의 다중 값 매개 변수에 대해서는 [다중 값 특성 구현](/help/main/c-recommendations/c-products/custom-entity-attributes.md#section_80FEFE49E8AF415D99B739AA3CBA2A14)을 참조하십시오.
 
 CSV 파일에서 다중 값 엔티티 속성은 다음 샘플과 같이 속성 셀에서 JSON 배열로 전송됩니다.
 

@@ -27,10 +27,10 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 2f3d902f07135a6cbb9692b234b230ad6ddaafe9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1016'
-ht-degree: 24%
+source-wordcount: '1011'
+ht-degree: 23%
 ---
 # Analytics 및 [!DNL Target] 통합 문제 해결(A4T) {#troubleshoot-a4t}
 
@@ -67,13 +67,13 @@ ht-degree: 24%
 
 **특정 [!DNL Target]이(가) 아닌 지표에 필요합니다.**
 
-데이터를 표시하는 데 사용된 지표에 따라 보고서에 &quot;[!UICONTROL 지정되지 않음]&quot; 이벤트 행이 표시될 수 있습니다.
+데이터를 표시하는 데 사용된 지표에 따라 보고서에 **[!UICONTROL 지정되지 않음]** 이벤트 행이 표시될 수 있습니다.
 
-일반적으로 이 행은 보고서에서 [!DNL Target]관련 지표가 아닌 일반 지표(예: **[!UICONTROL 페이지 보기 수]**, **[!UICONTROL 방문 수]** 또는 **[!UICONTROL 고유 방문자 수]**)를 선택할 때 표시됩니다. 이 경우 &quot;[!UICONTROL 지정되지 않음]&quot; 행에는 [!DNL Target] 활동과 관련이 없는 모든 페이지 보기 수, 방문 횟수 및 고유 방문자 수가 포함됩니다.
+일반적으로 이 행은 보고서에서 [!DNL Target]관련 지표가 아닌 일반 지표(예: **[!UICONTROL 페이지 보기 수]**, **[!UICONTROL 방문 수]** 또는 **[!UICONTROL 고유 방문자 수]**)를 선택할 때 표시됩니다. 이 경우 **[!UICONTROL 지정되지 않음]** 행에는 [!DNL Target] 활동과 관련이 없는 모든 페이지 보기 수, 방문 횟수 및 고유 방문자 수가 포함됩니다.
 
-해당 행에는 [!DNL Target] 관련 정보가 없습니다(예: 방문자 수, 방문 횟수 또는 노출 횟수 없음). 자세한 내용은 *Analytics 기술 노트*&#x200B;에서 [보고의 “지정되지 않음”, “없음”, “기타” 및 “알 수 없음”](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=ko)을 참조하십시오.
+해당 행에는 [!DNL Target] 관련 정보가 없습니다(예: 방문자 수, 방문 횟수 또는 노출 횟수 없음). 자세한 내용은 보고에서 [&quot;지정되지 않음&quot;, &quot;없음&quot;, &quot;기타&quot; 및 &quot;알 수 없음&quot;을 참조하십시오](https://experienceleague.adobe.com/docs/analytics/technotes/unspecified.html?lang=ko).
 
-보고서에서 [!DNL Target]별 지표를 선택하면 &quot;[!UICONTROL 지정되지 않음]&quot; 행이 표시되지 않습니다. 보고서의 행을 완전히 피하는 유일한 방법은 해당 페이지에서 전송된 모든 요청에 대해 [!DNL Target] 호출을 설정하는 것입니다. 이 호출은 일반적이거나 필요하지 않습니다.
+보고서에서 [!DNL Target]별 지표를 선택하면 **[!UICONTROL 지정되지 않음]** 행이 표시되지 않습니다. 보고서의 행을 완전히 피하는 유일한 방법은 해당 페이지에서 전송된 모든 요청에 대해 [!DNL Target] 호출을 설정하는 것입니다. 이 호출은 일반적이거나 필요하지 않습니다.
 
 +++
 

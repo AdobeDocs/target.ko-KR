@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1117'
 ht-degree: 35%
@@ -27,12 +27,12 @@ ht-degree: 35%
 
 다음 브라우저를 타깃팅할 수 있습니다.
 
-* [!UICONTROL Chrome]
-* [!UICONTROL Firefox]
-* [!UICONTROL Safari]
-* [!UICONTROL Internet Explorer]
-* [!UICONTROL Microsoft Edge]
-* [!UICONTROL Opera]
+* **[!UICONTROL Chrome]**
+* **[!UICONTROL Firefox]**
+* **[!UICONTROL Safari]**
+* **[!UICONTROL Internet Explorer]**
+* **[!UICONTROL Microsoft Edge]**
+* **[!UICONTROL Opera]**
 * [!DNL iPad]
 * [!DNL iPhone]
 
@@ -85,8 +85,8 @@ ht-degree: 35%
 
 **[!UICONTROL 유형]**&#x200B;을 선택한 다음, [다음과 같음] 또는 [다음과 같지 않음]을 선택하십시오.
 
-* [!UICONTROL 같음]: 선택한 브라우저를 타깃팅합니다.
-* [!UICONTROL 같지 않음]: 선택한 브라우저를 제외합니다.
+* **[!UICONTROL 같음]**: 선택한 브라우저를 타깃팅합니다.
+* **[!UICONTROL 같지 않음]**: 선택한 브라우저를 제외합니다.
 
 브라우저를 하나 이상 선택하십시오. 여러 선택 사항은 OR로 연결됩니다.
 
@@ -100,8 +100,8 @@ ht-degree: 35%
 
 **[!UICONTROL 언어]**&#x200B;를 선택한 다음, [다음과 같음] 또는 [다음과 같지 않음]을 선택하십시오.
 
-* [!UICONTROL 같음]: 선택한 브라우저 언어를 타깃팅합니다.
-* [!UICONTROL 같지 않음]: 선택한 브라우저 언어를 제외합니다.
+* **[!UICONTROL 같음]**: 선택한 브라우저 언어를 타깃팅합니다.
+* **[!UICONTROL 같지 않음]**: 선택한 브라우저 언어를 제외합니다.
 
 언어를 하나 이상 선택하십시오. 여러 선택 사항은 OR로 연결됩니다.
 
@@ -125,12 +125,12 @@ ht-degree: 35%
 
 **[!UICONTROL 버전]**&#x200B;을 선택한 다음 연산자를 선택하십시오.
 
-* [!UICONTROL 같음]
-* [!UICONTROL 같지 않음]
-* [!UICONTROL 이(가) &#x200B;]보다 큼
+* **[!UICONTROL 같음]**
+* **[!UICONTROL 같지 않음]**
+* **[!UICONTROL 이(가)]**&#x200B;보다 큼
 * 다음보다 크거나 같음
-* [!UICONTROL 보다 작음]
-* [!UICONTROL 이(가) &#x200B;]보다 작거나 같음
+* **[!UICONTROL 보다 작음]**
+* **[!UICONTROL 이(가)]**&#x200B;보다 작거나 같음
 
 버전 번호를 입력하십시오. 텍스트 필드에는 주 버전만 입력할 수 있습니다. 지정된 버전은 해당 릴리스의 모든 부 버전이 포함되어 있습니다. 예를 들어 버전 10을 지정하는 경우 버전 10.1의 방문자도 포함됩니다.
 
@@ -161,29 +161,29 @@ JavaScript 대상은 [!DNL Target Classic] UI에서 더 이상 사용되지 않�
 
 다음 설정을 앞으로 사용할 수 있습니다.
 
-* **브라우저 일치 항목[!DNL Apple]**: [!UICONTROL 모바일] > [!UICONTROL 장치 공급업체] [!UICONTROL 일치 항목] [!DNL Apple]
+* **브라우저 일치 항목[!DNL Apple]**: **[!UICONTROL 모바일]** > **[!UICONTROL 장치 공급업체]** **[!UICONTROL 일치 항목]** [!DNL Apple]
 
   ![Apple](/help/main/r-release-notes/assets/apple.png)
 
-* **브라우저가 태블릿과 일치함**: [!UICONTROL 모바일] > [!UICONTROL 태블릿임] > [!UICONTROL 참]
+* **브라우저가 태블릿과 일치함**: **[!UICONTROL 모바일]** > **[!UICONTROL 태블릿임]** > **[!UICONTROL 참]**
 
   ![모바일이 태블릿입니다](/help/main/r-release-notes/assets/is-tablet.png)
 
-* **브라우저가 iPad과 일치함**: [!UICONTROL 모바일] > [!UICONTROL 장치 마케팅 이름] [!UICONTROL 일치] [!DNL iPad] 및 컨테이너가 [!UICONTROL 모바일] > [!UICONTROL 태블릿임]인 [!DNL true]
+* **브라우저가 iPad과 일치함**: **[!UICONTROL 모바일]** > **[!UICONTROL 장치 마케팅 이름]** **[!UICONTROL 일치]** [!DNL iPad] 및 컨테이너가 **[!UICONTROL 모바일]** > **[!UICONTROL 태블릿임]**&#x200B;인 [!DNL true]
 
   ![iPad](/help/main/r-release-notes/assets/ipad.png)
 
-* **브라우저가 iPhone과 일치함**: [!UICONTROL 모바일] > [!UICONTROL 장치 마케팅 이름] [!UICONTROL 일치] [!DNL iPhone] 및 컨테이너는 [!UICONTROL 모바일] > [!UICONTROL 휴대폰임]이 [!DNL true]입니다.
+* **브라우저가 iPhone과 일치함**: **[!UICONTROL 모바일]** > **[!UICONTROL 장치 마케팅 이름]** **[!UICONTROL 일치]** [!DNL iPhone] 및 컨테이너는 **[!UICONTROL 모바일]** > **[!UICONTROL 휴대폰임]**&#x200B;이 [!DNL true]입니다.
 
   ![iPhone](/help/main/r-release-notes/assets/iphone.png)
 
 조건이 무효화된 경우 등 사용할 수 있는 다른 가능한 설정이 많이 있습니다. 무효화된 조건의 예는 다음과 같습니다.
 
-* **브라우저가 iPhone과 일치하지 않음**: [!UICONTROL 모바일] > [!UICONTROL 장치 공급업체] [!UICONTROL 이(가) 일치하지 않음] [!UICONTROL Apple] 및 [!UICONTROL 모바일] > [!UICONTROL 휴대폰입니다]이(가) [!UICONTROL false]입니다.
+* **브라우저가 iPhone과 일치하지 않음**: **[!UICONTROL 모바일]** > **[!UICONTROL 장치 공급업체]** **[!UICONTROL 이(가) 일치하지 않음]** **[!UICONTROL Apple]** 및 **[!UICONTROL 모바일]** > **[!UICONTROL 휴대폰입니다]**&#x200B;이(가) **[!UICONTROL false]**&#x200B;입니다.
 
   ![휴대폰이 아님](/help/main/r-release-notes/assets/mobile-phone-false.png)
 
-* **브라우저가 iPad과 일치하지 않음**: [!UICONTROL 모바일] > [!UICONTROL 장치 공급업체] [!UICONTROL 이(가) [!UICONTROL 모바일] > [!UICONTROL 태블릿임]이(가) 포함된 Or 컨테이너와 &#x200B;] [!UICONTROL Apple]이(가) 일치하지 않습니다[!UICONTROL false].
+* **브라우저가 iPad과 일치하지 않음**: **[!UICONTROL 모바일]** > **[!UICONTROL 장치 공급업체]** **[!UICONTROL 이(가)**&#x200B;[!UICONTROL &#x200B;모바일&#x200B;]&#x200B;**>**&#x200B;[!UICONTROL &#x200B;태블릿임&#x200B;]&#x200B;**이(가) 포함된 Or 컨테이너와]** **[!UICONTROL Apple]**&#x200B;이(가) 일치하지 않습니다&#x200B;**[!UICONTROL false]**.
 
   ![태블릿 아님](/help/main/r-release-notes/assets/tablet-false.png)
 

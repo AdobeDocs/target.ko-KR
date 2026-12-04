@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
 workflow-type: tm+mt
 source-wordcount: '2755'
 ht-degree: 0%
@@ -102,7 +102,7 @@ ht-degree: 0%
   * **항목 유사성 계산**: 핵심 계산 단계입니다. [!DNL Target]은(는) 모든 후보 항목 쌍 간의 로그 가능성 비율 유사성을 계산하고 이 점수로 쌍의 순위를 지정합니다.
   * **오프라인 필터링**: 적용 가능한 모든 동적 필터가 적용됩니다(예: 동적 범주 제외). 그런 다음 미리 계산된 권장 사항이 전역적으로 캐시되어 제공할 준비가 됩니다.
 
-* **모델 제공**: [!DNL Target]의 [전역 &quot;Edge&quot; 네트워크](/help/main/c-intro/how-target-works.md#concept_0AE2ED8E9DE64288A8B30FCBF1040934)에서 권장 사항이 전달됩니다. [!DNL Target]에게 mbox 요청을 하고 권장 사항 콘텐츠를 페이지에 전달해야 한다고 판단되면 알고리즘이 필요로 하는 [항목 키](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys)를 요청에서 구문 분석하거나 방문자 프로필에서 조회합니다. [!DNL Target]은(는) 이 키를 사용하여 이전 단계에서 계산된 권장 사항을 검색하고 추가 동적 필터를 적용한 다음 적절한 [디자인](/help/main/c-recommendations/c-design-overview/create-design.md)을(를) 렌더링합니다.
+* **모델 제공**: [!DNL Target]의 [전역 &quot;Edge&quot; 네트워크](/help/main/c-intro/how-target-works.md#edge-network)에서 권장 사항이 전달됩니다. [!DNL Target]에게 mbox 요청을 하고 권장 사항 콘텐츠를 페이지에 전달해야 한다고 판단되면 알고리즘이 필요로 하는 [항목 키](/help/main/c-recommendations/c-algorithms/base-the-recommendation-on-a-recommendation-key.md#keys)를 요청에서 구문 분석하거나 방문자 프로필에서 조회합니다. [!DNL Target]은(는) 이 키를 사용하여 이전 단계에서 계산된 권장 사항을 검색하고 추가 동적 필터를 적용한 다음 적절한 [디자인](/help/main/c-recommendations/c-design-overview/create-design.md)을(를) 렌더링합니다.
 
 ## 콘텐츠 유사성
 

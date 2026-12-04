@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '508'
 ht-degree: 69%
@@ -64,7 +64,7 @@ ISP, 도메인 이름 및 연결 속도 등 네트워크 세부 사항을 기준
 1. (선택 사항) 대상에 대한 추가 규칙을 설정합니다.
 1. **[!UICONTROL 완료를 클릭합니다]**.
 
-다음 그림은 연결 속도가 [!UICONTROL 모바일]인 AT&amp;T를 사용하는 방문자를 타깃팅하는 대상을 보여줍니다.
+다음 그림은 연결 속도가 **[!UICONTROL 모바일]**&#x200B;인 AT&amp;T를 사용하는 방문자를 타깃팅하는 대상을 보여줍니다.
 
 ![네트워크 타겟](assets/target_network.png)
 

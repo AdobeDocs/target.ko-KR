@@ -27,9 +27,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1119'
+source-wordcount: '1114'
 ht-degree: 10%
 ---
 # A/B 테스트 활동 만들기 {#create-ab-activity}
@@ -46,7 +46,7 @@ ht-degree: 10%
 >
 >[!DNL Target]은(는) **[!UICONTROL 수동]**(기본값) **[!UICONTROL A/B 테스트]** 활동(이 문서에서 설명됨) 외에도 두 가지 유형의 **[!UICONTROL A/B 테스트]** 활동을 추가로 제공합니다. **[!UICONTROL 자동 할당]** 및 **[!UICONTROL 자동 타겟]**.
 >
->*A/B 테스트 개요*&#x200B;에서 [A/B 테스트 활동 유형](/help/main/c-activities/t-test-ab/test-ab.md#types)을 참조하세요.
+>[A/B 테스트 활동 유형](/help/main/c-activities/t-test-ab/test-ab.md#types)을 참조하세요.
 
 활동은 VEC의 안내가 있는 3단계 워크플로우를 따릅니다.
 

@@ -37,7 +37,7 @@ topic_v2:
     internal-label: Personalization
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 3cce74b6ae449bda324bab63fe06889b44df3417
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 10%
@@ -69,7 +69,7 @@ ht-degree: 10%
 | 요구 사항 | 세부 사항 |
 |---|---|
 | 액세스 권한 | 사용자와 회사가 모두 [!DNL Customer Journey Analytics] 및 [!DNL Target]에 액세스할 수 있어야 합니다. 두 솔루션 중 하나에 대한 액세스 권한을 얻으려면 조직의 관리자 또는 계정 담당자에게 문의하십시오. |
-| [!DNL Target] 역할 | [!DNL Customer Journey Analytics] 보고를 사용하여 [!DNL Target] 활동을 만들려면 [!DNL Target]의 **[!UICONTROL 승인자]** 또는 **[!UICONTROL 편집기]** 역할이 필요합니다. [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905) 계정에 대해서는 [역할 및 권한 지정](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)을 참조하세요. [Target Premium](/help/main/c-intro/intro.md#premium) 계정에 대해서는 [역할 및 권한](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#roles-permissions)을 참조하세요. |
+| [!DNL Target] 역할 | [!DNL Customer Journey Analytics] 보고를 사용하여 [!DNL Target] 활동을 만들려면 [!DNL Target]의 **[!UICONTROL 승인자]** 또는 **[!UICONTROL 편집기]** 역할이 필요합니다. [Target Standard](/help/main/c-intro/intro.md#section_ACD5EFF17AAB4E979CBEFA0145CCD905) 계정에 대해서는 [역할 및 권한 지정](/help/main/administrating-target/c-user-management/c-user-management/user-management.md#roles-permissions)을 참조하세요. [Target Premium](/help/main/c-intro/intro.md#premium) 계정에 대해서는 [역할 및 권한](/help/main/administrating-target/c-user-management/property-channel/property-channel.md#terms)을 참조하세요. |
 | [!DNL Adobe Experience Platform] 역할 | [!DNL Customer Journey Analytics]을(를) 보고 소스로 사용하는 [!DNL Target] 활동을 설정하려면 사용자가 [!DNL Adobe Experience Platform]의 역할에 속해야 합니다. 자세한 내용은 [역할 추가 [!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/ko/docs/platform-learn/getting-started-for-data-architects-and-data-engineers/configure-permissions#add-a-role-in-adobe-experience-platform-requires-a-system-administrator-or-product-admin){target=_blank}를 참조하세요. |
 | 구현 | 기본 구현 메서드에는 [[!DNL Adobe Experience Platform Web SDK]](https://experienceleague.adobe.com/ko/docs/target-dev/developer/client-side/aep/aep-web-sdk-overview){target=_blank}을(를) 통해 구현된 [[!DNL Adobe Experience Platform]](https://experienceleague.adobe.com/ko/docs/experience-platform){target=_blank} 및 [!DNL Target]이(가) 있습니다. |
 

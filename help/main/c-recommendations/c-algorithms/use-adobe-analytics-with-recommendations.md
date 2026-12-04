@@ -26,9 +26,9 @@ topic_v2:
     internal-label: Customer experience
   - id: c4147b6e-073b-4d3c-9ab1-d60f2f4434ef
     internal-label: Behavioral data
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '736'
+source-wordcount: '730'
 ht-degree: 1%
 ---
 # [!DNL Recommendations]과(와) 함께 [!DNL Adobe Analytics] 사용 {#use-analytics-with-recommendations}
@@ -66,7 +66,7 @@ ht-degree: 1%
 >
 >콘텐츠 사이트인 경우 해당 콘텐츠 조각을 &quot;제품&quot;으로 취급하고 해당 콘텐츠의 관련 속성을 속성으로 전달해야 합니다. 이러한 속성에는 작성자 이름, 게시 날짜, 콘텐츠 제목, 릴리스 월 등이 포함될 수 있습니다. 비즈니스 팀은 사용 사례의 요구 사항에 따라 카테고리 수준 또는 카테고리 유형의 세부기간을 결정해야 합니다.
 
-제품 변수를 설정하는 방법에 대한 자세한 내용은 *Adobe Analytics 구현* 안내서에서 [제품](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=ko)을 참조하십시오. 해당 설명서의 일부 참고 사항(예: 카테고리에 대한)은 배포하는 팀의 판단이 필요합니다. 이 활동이 권장되기 전에 [!DNL Adobe]을(를) 컨설팅 중입니다.
+제품 변수를 설정하는 방법에 대한 자세한 내용은 [제품](https://experienceleague.adobe.com/docs/analytics/implementation/vars/page-vars/products.html?lang=ko)을 참조하세요. 해당 설명서의 일부 참고 사항(예: 카테고리에 대한)은 배포하는 팀의 판단이 필요합니다. 이 활동이 권장되기 전에 [!DNL Adobe]을(를) 컨설팅 중입니다.
 
 ### 고려 사항 {#considerations}
 

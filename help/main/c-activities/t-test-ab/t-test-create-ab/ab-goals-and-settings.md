@@ -27,7 +27,7 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1732'
 ht-degree: 18%
@@ -44,7 +44,7 @@ ht-degree: 18%
 
 사용 가능한 설정은 Target 또는 [Analytics를 보고 소스로 사용](/help/main/c-integrating-target-with-mac/a4t/a4t.md)하는지에 따라 다릅니다.
 
-A/B 활동에만 사용할 수 있는 [통계 방법](#section_statistical-methodology)을 제외하고 [!UICONTROL 경험 타깃팅]&#x200B;(XT) 및 [!UICONTROL 다변량 테스트]&#x200B;(MVT) 활동에도 동일한 설정이 적용됩니다.
+A/B 활동에만 사용할 수 있는 [통계 방법](#section_statistical-methodology)을 제외하고 **[!UICONTROL 경험 타깃팅]**(XT) 및 **[!UICONTROL 다변량 테스트]**(MVT) 활동에도 동일한 설정이 적용됩니다.
 
 * [활동 설정](#section_DCBDC354261F420EBD4B43EA34947BAC): 목표, 우선 순위 및 기간
 * [보고 설정](#section_13119392051044FBA6387D9B3B1C43CF): 보고 소스, 목표 지표, 추가 지표 및 대상자

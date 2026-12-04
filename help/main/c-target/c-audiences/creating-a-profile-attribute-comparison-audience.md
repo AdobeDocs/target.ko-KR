@@ -20,7 +20,7 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '444'
 ht-degree: 55%
@@ -35,7 +35,7 @@ ht-degree: 55%
 
 ## 개요 {#section_303CBC78194D49A2A004945D425441E1}
 
-대상자는 [!DNL Target] 활동에서 포함되거나 제외되는 사용자를 결정하는 규칙으로 정의됩니다. 대상 정의에는 여러 규칙이 포함될 수 있으며 각 규칙에는 여러 매개 변수가 포함될 수 있습니다. 포함된 규칙 중 하나가 [!UICONTROL 방문자 프로필] 범주를 사용하는 경우 방문자 프로필 특성의 특정 값을 기반으로 규칙을 정의하거나 해당 특성의 값을 다른 방문자 프로필 특성과 비교할 수 있습니다.
+대상자는 [!DNL Target] 활동에서 포함되거나 제외되는 사용자를 결정하는 규칙으로 정의됩니다. 대상 정의에는 여러 규칙이 포함될 수 있으며 각 규칙에는 여러 매개 변수가 포함될 수 있습니다. 포함된 규칙 중 하나가 **[!UICONTROL 방문자 프로필]** 범주를 사용하는 경우 방문자 프로필 특성의 특정 값을 기반으로 규칙을 정의하거나 해당 특성의 값을 다른 방문자 프로필 특성과 비교할 수 있습니다.
 
 예를 들어 가구 회사에 근무하면서 두 개의 고객 성향 점수를 [!DNL Target]에 업로드했다고 가정해 보겠습니다.
 

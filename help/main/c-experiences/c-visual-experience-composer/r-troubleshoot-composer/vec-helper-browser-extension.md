@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Web experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
 source-wordcount: '1119'
 ht-degree: 5%
@@ -63,7 +63,7 @@ ht-degree: 5%
 * 웹 사이트에서 [서비스 작업자](https://developer.mozilla.org/en-US/docs/Web/API/Service_Worker_API){target=_blank}(SW)를 사용합니다. VEC는 현재 제한 사항만 지원합니다. 다음 섹션을 참조하십시오.
 * 웹 사이트가 [!DNL Chrome] 80 이상에서 열려 SameSite 쿠키 정책을 적용합니다. 자세한 내용은 [Google Chrome SameSite 쿠키 정책](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/issues-related-to-the-visual-experience-composer-vec-and-enhanced-experience-composer-eec.md#samesite)을 참조하십시오.
 
-[!DNL Chrome]용 VEC Helper 브라우저 확장 프로그램은 고객이 [!DNL Target] [고급 경험 작성기](/help/main/administrating-target/visual-experience-composer-set-up.md#eec) 또는 Requestly와 같은 타사 확장 프로그램에 의존하고 있는 사이트 로드 문제를 해결합니다.
+[!DNL Chrome]용 VEC Helper 브라우저 확장 프로그램은 고객이 [!DNL Target] [고급 경험 작성기](/help/main/administrating-target/visual-experience-composer-set-up.md#general-settings) 또는 Requestly와 같은 타사 확장 프로그램에 의존하고 있는 사이트 로드 문제를 해결합니다.
 
 ### 서비스 작업자
 

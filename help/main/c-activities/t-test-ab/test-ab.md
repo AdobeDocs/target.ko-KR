@@ -23,9 +23,9 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '668'
+source-wordcount: '658'
 ht-degree: 19%
 ---
 # A/B 테스트 시작 {#test-ab}
@@ -65,7 +65,7 @@ MVT 테스트 다음에 하나 이상의 A/B 테스트를 실행하면 원하는
 | 활동 유형 | 설명 |
 | --- | --- |
 | **[!UICONTROL 수동 A/B 테스트]** | 사전 지정된 테스트 기간 동안 전환을 최고로 향상시킨 경험을 확인하기 위해 둘 이상의 경험을 비교합니다.<P>이 섹션에서는 수동 **[!UICONTROL A/B 테스트]** 활동을 설정하는 방법에 대해 설명하지만 다른 유형의 **[!UICONTROL A/B 테스트]** 활동에 대한 단계는 유사합니다. |
-| **[!UICONTROL 자동 할당]** | 둘 이상의 경험에서 승자를 확인한 다음, 트래픽을 승자로 리디렉션하여 테스트가 실행되고 학습이 진행됨에 따라 전환을 늘립니다.<P>**[!UICONTROL 자동 할당]** 활동을 사용할 때의 이점에 대해 알아보려면 *A/B 테스트를 얼마 동안 실행해야 합니까* 및 [자동 할당 개요](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)의 [자동 할당](/help/main/c-activities/t-test-ab/sample-size-determination.md#auto-allocate)을 참조하십시오. |
+| **[!UICONTROL 자동 할당]** | 둘 이상의 경험에서 승자를 확인한 다음, 트래픽을 승자로 리디렉션하여 테스트가 실행되고 학습이 진행됨에 따라 전환을 늘립니다.<P>**[!UICONTROL 자동 할당]** 활동을 사용할 때의 이점에 대해 알아보려면 [자동 할당](/help/main/c-activities/t-test-ab/sample-size-determination.md#auto-allocate) 및 [자동 할당 개요](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md)를 참조하십시오. |
 | ![Premium 배지](/help/main/assets/premium.png) **[!UICONTROL 자동 타겟]** | 고급 기계 학습을 사용하여 높은 성과를 보이는, 마케터가 정의한 여러 경험을 식별하여 콘텐츠를 개인화하고 전환을 유도합니다. 그런 다음 개별 고객 프로필 및 유사한 방문자의 이전 행동에 따라 방문자에게 가장 적합한 경험을 제공합니다.<P>자세한 내용은 [자동 타겟](/help/main/c-activities/auto-target/auto-target-to-optimize.md)을 참조하세요. |
 
 이러한 **[!UICONTROL A/B 테스트]** 활동 중 사용자에게 적합한 활동에 대한 자세한 내용은 대화형 [Adobe Target 활동 안내서 PDF](/help/main/c-activities/target-activities-guide.md)를 참조하십시오.

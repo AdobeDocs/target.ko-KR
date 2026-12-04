@@ -31,7 +31,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1868'
 ht-degree: 12%
@@ -198,7 +198,7 @@ Safari를 사용하거나 서드파티 쿠키를 차단하는 다른 브라우�
 | `at_preview_evaluate_as_true_audience_ids` | 문자열 | Empty | [!DNL Target] 요청 범위에서 항상(타깃팅 및 보고 수준에서) &quot;true&quot;로 평가되어야 하는 세그먼트 ID의 밑줄로 구분된(&quot;_&quot;) 목록입니다. |
 | `_AT_Debug` | 문자열 | 창 또는 콘솔 | 콘솔 로깅 또는 새 창입니다. |
 | `adobe_mc_ref` |  |  | 기본 페이지의 참조 URL을 새 페이지에 전달합니다. `AppMeasurement.js` 버전 2.1 이상에서 사용하는 경우 [!DNL Adobe Analytics]는 이 매개 변수값을 새 페이지의 참조 URL로 사용합니다. |
-| `adobe_mc_sdid` |  |  | [!DNL Supplemental Data Id]&#x200B;(SDID) 및 [!DNL Experience Cloud Org Id]을(를) 기본 페이지에서 새 페이지로 전달합니다. 이 ID를 전달하면 [!UICONTROL Analytics for Target]&#x200B;(A4T)에서 기본 페이지의 [!DNL Target] 요청을 새 페이지의 [!DNL Analytics] 요청과 함께 &quot;결합&quot;할 수 있습니다. |
+| `adobe_mc_sdid` |  |  | [!DNL Supplemental Data Id]&#x200B;(SDID) 및 [!DNL Experience Cloud Org Id]을(를) 기본 페이지에서 새 페이지로 전달합니다. 이 ID를 전달하면 **[!UICONTROL Analytics for Target]**(A4T)에서 기본 페이지의 [!DNL Target] 요청을 새 페이지의 [!DNL Analytics] 요청과 함께 &quot;결합&quot;할 수 있습니다. |
 
 +++
 
@@ -214,12 +214,12 @@ Safari를 사용하거나 서드파티 쿠키를 차단하는 다른 브라우�
 
 | 활동 유형 | at.js 1.x | at.js 2.x | Platform Web SDK |
 | --- | --- | --- | --- |
-| [!UICONTROL A/B 테스트] | 예 | 예 | 예 |
-| [!UICONTROL 자동 할당] | 예 | 예 | 예 |
-| [!UICONTROL 자동 타깃팅] | 예 | 예 | 예 |
-| [!UICONTROL Automated Personalization] (AP) | 예 | 예 | 예 |
-| [!UICONTROL 경험 타기팅] (XT) | 예 | 예 | 예 |
-| [!UICONTROL 다변량 테스트] (MVT) | 예 | 예 | 예 |
-| [!UICONTROL 추천] | 예 | 예 | 예 |
+| **[!UICONTROL A/B 테스트]** | 예 | 예 | 예 |
+| **[!UICONTROL 자동 할당]** | 예 | 예 | 예 |
+| **[!UICONTROL 자동 타깃팅]** | 예 | 예 | 예 |
+| **[!UICONTROL Automated Personalization]** (AP) | 예 | 예 | 예 |
+| **[!UICONTROL 경험 타기팅]** (XT) | 예 | 예 | 예 |
+| **[!UICONTROL 다변량 테스트]** (MVT) | 예 | 예 | 예 |
+| **[!UICONTROL 추천]** | 예 | 예 | 예 |
 
 {{$include /help/_includes/do-not-localize/c-activities/ai-augmented-c-activity-qa-activity-qa.md}}

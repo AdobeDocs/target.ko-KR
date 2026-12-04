@@ -18,7 +18,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2194'
 ht-degree: 22%
@@ -27,11 +27,11 @@ ht-degree: 22%
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)의 **[!UICONTROL 수정 사항]** 패널에서 보고, 편집하고, 삭제하고, 수정 사항을 추가하는 방법과 사용자 지정 코드를 사용하는 방법을 알아봅니다.
+**이 페이지에서:** **[!UICONTROL 시각적 경험 작성기]**(VEC)의 **[!UICONTROL 수정 사항]** 패널에서 보고, 편집하고, 삭제하고, 수정 사항을 추가하는 방법과 사용자 지정 코드를 사용하는 방법을 알아봅니다.
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target]의 **[!UICONTROL 수정 사항]** 패널에는 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)에서 페이지에 적용된 모든 변경 사항이 표시되며, 페이지의 각 요소를 클릭하고 [작업을 선택](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)하여 추가 변경을 허용합니다. 각 변경 내용은 **[!UICONTROL 수정]** 목록에 별도의 동작 또는 요소로 표시됩니다. CSS 선택기, Mbox 및 사용자 지정 코드 유형의 수정 사항을 바로 추가할 수도 있습니다.
+[!DNL Adobe Target]의 **[!UICONTROL 수정 사항]** 패널에는 **[!UICONTROL 시각적 경험 작성기]**(VEC)에서 페이지에 적용된 모든 변경 사항이 표시되며, 페이지의 각 요소를 클릭하고 [작업을 선택](/help/main/c-experiences/c-visual-experience-composer/viztarget-options.md)하여 추가 변경을 허용합니다. 각 변경 내용은 **[!UICONTROL 수정]** 목록에 별도의 동작 또는 요소로 표시됩니다. CSS 선택기, Mbox 및 사용자 지정 코드 유형의 수정 사항을 바로 추가할 수도 있습니다.
 
 ## 수정 사항 개요 {#modifications-overview}
 

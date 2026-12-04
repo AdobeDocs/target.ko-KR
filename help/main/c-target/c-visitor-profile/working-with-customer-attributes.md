@@ -28,10 +28,10 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1617'
-ht-degree: 29%
+source-wordcount: '1572'
+ht-degree: 30%
 ---
 # 고객 속성
 
@@ -49,8 +49,8 @@ ht-degree: 29%
 
 다음 정보를 고객 특성 및 [!DNL Target]을(를) 사용한 작업으로 간주하십시오.
 
-* [!DNL People] 서비스에서 [!UICONTROL 고객 특성] 기능을 사용하기 전에 충족해야 하는 몇 가지 필수 요구 사항이 있습니다. 자세한 내용은 *Experience Cloud 인터페이스 및 관리* 안내서의 [고객 특성](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=ko#section_BD38693AFBF34926BA28E964963B4EA0)에서 &quot;고객 특성을 업로드하기 위한 사전 요구 사항&quot;을 참조하십시오.
-* *Experience Cloud 인터페이스 및 관리* 안내서의 [고객 특성 데이터 파일 및 소스](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ko-KR)에 설명된 대로 파일 업로드에 대한 제한 사항을 숙지하십시오. 모범 사례:
+* [!DNL People] 서비스에서 **[!UICONTROL 고객 특성]** 기능을 사용하기 전에 충족해야 하는 몇 가지 필수 요구 사항이 있습니다. 자세한 내용은 [고객 특성](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=ko#section_BD38693AFBF34926BA28E964963B4EA0)을 참조하세요.
+* [고객 특성 데이터 파일 및 원본](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ko-KR)에 설명된 대로 파일 업로드에 대한 제한 사항을 알아 두십시오. 모범 사례:
 
   * 하나의 대용량 파일을 업로드합니다([지정된 제한](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ko-KR) 내). 작은 여러 파일보다 큰 단일 파일이 선호됩니다.
   * 업로드를 여러 파일로 분할해야 하는 경우 새 파일을 제출하기 전에 파일이 완전히 처리되었는지 확인하십시오. 배치에서 다음 파일을 제출하기 전에 배치의 각 파일이 완전히 처리되었는지 확인합니다.
@@ -79,7 +79,7 @@ ht-degree: 29%
 
 ![crm 워크플로](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-다음 각 작업을 완료하기 위한 자세한 지침은 *Experience Cloud 인터페이스 및 관리* 안내서의 [고객 특성 소스 만들기 및 데이터 파일 업로드](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=ko)에서 찾을 수 있습니다.
+다음 각 작업을 완료하는 데 필요한 자세한 지침은 [고객 특성 소스를 만들고 데이터 파일을 업로드](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=ko)에서 찾을 수 있습니다.
 
 1. 데이터 파일 만들기.
 
@@ -138,7 +138,7 @@ ht-degree: 29%
 
 ### 타깃팅 대상자 만들기
 
-대상을 만들 때 [!DNL Target]의 [!UICONTROL 방문자 프로필] 섹션에서 고객 특성을 선택할 수 있습니다. 모든 고객 속성에는 목록에 &lt; data_source_name > 접두사가 있습니다. 필요에 따라 이러한 특성을 다른 데이터 특성과 결합하여 대상자를 구성합니다.
+대상을 만들 때 [!DNL Target]의 **[!UICONTROL 방문자 프로필]** 섹션에서 고객 특성을 선택할 수 있습니다. 모든 고객 속성에는 목록에 &lt; data_source_name > 접두사가 있습니다. 필요에 따라 이러한 특성을 다른 데이터 특성과 결합하여 대상자를 구성합니다.
 
 ![Target 대상자](/help/main/c-target/c-visitor-profile/assets/TargetAudience.png)
 
@@ -162,11 +162,11 @@ ht-degree: 29%
 
 ### Experience Cloud ID 서비스 사용
 
-Experience Cloud ID 서비스를 사용하는 경우 타깃팅에서 고객 속성을 사용하려면 고객 ID 및 인증 상태를 설정해야 합니다. 자세한 내용은 *Experience Cloud ID 서비스* 안내서의 [고객 ID 및 인증 상태](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=ko)를 참조하십시오.
+Experience Cloud ID 서비스를 사용하는 경우 타깃팅에서 고객 속성을 사용하려면 고객 ID 및 인증 상태를 설정해야 합니다. 자세한 내용은 [고객 ID 및 인증 상태](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=ko)를 참조하십시오.
 
 [!DNL Target]에서 고객 특성을 사용하는 방법에 대한 자세한 내용은 다음 리소스를 참조하십시오.
 
-* *Experience Cloud 인터페이스 및 관리* 안내서에서 [고객 특성 데이터를 만들고 업로드](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=ko)
+* [고객 특성 데이터를 만들고 업로드](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=ko)
 
 ## 고객에게 자주 발생하는 문제 {#section_BE0F70E563F64294B17087DE2BC1E74C}
 

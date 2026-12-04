@@ -28,34 +28,37 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: ba0ce3db805626226821c736087e32443243ea4e
 workflow-type: tm+mt
-source-wordcount: '213'
-ht-degree: 10%
+source-wordcount: '291'
+ht-degree: 9%
 ---
-# [!DNL Target] 구현 시작
 
-[!DNL Adobe Target]을(를) 사용하기 전에 사이트에서 구현해야 합니다.
+# [!DNL Target] 구현 시작 {#get-started-implementing}
+
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 구현 유형별로 사이트에서 [!DNL Target]을(를) 구현하는 데 필요한 정보를 찾을 수 있는 위치를 알아봅니다.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target]을(를) 사용하기 전에 사이트에서 구현해야 합니다. [Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}에는 [!DNL Target]을(를) 구현하기 전에 알아야 할 정보가 포함되어 있습니다.
 
 {{permissions-update}}
 
-[Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}에 [!DNL Target]을(를) 구현하기 전에 알아야 할 정보가 포함되어 있습니다.
+개발자 안내서에는 다음 구현 유형에 대한 정보가 포함되어 있습니다.
 
-개발자 포털에는 다음 구현 유형에 대한 정보가 포함되어 있습니다.
+| 구현 유형 | 제공된 정보 |
+|---|---|
+| [클라이언트측](https://experienceleague.adobe.com/ko/docs/target-dev/developer/client-side/overview) | [!DNL Adobe Experience Platform Web SDK] 또는 [!DNL Target Web SDK]&#x200B;(at.js)을 사용한 구현입니다. |
+| [서버측](https://experienceleague.adobe.com/ko/docs/target-dev/developer/server-side/server-side-overview) | Node.js, Java, .NET 및 Python SDK를 사용한 구현. |
+| [하이브리드](https://experienceleague.adobe.com/ko/docs/target-dev/developer/hybrid-overview) | 클라이언트측과 서버측 구현의 조합으로 구현. |
+| [추천](https://experienceleague.adobe.com/ko/docs/target-dev/developer/recommendations) | [!DNL Recommendations] 구현, [Target Premium](/help/main/c-intro/intro.md#premium) 제공. |
+| [모바일 앱](https://experienceleague.adobe.com/ko/docs/target-dev/developer/mobile-apps/overview) | [!DNL Adobe Experience Platform Mobile] SDK를 사용한 구현입니다. |
+| [이메일](https://experienceleague.adobe.com/ko/docs/target-dev/developer/implement-email/overview) | 전자 메일에 [!DNL Target]이(가) 구현되었습니다. |
 
-* **클라이언트측**: [!DNL Adobe Experience Platform Web SDK] 또는 [!DNL Target Web SDK]&#x200B;(at.js)을 사용하여 구현하는 방법에 대한 정보입니다.
-* **서버측**: Node.JS, JAVA, .NET 및 Python SDK 사용에 대한 구현 정보입니다.
-* **하이브리드**: 클라이언트측과 서버측 구현의 조합을 사용하는 경우 구현에 대한 정보입니다.
-* **권장 사항**: [Target Premium](/help/main/c-intro/intro.md#premium) 서비스인 [!DNL Recommendations]을(를) 구현하는 데 도움이 되는 정보입니다.
-* **모바일 앱**: [!DNL Adobe Experience Platform Mobile]개의 SDK를 사용하여 구현하는 데 도움이 되는 정보입니다.
-* **전자 메일**: 전자 메일에 [!DNL Target]을(를) 구현하는 데 도움이 되는 정보입니다.
-
-자세한 내용은 [Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}를 참조하십시오.
+자세한 내용은 [Adobe Target 개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}를 참조하십시오. 사용 가능한 API에 대해서는 [Adobe Target SDK 및 API 시작](/help/main/api/api-overview.md#get-started-api)을 참조하십시오.
 
 >[!NOTE]
 >
 >이전에 이 안내서(*Adobe Target 실무자 안내서*)의 *Target 구현* 섹션에 포함되었던 모든 정보가 이제 [개발자 안내서](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}에 포함되어 있습니다.
-
-
-
-

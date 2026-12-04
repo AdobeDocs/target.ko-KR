@@ -1,7 +1,7 @@
 ---
 keywords: 권장 사항;권장 사항 구현;클라이언트 코드;인증 토큰;업계 카테고리;호환되지 않는 모드 필터링;기본 호스트 그룹;썸네일 기반;인증 토큰 생성;인증 토큰;
-description: '[!DNL Adobe Target Recommendations]에 대한 설정을 구성하는 방법을 알아봅니다.'
-title: 권장 사항에 대한 설정을 구성하려면 어떻게 해야 합니까?
+description: Adobe Target Recommendations에 대한 설정을 구성하는 방법을 알아봅니다.
+title: 권장 사항 설정 구성
 badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Administration & Configuration
 role: Admin
@@ -26,27 +26,35 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 227570cabfbc788a00fff746867b0ddb01569605
+source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
 workflow-type: tm+mt
-source-wordcount: '133'
-ht-degree: 0%
+source-wordcount: '155'
+ht-degree: 4%
 ---
-# [!DNL Recommendations]에 대한 설정 구성
+# [!DNL Recommendations]에 대한 설정 구성 {#recommendations-settings}
 
-[!DNL Adobe Target Recommendations]에 대한 설정을 구성하는 방법에 대해 알아봅니다.
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** [!DNL Recommendations] 설정을 여는 방법과 [!DNL Adobe Target Recommendations]에 대해 구성할 수 있는 설정을 알아봅니다.
+
+>[!ENDSHADEBOX]
+
+[!DNL Recommendations] 설정은 클라이언트 코드, API에 대한 인증 토큰 및 호스트 그룹과 같이 [!DNL Adobe Target Recommendations]에서 사용하는 기본값을 정의합니다.
 
 {{permissions-update}}
 
-[!DNL Recommendations] 설정 옵션에 액세스하려면 [!DNL Adobe Experience Cloud]에서 [!DNL Target]을(를) 연 다음 [!UICONTROL 관리] > [!UICONTROL 권장 사항]을(를) 클릭합니다.
+[!DNL Recommendations] 설정에 액세스하려면 [!DNL Adobe Experience Cloud]에서 [!DNL Target]을(를) 연 다음 **[!UICONTROL 관리]** > **[!UICONTROL 권장 사항]**&#x200B;을 클릭합니다.
+
+![제품 프로필 선택](assets/recommendation.png)
 
 다음 설정을 구성할 수 있습니다.
 
-* 클라이언트 코드 지정
-* [!DNL Target] API에 대한 인증 토큰 생성
-* 업계 또는 수직 시장 지정
+* 클라이언트 코드
+* [!DNL Target] API에 대한 인증 토큰
+* 업계 또는 수직 분야
 * 호환되지 않는 기준 필터링
-* 기본 호스트 그룹 지정
-* 썸네일 기본 URL 지정
-* 사용자 지정 속성 키 구성
+* 기본 호스트 그룹
+* 썸네일 기본 URL
+* 사용자 지정 속성 키
 
-자세한 내용은 **[!DNL Adobe Target]개발자 안내서**&#x200B;에서 [권장 사항 계획 및 구현](https://experienceleague.adobe.com/ko/docs/target-dev/developer/recommendations){target=_blank}을 참조하세요.
+자세한 내용은 [권장 사항 계획 및 구현](https://experienceleague.adobe.com/ko/docs/target-dev/developer/recommendations){target=_blank}을 참조하세요.

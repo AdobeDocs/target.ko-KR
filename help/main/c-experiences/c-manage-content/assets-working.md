@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Metadata
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: e779571d172abdb677f6deaa92b790a422097fda
+source-git-commit: 465cefb71c06567cdb9d1ec005f14704a5ecac20
 workflow-type: tm+mt
 source-wordcount: '1028'
 ht-degree: 2%
@@ -31,11 +31,11 @@ ht-degree: 2%
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** [!DNL Adobe Target]의 [!UICONTROL 오퍼] 라이브러리에 있는 코드 오퍼, 이미지 오퍼 및 폴더에서 사용할 수 있는 작업을 알아봅니다.
+**이 페이지에서:** [!DNL Adobe Target]의 **[!UICONTROL 오퍼]** 라이브러리에 있는 코드 오퍼, 이미지 오퍼 및 폴더에서 사용할 수 있는 작업을 알아봅니다.
 
 >[!ENDSHADEBOX]
 
-코드 오퍼, 이미지 오퍼 및 해당 폴더는 [!DNL Adobe Target]의 [!UICONTROL 오퍼] 라이브러리에서 관리됩니다. 사용 가능한 작업에는 속성 주석 달기, 복사, 삭제, 다운로드, 편집, 공유 및 보기가 포함됩니다.
+코드 오퍼, 이미지 오퍼 및 해당 폴더는 [!DNL Adobe Target]의 **[!UICONTROL 오퍼]** 라이브러리에서 관리됩니다. 사용 가능한 작업에는 속성 주석 달기, 복사, 삭제, 다운로드, 편집, 공유 및 보기가 포함됩니다.
 
 ## 오퍼 라이브러리 액세스
 
@@ -43,9 +43,9 @@ ht-degree: 2%
 
 1. **[!UICONTROL 오퍼]** > **[!UICONTROL 코드 오퍼]** 또는 **[!UICONTROL 이미지 오퍼]**&#x200B;를 클릭합니다.
 
-   [!UICONTROL 오퍼] 라이브러리 검색에 대한 자세한 내용은 [콘텐츠 검색 및 필터링](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)을 참조하십시오.
+   **[!UICONTROL 오퍼]** 라이브러리 검색에 대한 자세한 내용은 [콘텐츠 검색 및 필터링](/help/main/c-experiences/c-manage-content/filter-and-search-content.md)을 참조하십시오.
 
-1. (조건부) 이미지 오퍼의 경우 [!UICONTROL 카드 보기]와 [!UICONTROL 목록 보기] 사이를 전환하려면 라이브러리의 오른쪽 맨 위 모서리에 있는 [!UICONTROL 카드 보기] 아이콘(![카드 보기 아이콘](/help/main/assets/icons/ViewCard.svg)) 또는 [!UICONTROL 목록 보기] 아이콘(![목록 보기 아이콘](/help/main/assets/icons/ViewList.svg))을 클릭하십시오.
+1. (조건부) 이미지 오퍼의 경우 **[!UICONTROL 카드 보기]**&#x200B;와 **[!UICONTROL 목록 보기]** 사이를 전환하려면 라이브러리의 오른쪽 맨 위 모서리에 있는 **[!UICONTROL 카드 보기]** 아이콘(![카드 보기 아이콘](/help/main/assets/icons/ViewCard.svg)) 또는 **[!UICONTROL 목록 보기]** 아이콘(![목록 보기 아이콘](/help/main/assets/icons/ViewList.svg))을 클릭하십시오.
 
 사용 가능한 작업은 [코드 오퍼 옵션](#code-offers-options) 및 [이미지 오퍼 옵션](#image-offers-options)에 설명되어 있습니다.
 
@@ -104,6 +104,6 @@ ht-degree: 2%
 
 * 에셋 및 하위 폴더를 원하는 수만큼 포함하여 전체 폴더를 삭제할 수 있습니다. 이 기능은 [!DNL Target] UI 및 [!DNL Adobe Experience Cloud Assets] UI에서 사용할 수 있습니다.
 * 수많은 이미지가 있는 폴더가 삭제되는 경우 배경 프로세스는 UI를 새로 고치고 최종 상태를 표시하기 전에 몇 분이 걸릴 수 있습니다. 시간은 이미지 크기가 아니라 이미지 수에 따라 다릅니다. 2,000개 이미지에 적절한 예상 시간은 10분입니다. 그 사이에 다른 작업이 진행될 수 있으며, 추후 최종 상태를 확인하여 삭제를 확인할 수 있다.
-* [!UICONTROL 이미지 오퍼] 라이브러리에서 비어 있지 않은 폴더를 삭제할 수 있습니다. 활동에서 폴더의 이미지를 참조하지 않으면 전체 폴더와 해당 콘텐츠가 삭제됩니다. 폴더의 일부 이미지가 활동에서 참조되면 참조되지 않은 모든 이미지가 삭제되고 참조된 이미지와 이 이미지가 포함된 폴더가 유지됩니다.
+* **[!UICONTROL 이미지 오퍼]** 라이브러리에서 비어 있지 않은 폴더를 삭제할 수 있습니다. 활동에서 폴더의 이미지를 참조하지 않으면 전체 폴더와 해당 콘텐츠가 삭제됩니다. 폴더의 일부 이미지가 활동에서 참조되면 참조되지 않은 모든 이미지가 삭제되고 참조된 이미지와 이 이미지가 포함된 폴더가 유지됩니다.
 
 {{$include /help/_includes/do-not-localize/c-experiences/ai-augmented-c-manage-content-assets-working.md}}

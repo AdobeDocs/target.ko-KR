@@ -30,7 +30,7 @@ topic_v2:
     internal-label: Personalization
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2762'
 ht-degree: 21%
@@ -63,12 +63,12 @@ ht-degree: 21%
 
 | 요소 | 설명 |
 |--- |--- |
-| [!UICONTROL 필터 표시] 아이콘<P>![필터 표시 아이콘](/help/main/assets/icons/Filter.svg) | 목록 맨 위에 있는 **[!UICONTROL 필터 표시]** 아이콘을 클릭하여 필터에 액세스하여 활동을 [!UICONTROL 유형], [!UICONTROL 상태], [!UICONTROL 보고 Source], [!UICONTROL 경험 작성기], [!UICONTROL 지표 유형], [!UICONTROL 의사 결정 Source], [!UICONTROL 활동 Source] 및 [!UICONTROL 속성]별로 필터링합니다.<P>구성하는 필터는 현재 세션에서 영구적입니다.<P>자세한 내용은 아래의 [[!UICONTROL 활동] 목록에 필터 적용](#filters)을 참조하세요. |
-| 필드 검색 | 활동을 빠르게 찾거나 [!UICONTROL 활동] 목록에 표시되는 활동 수를 줄이십시오. 드롭다운을 사용하여 [!UICONTROL 활동 이름], [!UICONTROL URL] 또는 [!UICONTROL ID]별로 검색할 수 있습니다.<P>사용자가 구성하는 검색 옵션은 현재 세션에서 지속됩니다. |
-| [!UICONTROL 활동 만들기] | 활동을 만듭니다.<P>다양한 활동 유형 만들기에 대한 자세한 내용은 다음을 참조하십시오. <ul><li>[A/B 테스트 [!UICONTROL 만들기] 활동](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)</li><li>[자동 할당[!UICONTROL 활동 만들기]](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md)</li><li>[[!UICONTROL 자동 타겟 만들기] 활동 만들기](/help/main/c-activities/auto-target/create-auto-target.md)</li><li>[[!UICONTROL Automated Personalization] 활동 만들기](/help/main/c-activities/t-automated-personalization/create-ap-activity.md)</li><li>[경험 타깃팅 [!UICONTROL 만들기] 활동](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)</li><li>[활동 만들기](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/create-multivariate-test.md)</li><li>[[!UICONTROL 권장 사항] 활동 만들기](/help/main/c-recommendations/recommendations.md)</li></ul>각 유형에 대한 자세한 내용은 아래의 [활동 유형](#types)을 참조하세요. |
-| [!UICONTROL 실시간 테스트 검토] | (조건부) [!DNL Coworker]&#x200B;(으)로 모든 라이브 활동을 검토합니다. 이 단추는 조직에서 [!DNL Coworker]을(를) 사용할 수 있는 권한을 부여한 경우에만 **[!UICONTROL 활동 만들기]**&#x200B;의 왼쪽에 표시됩니다.<P>자세한 내용은 [활동 목록에서 동료 사용](#coworker)을 참조하세요. |
-| [!UICONTROL 모바일 미리 보기 링크 만들기]<P>![추가 작업 메뉴](/help/main/assets/icons/MoreVertical.svg) | [모바일 미리 보기 링크](https://experienceleague.adobe.com/ko/docs/target-dev/developer/mobile-apps/target-mobile-preview)를 사용하여 모바일 앱 활동에 대한 간단한 전체 QA를 수행합니다.<P>**추가 옵션** 아이콘을 클릭하고 **모바일 미리 보기 링크 만들기**&#x200B;를 선택한 다음 모바일에서 테스트할 활동을 선택하십시오. |
-| 표 맞춤화<P>![표 사용자 지정 아이콘](/help/main/assets/icons/ColumnSetting.svg) | 페이지 오른쪽 상단에 있는 **[!UICONTROL 표 사용자 지정]** 아이콘을 클릭한 다음 원하는 열을 선택하거나 선택 취소하여 [!UICONTROL 활동] 목록에 표시되는 열을 변경합니다.<P>변경 내용은 계정에 적용되며 [!DNL Target]에서 로그아웃한 후에도 활성 상태로 유지됩니다. |
+| **[!UICONTROL 필터 표시]** 아이콘<P>![필터 표시 아이콘](/help/main/assets/icons/Filter.svg) | 목록 맨 위에 있는 **[!UICONTROL 필터 표시]** 아이콘을 클릭하여 필터에 액세스하여 활동을 **[!UICONTROL 유형]**, **[!UICONTROL 상태]**, **[!UICONTROL 보고 Source]**, **[!UICONTROL 경험 작성기]**, **[!UICONTROL 지표 유형]**, **[!UICONTROL 의사 결정 Source]**, **[!UICONTROL 활동 Source]** 및 **[!UICONTROL 속성]**&#x200B;별로 필터링합니다.<P>구성하는 필터는 현재 세션에서 영구적입니다.<P>자세한 내용은 아래의 [[!UICONTROL 활동] 목록에 필터 적용](#filters)을 참조하세요. |
+| 필드 검색 | 활동을 빠르게 찾거나 **[!UICONTROL 활동]** 목록에 표시되는 활동 수를 줄이십시오. 드롭다운을 사용하여 **[!UICONTROL 활동 이름]**, **[!UICONTROL URL]** 또는 **[!UICONTROL ID]**&#x200B;별로 검색할 수 있습니다.<P>사용자가 구성하는 검색 옵션은 현재 세션에서 지속됩니다. |
+| **[!UICONTROL 활동 만들기]** | 활동을 만듭니다.<P>다양한 활동 유형 만들기에 대한 자세한 내용은 다음을 참조하십시오. <ul><li>[A/B 테스트 [!UICONTROL 만들기] 활동](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md)</li><li>[자동 할당[!UICONTROL 활동 만들기]](/help/main/c-activities/automated-traffic-allocation/create-auto-allocate-activity.md)</li><li>[[!UICONTROL 자동 타겟 만들기] 활동 만들기](/help/main/c-activities/auto-target/create-auto-target.md)</li><li>[[!UICONTROL Automated Personalization] 활동 만들기](/help/main/c-activities/t-automated-personalization/create-ap-activity.md)</li><li>[경험 타깃팅 [!UICONTROL 만들기] 활동](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)</li><li>[활동 만들기](/help/main/c-activities/c-multivariate-testing/t-create-multivariate-test/create-multivariate-test.md)</li><li>[[!UICONTROL 권장 사항] 활동 만들기](/help/main/c-recommendations/recommendations.md)</li></ul>각 유형에 대한 자세한 내용은 아래의 [활동 유형](#types)을 참조하세요. |
+| **[!UICONTROL 실시간 테스트 검토]** | (조건부) [!DNL Coworker]&#x200B;(으)로 모든 라이브 활동을 검토합니다. 이 단추는 조직에서 [!DNL Coworker]을(를) 사용할 수 있는 권한을 부여한 경우에만 **[!UICONTROL 활동 만들기]**&#x200B;의 왼쪽에 표시됩니다.<P>자세한 내용은 [활동 목록에서 동료 사용](#coworker)을 참조하세요. |
+| **[!UICONTROL 모바일 미리 보기 링크 만들기]**<P>![추가 작업 메뉴](/help/main/assets/icons/MoreVertical.svg) | [모바일 미리 보기 링크](https://experienceleague.adobe.com/ko/docs/target-dev/developer/mobile-apps/target-mobile-preview)를 사용하여 모바일 앱 활동에 대한 간단한 전체 QA를 수행합니다.<P>**추가 옵션** 아이콘을 클릭하고 **모바일 미리 보기 링크 만들기**&#x200B;를 선택한 다음 모바일에서 테스트할 활동을 선택하십시오. |
+| 표 맞춤화<P>![표 사용자 지정 아이콘](/help/main/assets/icons/ColumnSetting.svg) | 페이지 오른쪽 상단에 있는 **[!UICONTROL 표 사용자 지정]** 아이콘을 클릭한 다음 원하는 열을 선택하거나 선택 취소하여 **[!UICONTROL 활동]** 목록에 표시되는 열을 변경합니다.<P>변경 내용은 계정에 적용되며 [!DNL Target]에서 로그아웃한 후에도 활성 상태로 유지됩니다. |
 | 대량 작업 확인란<P>![일괄 작업 아이콘](/help/main/assets/icons/Rectangle.svg) | 모든 활동 또는 선택한 활동에 대해 일괄 작업을 수행합니다.<P>사용 권한 및 활동 상태에 따라 사용 가능한 작업 목록을 보려면 아래의 [빠른 작업 수행](#quick-actions)을 참조하십시오. |
 | **[!UICONTROL 유형]** | 활동 유형. **[!UICONTROL Type]** 열을 사용하면 유형별로 각 활동을 빠르게 식별할 수 있습니다. <ul><li>**AB-M**: 수동 **[!UICONTROL A/B 테스트]**</li><li>**AB-AA**: **[!UICONTROL 자동 할당]**</li><li>**AB-AT**: **[!UICONTROL 자동 타겟]**</li><li>**AP**: **[!UICONTROL Automated Personalization]**</li><li>**XT**: **[!UICONTROL 경험 타깃팅]**</li><li>**MVT**: **[!UICONTROL 다변량 테스트]**</li><li>**REC**: **[!UICONTROL 권장 사항]**</li></ul>각 유형에 대한 자세한 내용은 아래의 [활동 유형](#types)을 참조하세요. |
 | **[!UICONTROL 이름]** | 활동의 이름. **[!UICONTROL 활동 ID]**, **[!UICONTROL 활동 목표]**, **[!UICONTROL 활동 위치]**, **[!UICONTROL 목표]** 및 **[!UICONTROL 상태]**&#x200B;를 포함하여 팝업 카드에서 해당 활동에 대한 자세한 내용을 보려면 각 활동 이름 옆의 **[!UICONTROL 빠른 정보]** 아이콘(![빠른 정보 아이콘](/help/main/assets/icons/InfoOutline.svg))을 클릭하십시오.<P>각 활동 이름 옆에 있는 **[!UICONTROL 추가 작업]** 아이콘(![추가 작업 아이콘](/help/main/assets/icons/MoreSmallList.svg))을 클릭하여 활동에 대한 빠른 작업을 수행할 수 있는 메뉴를 엽니다. 사용 권한 및 활동 상태에 따라 다음 작업을 사용할 수 있습니다. **[!UICONTROL 편집]**, **[!UICONTROL 활성화]**, **[!UICONTROL 비활성화]**, **[!UICONTROL 복사]**, **[!UICONTROL 삭제]** 및 **[!UICONTROL 보관]**.<P>각 작업에 대한 자세한 내용은 아래의 [빠른 작업 수행](#quick-actions)을 참조하십시오.<P>테이블 헤더를 클릭하여 목록을 이름별로 오름차순 또는 내림차순으로 정렬합니다. |
@@ -85,7 +85,7 @@ ht-degree: 21%
 
 ## 활동 목록에서 Coworker 사용 {#coworker}
 
-조직에서 [!DNL Coworker]에 액세스할 수 있는 경우 [!UICONTROL 활동] 목록에서 두 개의 진입점을 제공합니다.
+조직에서 [!DNL Coworker]에 액세스할 수 있는 경우 **[!UICONTROL 활동]** 목록에서 두 개의 진입점을 제공합니다.
 
 * **[!UICONTROL 내 실시간 테스트 검토]**: [!DNL Coworker]에서 실시간 활동을 검토하고 배달, 수정 또는 중지할 항목을 추천하도록 합니다. 라이브 활동이 없으면 단추가 **[!UICONTROL 다음 테스트 계획]**(으)로 변경됩니다.
 

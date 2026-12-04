@@ -33,7 +33,7 @@ topic_v2:
     internal-label: Privacy
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 9c7c554226cd4d49bf99af12f26cc89abde7d3aa
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1141'
 ht-degree: 40%
@@ -68,13 +68,13 @@ RTCDP에 대한 자세한 내용은 [Real-Time Customer Data Platform 개요](ht
 
 | 구현 | 솔루션 | 사용 사례 활성화됨 |
 | --- | --- | --- |
-| [!UICONTROL at.js] | [!DNL Adobe Audience Manager] (AAM) 및 [!DNL Target] | 다음 세션 개인화 |
-| [!UICONTROL at.js] | [!DNL RTCDP] (Premium 또는 Ultimate) 및 [!DNL Target] | 다음 세션 개인화 |
-| [!UICONTROL at.js] | [!DNL RTCDP] (모든 SKU), [!DNL AAM] 및 [!DNL Target] | 다음 세션 개인화 |
+| **[!UICONTROL at.js]** | [!DNL Adobe Audience Manager] (AAM) 및 [!DNL Target] | 다음 세션 개인화 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (Premium 또는 Ultimate) 및 [!DNL Target] | 다음 세션 개인화 |
+| **[!UICONTROL at.js]** | [!DNL RTCDP] (모든 SKU), [!DNL AAM] 및 [!DNL Target] | 다음 세션 개인화 |
 | [!DNL Adobe Experience Platform Web SDK] 또는 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (모든 SKU) 및 [!DNL Target] | <ul><li>다음 세션 개인화</li><li>에지를 통한 동일 페이지 개인화</li><li>세그먼트 공유 시 적용되는 거버넌스</li></ul> |
 | [!DNL Adobe Experience Platform Web SDK] 또는 [!DNL Experience Platform Server-Side API] | [!DNL RTCDP] (모든 SKU), [!DNL AAM] 및 [!DNL Target] | <ul><li>다음 세션 개인화<ul><li>[!DNL AAM] 세그먼트</li><li>[!DNL AAM]을 통한 서드파티 세그먼트</li></ul></li><li>에지를 통한 동일 페이지 개인화<ul><li>[!DNL RTCDP] 세그먼트</li><li>세그먼트 공유 시 적용되는 거버넌스</li></ul></li></ul> |
-| [!UICONTROL at.js]와(과) [!DNL Platform Web SDK]의 혼합 | [!DNL RTCDP] (모든 SKU) 및 [!DNL Target] | <ul><li>다음 세션 개인화<ul><li>[!UICONTROL at.js]가 있는 모든 페이지의 경우</li></ul></li><li>동일 페이지 개인화<ul><li>[!DNL Platform Web SDK]가 포함된 모든 페이지의 경우</li></ul></li></ul> |
-| [!UICONTROL at.js]와(과) [!DNL Platform Web SDK]의 혼합 | [!DNL RTCDP] (모든 SKU), [!DNL AAM] 및 [!DNL Target] | <ul><li>다음 세션 개인화<ul><li>[!UICONTROL at.js]가 있는 모든 페이지의 경우</li><li>[!DNL AAM] 세그먼트</li><li>[!DNL AAM]을 통한 서드파티 세그먼트</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;와(과) [!DNL Platform Web SDK]의 혼합 | [!DNL RTCDP] (모든 SKU) 및 [!DNL Target] | <ul><li>다음 세션 개인화<ul><li>**[!UICONTROL at.js]**&#x200B;가 있는 모든 페이지의 경우</li></ul></li><li>동일 페이지 개인화<ul><li>[!DNL Platform Web SDK]가 포함된 모든 페이지의 경우</li></ul></li></ul> |
+| **[!UICONTROL at.js]**&#x200B;와(과) [!DNL Platform Web SDK]의 혼합 | [!DNL RTCDP] (모든 SKU), [!DNL AAM] 및 [!DNL Target] | <ul><li>다음 세션 개인화<ul><li>**[!UICONTROL at.js]**&#x200B;가 있는 모든 페이지의 경우</li><li>[!DNL AAM] 세그먼트</li><li>[!DNL AAM]을 통한 서드파티 세그먼트</li></ul></li></ul> |
 
 ## 세그먼트 평가 시간 {#segment-evaluation-time}
 
@@ -83,7 +83,7 @@ RTCDP에 대한 자세한 내용은 [Real-Time Customer Data Platform 개요](ht
 | 시나리오 | 에지 세그먼트 (밀리초 평가) | 스트리밍 세그먼트 (분 평가) | 배치 세그먼트 평가 |
 | --- | --- | --- | --- |
 | DNL [!DNL Adobe Experience Platform] SDK의 이벤트/데이터 | 예 | 예 | 해당 사항 없음 |
-| [!UICONTROL at.js]의 이벤트 | 아니오 | 예 | 해당 사항 없음 |
+| **[!UICONTROL at.js]**&#x200B;의 이벤트 | 아니오 | 예 | 해당 사항 없음 |
 | [!DNL Target Mobile] SDK 이벤트 | 아니오 | 예 | 해당 사항 없음 |
 | 배치 업로드 이벤트 | 아니요 | 아니오 | 예 |
 | 오프라인 데이터 이벤트 (스트림) | 아니오 | 예 | 예 |

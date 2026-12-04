@@ -38,7 +38,7 @@ topic_v2:
     internal-label: Machine learning
   - id: fd2e3797-f2ea-4b36-a9af-52acf5e90513
     internal-label: Customer profiles
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '2072'
 ht-degree: 12%
@@ -148,7 +148,7 @@ A/B 활동 흐름 내의 이 선택 사항을 사용하면 머신 러닝을 사�
 
 전체 경험을 정의하거나 **[!UICONTROL 시각적 경험 작성기]**(VEC) 기능의 전체 세트를 사용하거나 페이지의 구조를 변경하려면 **[!UICONTROL Automated Personalization]** 대신 **[!UICONTROL 자동 타겟]**&#x200B;을(를) 고려해 보십시오.
 
-| | [!UICONTROL 자동 타깃팅] | [!UICONTROL 자동화된 개인화] |
+| | **[!UICONTROL 자동 타깃팅]** | **[!UICONTROL 자동화된 개인화]** |
 |---|---|---|
 | **경험 정의** | 여러 변경 사항을 포함할 수 있는 전체 경험을 정의합니다. | 개별 오퍼가 자동으로 결합되어 경험을 형성합니다. |
 | **[!UICONTROL 시각적 경험 작성기] 기능** | **[!UICONTROL 자동 타겟]**&#x200B;은(는) A/B 활동 워크플로우에 포함되어 있으므로 보다 발전되고 완전한 VEC의 이점을 얻을 수 있습니다. [QA 링크](/help/main/c-activities/c-activity-qa/activity-qa.md)를 사용할 수도 있습니다. | 사용자 지정 코드 편집기, 여러 경험 대상 및 기타 기능은 지원되지 않습니다. |

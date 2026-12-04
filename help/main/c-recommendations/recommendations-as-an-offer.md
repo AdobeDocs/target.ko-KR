@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '571'
 ht-degree: 12%
@@ -29,11 +29,11 @@ ht-degree: 12%
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** [!UICONTROL A/B 테스트] 및 [!UICONTROL 경험 타깃팅]&#x200B;(XT) 활동에서 오퍼로서 권장 사항을 추가, 편집 및 삭제하는 방법을 알아봅니다.
+**이 페이지에서:** **[!UICONTROL A/B 테스트]** 및 **[!UICONTROL 경험 타깃팅]**(XT) 활동에서 오퍼로서 권장 사항을 추가, 편집 및 삭제하는 방법을 알아봅니다.
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL 권장 사항] 활동 외에 권장 사항은 [!UICONTROL A/B 테스트]&#x200B;([!UICONTROL 자동 할당] 및 [!UICONTROL 자동 타겟] 포함) 및 [!UICONTROL 경험 타깃팅]&#x200B;(XT) 활동 내에 포함될 수 있습니다. 이렇게 하면 다음 작업을 수행할 수 있습니다.
+**[!UICONTROL 권장 사항]** 활동 외에 권장 사항은 **[!UICONTROL A/B 테스트]**(**[!UICONTROL 자동 할당]** 및 **[!UICONTROL 자동 타겟]** 포함) 및 **[!UICONTROL 경험 타깃팅]**(XT) 활동 내에 포함될 수 있습니다. 이렇게 하면 다음 작업을 수행할 수 있습니다.
 
 * 동일한 활동에서 권장 사항 및 비권장 사항 콘텐츠를 테스트하고 타기팅할 수 있습니다.
 * 여러 권장 사항의 순서를 포함하여 페이지의 권장 사항 배치를 테스트합니다.
@@ -42,7 +42,7 @@ ht-degree: 12%
 
 ## 오퍼로서 권장 사항 추가 {#add-recs-offer}
 
-[!UICONTROL A/B 테스트] 또는 XT 활동에서 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC)를 사용하여 경험을 만드는 동안 권장 사항이 오퍼로 추가됩니다.
+**[!UICONTROL A/B 테스트]** 또는 XT 활동에서 **[!UICONTROL 시각적 경험 작성기]**(VEC)를 사용하여 경험을 만드는 동안 권장 사항이 오퍼로 추가됩니다.
 
 1. VEC의 안내가 있는 3단계 워크플로우를 시작하여 [A/B 테스트](/help/main/c-activities/t-test-ab/t-test-create-ab/test-create-ab.md) 또는 [경험 타깃팅](/help/main/c-activities/t-experience-target/t-xt-create/xt-create.md)(XT) 활동을 만듭니다.
 
@@ -71,7 +71,7 @@ ht-degree: 12%
 
 1. **[!UICONTROL 저장]**&#x200B;을 클릭합니다.
 
-1. 안내가 있는 3단계 워크플로우로 [!UICONTROL A/B 테스트] 또는 XT 활동 구성을 완료합니다.
+1. 안내가 있는 3단계 워크플로우로 **[!UICONTROL A/B 테스트]** 또는 XT 활동 구성을 완료합니다.
 
 ## 권장 사항 오퍼 편집 {#edit-recs-offer}
 
@@ -100,7 +100,7 @@ ht-degree: 12%
 
 ## 권장 사항 오퍼의 상태 보기 {#status}
 
-권장 사항 오퍼(알고리즘)의 상태는 권장 사항 오퍼가 포함된 [!UICONTROL A/B 테스트] 및 XT 활동에 대한 **[!UICONTROL 개요]** 페이지 하단에 표시됩니다. 상태는 다음 중 하나입니다.
+권장 사항 오퍼(알고리즘)의 상태는 권장 사항 오퍼가 포함된 **[!UICONTROL A/B 테스트]** 및 XT 활동에 대한 **[!UICONTROL 개요]** 페이지 하단에 표시됩니다. 상태는 다음 중 하나입니다.
 
 * **[!UICONTROL 결과 준비]**
 * **[!UICONTROL 결과가 준비되지 않음]**

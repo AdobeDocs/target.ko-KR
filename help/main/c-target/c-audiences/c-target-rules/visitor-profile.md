@@ -16,7 +16,7 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: b432211b33d700e8a06c8433734f465fd80481e2
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '251'
 ht-degree: 36%
@@ -35,13 +35,13 @@ ht-degree: 36%
 
    방문자 프로필 매개 변수는 mbox(프로필)를 통해 전달됩니다. 새 방문자 또는 재방문자를 대상으로 지정하거나 모든 사용자를 포함할 수 있습니다.
 
-   * [!UICONTROL 새 방문자]
-   * [!UICONTROL 재방문자]
-   * [!UICONTROL 다른 테스트에서]
-   * [!UICONTROL 다른 테스트에 없음]
-   * [!UICONTROL 세션의 첫 페이지]
-   * [!UICONTROL 세션의 첫 번째 페이지가 아님]
-   * [!UICONTROL 카테고리 선호도]
+   * **[!UICONTROL 새 방문자]**
+   * **[!UICONTROL 재방문자]**
+   * **[!UICONTROL 다른 테스트에서]**
+   * **[!UICONTROL 다른 테스트에 없음]**
+   * **[!UICONTROL 세션의 첫 페이지]**
+   * **[!UICONTROL 세션의 첫 번째 페이지가 아님]**
+   * **[!UICONTROL 카테고리 선호도]**
 
    방문자 프로필은 새로운 `mboxPC`가 있는 각 mbox 호출의 로컬 엣지 메모리에 생성됩니다. 30분 동안 활동이 없으면 프로필이 [!DNL Target] 데이터베이스에 저장되고 다른 엣지에서 액세스할 수 있습니다.
 

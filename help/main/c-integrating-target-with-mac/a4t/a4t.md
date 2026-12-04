@@ -35,7 +35,7 @@ topic_v2:
     internal-label: Data collection
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: b87dcc30a1877e967df00cd358f7964be0956429
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '1113'
 ht-degree: 17%
@@ -91,7 +91,7 @@ A4T를 활동의 보고 소스로 사용하기 전에 다음 사항을 검토하
 | [자동 할당을 사용하는 A/B 활동](/help/main/c-activities/automated-traffic-allocation/automated-traffic-allocation.md) | 예 | [자동 할당 및 자동 타겟팅 활동에 대한 A4T 지원](/help/main/c-integrating-target-with-mac/a4t/a4t-at-aa.md)을 참조하십시오. |
 | [자동 타겟팅을 사용하는 A/B 활동](/help/main/c-activities/auto-target/auto-target-to-optimize.md) | 예 | 자동 타겟 활동에 대한 A4T 지원은 [!DNL Platform Web SDK] 및 at.js 모두에서 사용할 수 있습니다. |
 | [경험 타겟팅(XT)](/help/main/c-activities/t-experience-target/experience-target.md) | 예 |  |
-| [다변량 테스트(MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | 예 | [!UICONTROL 요소 기여도] 보고서에 mbox 기반 목표 지표가 필요합니다. [!UICONTROL 요소 기여도] 보고서는 현재 [!DNL Analytics] 지표를 지원하지 않습니다. |
+| [다변량 테스트(MVT)](/help/main/c-activities/c-multivariate-testing/multivariate-testing.md) | 예 | **[!UICONTROL 요소 기여도]** 보고서에 mbox 기반 목표 지표가 필요합니다. **[!UICONTROL 요소 기여도]** 보고서는 현재 [!DNL Analytics] 지표를 지원하지 않습니다. |
 | [Automated Personalization(AP) 활동](/help/main/c-activities/t-automated-personalization/automated-personalization.md) | 아니요 |  |
 | [추천 활동](/help/main/c-recommendations/recommendations.md) | 예 |  |
 | [리디렉션 오퍼를 사용하는 모든 활동](/help/main/c-integrating-target-with-mac/a4t/r-a4t-faq/a4t-faq-redirect-offers.md) | 예 |  |
@@ -110,11 +110,11 @@ A4T 보고서는 [!DNL Target]에서 사용할 수 있으며 [!DNL Analytics]에
 
 보고서의 **[!UICONTROL 표 보기]**&#x200B;와 **[!UICONTROL 그래프 보기]** 사이를 전환하려면 보고서의 오른쪽 상단에 있는 해당 아이콘을 클릭합니다.
 
-다음 그림은 사용 가능한 [!DNL Analytics]개의 목표 지표를 표시하는 [!UICONTROL 보고서 지표] 드롭다운 목록과 함께 A4T 보고서의 [!UICONTROL 그래프 보기]를 보여 줍니다.
+다음 그림은 사용 가능한 [!DNL Analytics]개의 목표 지표를 표시하는 **[!UICONTROL 보고서 지표]** 드롭다운 목록과 함께 A4T 보고서의 **[!UICONTROL 그래프 보기]**&#x200B;를 보여 줍니다.
 
 Analytics 목표 지표 목록에서 보고서 지표 드롭다운 목록이 열려 있는 A4T 보고서의 ![그래프 보기](assets/a4t_report_graph2.png)
 
-다음 그림은 A4T 보고서의 [!UICONTROL 표 보기]를 보여줍니다.
+다음 그림은 A4T 보고서의 **[!UICONTROL 표 보기]**&#x200B;를 보여줍니다.
 
 ![각 경험에 대한 고유 방문자 수, 전환율, 상승도 및 신뢰도 열이 있는 A4T 보고서의 표 보기](assets/a4t_report_graph1.png)
 

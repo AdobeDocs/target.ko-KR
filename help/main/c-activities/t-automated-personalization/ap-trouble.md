@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Optimization
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '771'
 ht-degree: 7%
@@ -39,7 +39,7 @@ ht-degree: 7%
 
 >[!ENDSHADEBOX]
 
-활동이 항상 예상대로 수행되지 않습니다. 다음 목록을 사용하여 [!UICONTROL Automated Personalization]&#x200B;(AP) 활동에서 일반적인 문제의 원인을 식별하고 제안된 해결 방법을 적용하십시오.
+활동이 항상 예상대로 수행되지 않습니다. 다음 목록을 사용하여 **[!UICONTROL Automated Personalization]**(AP) 활동에서 일반적인 문제의 원인을 식별하고 제안된 해결 방법을 적용하십시오.
 
 ## 모델 및 상승도 {#models-and-lift}
 

@@ -21,10 +21,10 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '1347'
-ht-degree: 54%
+source-wordcount: '1341'
+ht-degree: 53%
 ---
 # 사용자 지정 엔티티 속성 {#custom-entity-attributes}
 
@@ -71,7 +71,7 @@ ht-degree: 54%
 
 >[!NOTE]
 >
->속성을 다중 값에서 단일 값으로 변경하려면 카탈로그를 삭제하고 수정된 제품 데이터를 업로드해야 합니다. 카탈로그를 삭제해도 제품 ID와 연결된 이전 데이터는 삭제되지 않습니다. 자세한 내용은 *Adobe Recommendations Classic* 설명서의 [시스템에서 모든 항목 삭제](/help/main/assets/adobe-recommendations-classic.pdf)를 참조하십시오.
+>속성을 다중 값에서 단일 값으로 변경하려면 카탈로그를 삭제하고 수정된 제품 데이터를 업로드해야 합니다. 카탈로그를 삭제해도 제품 ID와 연결된 이전 데이터는 삭제되지 않습니다. 자세한 내용은 [시스템에서 모든 항목 삭제](/help/main/assets/adobe-recommendations-classic.pdf)를 참조하십시오.
 
 **제한 사항**:
 

@@ -31,9 +31,9 @@ topic_v2:
     internal-label: Troubleshooting
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
-source-wordcount: '1334'
+source-wordcount: '1335'
 ht-degree: 76%
 ---
 # 리소스 및 연락처 정보
@@ -42,9 +42,9 @@ Target 기능에 대해 학습하는 데 도움이 되는 추가 리소스 및 T
 
 ## [!UICONTROL Target 커뮤니티 포럼] {#concept_9C203A8AED054DFFA9A504811DB6BA42}
 
-인사이트 및 공동 작업을 위한 허브인 [!UICONTROL Adobe Target 커뮤니티]를 살펴보십시오.
+인사이트 및 공동 작업을 위한 허브인 **[!UICONTROL Adobe Target 커뮤니티]**&#x200B;를 살펴보십시오.
 
-[!UICONTROL Adobe Target 커뮤니티 포럼]은(는) 모든 항목 [!DNL Adobe Targe]에 대한 이동 대상입니다. 이제 막 시작했거나 숙련된 실무자에 관계없이 커뮤니티에서는 다음과 같은 작업을 수행할 수 있는 유용한 기회를 제공합니다.
+**[!UICONTROL Adobe Target 커뮤니티 포럼]**&#x200B;은(는) 모든 [!DNL Adobe Targe]t에 대한 이동 대상입니다. 이제 막 시작했거나 숙련된 실무자에 관계없이 커뮤니티에서는 다음과 같은 작업을 수행할 수 있는 유용한 기회를 제공합니다.
 
 * **[!DNL Target]개 기능 살펴보기**: 모범 사례를 학습하고 [!DNL Target]을(를) 사용하는 새로운 방법을 알아봅니다.
 * **연결 및 공동 작업**: 동료 및 [!DNL Adobe] 전문가와 협력하여 통찰력을 공유하고 문제를 함께 해결하십시오.
@@ -57,7 +57,7 @@ Target 기능에 대해 학습하는 데 도움이 되는 추가 리소스 및 T
 ## Target 기본 사항 웨비나 시리즈 {#concept_11902FAC95C64479AABE020557A7EEE4}
 
 +++세부 정보 보기
-[!UICONTROL Adobe Target 커뮤니티]에서 제공한 고객 성공 이니셔티브인 [[Target 기본 사항 웨비나 시리즈]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}를 살펴보십시오. 예정된 세션에 대한 등록 세부 정보에 액세스하고 이전 웨비나의 녹화본을 탐색하여 [!DNL Target] 기능, 모범 사례 및 실제 사용 사례를 더 깊이 이해할 수 있습니다.
+**[!UICONTROL Adobe Target 커뮤니티]**&#x200B;에서 제공한 고객 성공 이니셔티브인 [[Target 기본 사항 웨비나 시리즈]](https://landing.adobe.com/acs/2018/na/adobe-target/registration.html){target=_blank}를 살펴보십시오. 예정된 세션에 대한 등록 세부 정보에 액세스하고 이전 웨비나의 녹화본을 탐색하여 [!DNL Target] 기능, 모범 사례 및 실제 사용 사례를 더 깊이 이해할 수 있습니다.
 
 +++
 
@@ -142,7 +142,7 @@ Adobe Experience Cloud 고객 지원 센터 팀은 고객 지원을 위해 구�
 
 ### 피드백 {#section_8154D6D712054220A90D85FA8E92933E}
 
-이 솔루션과 관련된 모든 제안이나 피드백을 환영합니다. [Adobe Target Experience League Community](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=ko)에 개선 아이디어와 제안을 추가할 수 있습니다. [!UICONTROL 아이디어] 탭을 클릭합니다.
+이 솔루션과 관련된 모든 제안이나 피드백을 환영합니다. [Adobe Target Experience League Community](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=ko)에 개선 아이디어와 제안을 추가할 수 있습니다. **[!UICONTROL 아이디어]** 탭을 클릭합니다.
 
 ### 법적 정보 {#section_A6E1844D4AC2485CADBF6D05116E3D59}
 

@@ -34,10 +34,10 @@ topic_v2:
     internal-label: Insights
   - id: eb30f47f-d87a-400f-8f78-63ce7979ff56
     internal-label: Machine learning
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2038'
-ht-degree: 48%
+source-wordcount: '2034'
+ht-degree: 49%
 ---
 # [!DNL Target] 머신 러닝 알고리즘에서 사용하는 데이터 {#ap-data}
 
@@ -81,7 +81,7 @@ ht-degree: 48%
 
 [!DNL Target] 기계 학습 알고리즘에서 기능을 차단하여 **[!UICONTROL Automated Personalization]** 또는 **[!UICONTROL 자동 타겟]** 모델 또는 활동에서 사용할 수 없습니다.
 
-자세한 내용은 *[!DNL Adobe Target]개발자 안내서*&#x200B;의 [모델 API(차단 목록에 추가) 개요](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=ko){target=_blank}를 참조하십시오.
+자세한 내용은 [모델 API(차단 목록에 추가) 개요](https://experienceleague.adobe.com/docs/target-dev/developer/api/models-api/models-api.html?lang=ko){target=_blank}를 참조하십시오.
 
 ## 장치 및 모바일 데이터 {#device-mobile}
 

@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '421'
 ht-degree: 24%
@@ -36,7 +36,7 @@ ht-degree: 24%
 
 >[!ENDSHADEBOX]
 
-[!DNL Adobe Target] A/B, [!UICONTROL 경험 타깃팅]&#x200B;(XT) 또는 [!UICONTROL 다변량 테스트]&#x200B;(MVT) 활동에서 지표를 사용하여 방문이 성공적으로 수행된 시기를 확인합니다. 성공 지표에 대한 자세한 내용은 [성공 지표](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)를 참조하십시오.
+[!DNL Adobe Target] A/B, **[!UICONTROL 경험 타깃팅]**(XT) 또는 **[!UICONTROL 다변량 테스트]**(MVT) 활동에서 지표를 사용하여 방문이 성공적으로 수행된 시기를 확인합니다. 성공 지표에 대한 자세한 내용은 [성공 지표](/help/main/c-activities/r-success-metrics/success-metrics.md#overview)를 참조하십시오.
 
 >[!NOTE]
 >

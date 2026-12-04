@@ -29,9 +29,9 @@ topic_v2:
     internal-label: Security
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 28d8fe7a7465ca7b725f504720045ec4bf0519d9
+source-git-commit: c04999d0bbdbac0ce3d84af43bf39c591aa757e4
 workflow-type: tm+mt
-source-wordcount: '2420'
+source-wordcount: '2411'
 ht-degree: 8%
 ---
 # [!UICONTROL 시각적 경험 작성기] 모범 사례 및 제한 사항 {#vec-best-practices}
@@ -65,7 +65,7 @@ VEC를 사용할 때는 다음 방법이 적용됩니다.
 
 +++ [!UICONTROL 향상된 경험 작성기]가 사이트의 보안 페이지에 로드되지 않는 경우 IP 주소 추가
 
-**[!UICONTROL 고급 경험 작성기]** 프록시에 사용되는 [!DNL Adobe] 서버의 IP 주소 허용 목록에 추가로 로드 문제가 해결되었습니다. 이러한 IP 주소는 활동 편집에만 필요합니다. 사이트 방문자는 허용 목록에추가된으로 이용할 필요가 없습니다. IP 주소가 [EEC가 공용 IP에서 액세스할 수 없는 내부 QA URL을 로드하지 않습니다.](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses)(*고급 경험 작성기 관련 문제 해결*).
+**[!UICONTROL 고급 경험 작성기]** 프록시에 사용되는 [!DNL Adobe] 서버의 IP 주소 허용 목록에 추가로 로드 문제가 해결되었습니다. 이러한 IP 주소는 활동 편집에만 필요합니다. 사이트 방문자는 허용 목록에추가된으로 이용할 필요가 없습니다. IP 주소가 [공용 IP에서 액세스할 수 없는 내부 QA URL이 EEC에 로드되지 않습니다](/help/main/c-experiences/c-visual-experience-composer/r-troubleshoot-composer/troubleshooting-issues-related-to-the-enhanced-experience-composer-eec.md#eec-ip-addresses).
 
 +++
 

@@ -26,7 +26,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '488'
 ht-degree: 13%
@@ -47,7 +47,7 @@ ht-degree: 13%
 
 `/`, `?`, `#`, `:`, `=`, `+`, `-` 및 `@` 문자는 활동 이름에 사용할 수 없습니다.
 
-[!UICONTROL Recommendations Classic]의 다른 활동에 대해 [!DNL Recommendations] 활동의 이름이 이미 있는 경우 새 활동이 새 이름으로 다시 동기화됩니다. 새 이름은 고유한 이름을 만들기 위해 타임스탬프가 추가된 원래 이름입니다. [!DNL Target Standard/Premium]과(와) [!UICONTROL Recommendations Classic]에 모두 표시됩니다.
+**[!UICONTROL Recommendations Classic]**&#x200B;의 다른 활동에 대해 [!DNL Recommendations] 활동의 이름이 이미 있는 경우 새 활동이 새 이름으로 다시 동기화됩니다. 새 이름은 고유한 이름을 만들기 위해 타임스탬프가 추가된 원래 이름입니다. [!DNL Target Standard/Premium]과(와) **[!UICONTROL Recommendations Classic]**&#x200B;에 모두 표시됩니다.
 
 ## 목표
 

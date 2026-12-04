@@ -20,7 +20,7 @@ subfeature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
 workflow-type: tm+mt
 source-wordcount: '403'
 ht-degree: 25%
@@ -33,7 +33,7 @@ ht-degree: 25%
 
 >[!ENDSHADEBOX]
 
-[!UICONTROL 활동 URL]은(는) 활동에 사용되는 페이지를 결정합니다. 활동이 [!DNL Adobe Target]에서 디자인될 때 [!UICONTROL 시각적 경험 작성기]&#x200B;(VEC) 또는 [!UICONTROL 양식 기반 경험 작성기]에서 열리는 페이지입니다.
+**[!UICONTROL 활동 URL]**&#x200B;은(는) 활동에 사용되는 페이지를 결정합니다. 활동이 [!DNL Adobe Target]에서 디자인될 때 **[!UICONTROL 시각적 경험 작성기]**(VEC) 또는 **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;에서 열리는 페이지입니다.
 
 ## 활동 URL 지정 {#specify-url}
 
