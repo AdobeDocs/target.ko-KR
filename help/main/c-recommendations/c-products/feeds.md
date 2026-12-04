@@ -400,7 +400,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 * 피드의 목적 이해
 * 피드 값 이해
 
->[!VIDEO](https://video.tv.adobe.com/v/27695)
+>[!VIDEO](https://video.tv.adobe.com/v/33985?captions=kor)
 
 +++
 
@@ -411,7 +411,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 * 피드 설정
 * 사용할 피드 유형 파악
 
->[!VIDEO](https://video.tv.adobe.com/v/27696)
+>[!VIDEO](https://video.tv.adobe.com/v/33984?captions=kor)
 
 +++
 

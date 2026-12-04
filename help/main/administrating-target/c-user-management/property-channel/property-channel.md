@@ -306,7 +306,7 @@ ht-degree: 21%
 * 속성 및 작업 영역의 개념과 이러한 경계 및 그룹화가 작동하여 사용자의 액세스 수준을 제어할 수 있는 방법
 * 조직이 고려할 다른 속성 예
 
->[!VIDEO](https://video.tv.adobe.com/v/19042/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421740?captions=kor)
 
 +++
 

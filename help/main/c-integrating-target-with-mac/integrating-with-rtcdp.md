@@ -147,7 +147,7 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 
 자세한 내용은 [Real-Time CDP 및 Adobe Target을 사용한 다음 히트 개인화](https://experienceleague.adobe.com/docs/platform-learn/tutorials/experience-cloud/next-hit-personalization.html?lang=ko){target=_blank}를 참조하십시오.
 
->[!VIDEO](https://video.tv.adobe.com/v/340091?quality=12&learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/342980?captions=kor&quality=12&learn=on)
 
 +++
 
@@ -155,7 +155,7 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 
 이 비디오는 [!DNL Real-Time CDP]에서 [!DNL Target]&#x200B;(으)로 세그먼트 및 프로필 특성 전송을 시작하기 위해 [!DNL Real-Time Customer Data Platform]에서 [!DNL Adobe Target] 대상을 구성하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3418799/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3449800/?captions=kor&learn=on)
 
 +++
 
@@ -163,7 +163,7 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 
 이 비디오는 [!DNL Adobe Real-Time Customer Data Platform]에서 [!DNL Adobe Target]&#x200B;(으)로 세그먼트 및 프로필 특성을 활성화하여 웹 사이트, 모바일 앱 및 기타 디지털 속성에 실시간으로 개인화된 콘텐츠를 표시하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419036/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3447362/?captions=kor&learn=on)
 
 +++
 
@@ -171,7 +171,7 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 
 이 비디오는 [!DNL Adobe Target]의 [!DNL Real-Time Customer Data Platform] 세그먼트를 사용하여 웹 사이트 및 모바일 앱에서 개인화된 경험을 전달하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419149/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3446834/?captions=kor&learn=on)
 
 +++
 
@@ -179,7 +179,7 @@ Real-Time CDP 프로필 속성을 [!DNL Target]과 공유하여 HTML 오퍼 및 
 
 이 비디오는 [!DNL Adobe Target]에서 [!DNL Adobe Real-Time Customer Data Platform] 프로필 속성을 사용하여 웹 사이트 및 모바일 앱에서 개인화된 경험을 전달하는 방법을 보여 줍니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/3419318/?learn=on)
+>[!VIDEO](https://video.tv.adobe.com/v/3451900/?captions=kor&learn=on)
 
 +++
 

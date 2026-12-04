@@ -432,7 +432,7 @@ HTML 페이지에 다음 코드를 추가하여 at.js를 통해 Google Analytics
 
 [!DNL Target] **[!UICONTROL 관리]** 메뉴 UI(이전 **[!UICONTROL 설정]**)는 향상된 성능을 제공하고, 새로운 기능을 출시할 때 필요한 유지 관리 시간을 줄이고, 제품 전반에 걸쳐 사용자 경험을 개선할 수 있도록 새롭게 디자인되었습니다. 비디오에 있는 정보는 정확하지만 옵션이 약간 다른 위치에 있습니다. 비디오에는 각각 `offer.name` 및 `offer.id`(으)로 바뀐 `option.name` 및 `option.id`이(가) 언급되어 있습니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/23253/)
+>[!VIDEO](https://video.tv.adobe.com/v/33347?captions=kor)
 
 +++
 

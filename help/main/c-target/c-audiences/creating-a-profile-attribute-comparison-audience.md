@@ -79,6 +79,6 @@ ht-degree: 55%
 
 이 기능을 사용할 수 있는 시나리오 및 자세한 내용은 비디오를 참조하십시오.
 
->[!VIDEO](https://video.tv.adobe.com/v/23218/)
+>[!VIDEO](https://video.tv.adobe.com/v/30947?captions=kor)
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-creating-a-profile-attribute-comparison-audience.md}}

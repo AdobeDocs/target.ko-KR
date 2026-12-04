@@ -211,7 +211,7 @@ ht-degree: 21%
   * 작업 영역에 속성 추가
 * 기본 작업 영역 이해
 
->[!VIDEO](https://video.tv.adobe.com/v/19463/)
+>[!VIDEO](https://video.tv.adobe.com/v/3421734?captions=kor)
 
 +++
 
