@@ -154,7 +154,7 @@ ht-degree: 14%
 
    보고서에 사용할 환경(호스트 그룹)을 선택하십시오. 자세한 내용은 [호스트](/help/main/administrating-target/hosts.md#hosts)를 참조하십시오.
 
-   조직에서 [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank}(AEP)을 사용하여 지표 데이터를 [!DNL Target]에 보내는 경우 AEP 데이터 스트림의 환경이 [!DNL Target] 보고서 설정의 환경과 일치해야 합니다.
+   조직에서 [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=ko){target=_blank}(AEP)을 사용하여 지표 데이터를 [!DNL Target]에 보내는 경우 AEP 데이터 스트림의 환경이 [!DNL Target] 보고서 설정의 환경과 일치해야 합니다.
 
    +++
 

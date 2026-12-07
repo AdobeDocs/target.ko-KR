@@ -90,13 +90,13 @@ ht-degree: 23%
 
 +++ [!DNL Adobe]에게 [!DNL Target]에 대한 답변과 추가 정보를 찾을 수 있는 커뮤니티/포럼이 있습니까?
 
-[Target 커뮤니티 포럼](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}에서 [!DNL Target]명의 전문가를 연결합니다. 구성원은 [!DNL Target]을(를) 사용하여 개인화 및 실험을 추진하는 다른 사용자와 전문성을 공유하고, 질문하고, 공동 작업합니다. 번영하는 커뮤니티는 적극적인 참여에 달려 있으므로 통찰력과 경험을 제공하는 것은 다른 사람이 성공하는 데 도움이 됩니다.
+[Target 커뮤니티 포럼](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=ko){target=_blank}에서 [!DNL Target]명의 전문가를 연결합니다. 구성원은 [!DNL Target]을(를) 사용하여 개인화 및 실험을 추진하는 다른 사용자와 전문성을 공유하고, 질문하고, 공동 작업합니다. 번영하는 커뮤니티는 적극적인 참여에 달려 있으므로 통찰력과 경험을 제공하는 것은 다른 사람이 성공하는 데 도움이 됩니다.
 
 +++
 
 +++ [!DNL Target]에서 지원하는 브라우저는 무엇입니까?
 
-[지원되는 브라우저](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} 매트릭스에 자세한 내용이 있습니다. 지원에는 [!DNL Target Standard] 및 [!DNL Target Premium] 인터페이스와 데스크톱 및 장치에 대한 최종 사용자 브라우저 지원의 두 가지 측면이 있습니다.
+[지원되는 브라우저](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=ko){target=_blank} 매트릭스에 자세한 내용이 있습니다. 지원에는 [!DNL Target Standard] 및 [!DNL Target Premium] 인터페이스와 데스크톱 및 장치에 대한 최종 사용자 브라우저 지원의 두 가지 측면이 있습니다.
 
 [!DNL Target] 인터페이스에 대해 [!DNL Safari]이(가) 지원됩니다. [!DNL Safari]에서 지원되지 않는 **[!UICONTROL 시각적 경험 작성기]**(VEC) 및 **[!UICONTROL 고급 경험 작성기]**(EEC)를 제외한 모든 기능을 사용하여 [!DNL Safari]에서 양식 기반 활동을 만들 수 있습니다. VEC 또는 EEC에서 경험을 편집하려면 [!DNL Google Chrome]을(를) 사용합니다.
 
@@ -348,7 +348,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션은 약간 수정하거나
 통합의 다음 측면은 주요 기능을 제공합니다.
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [고객 속성](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
+* [고객 속성](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ko)
 * [대상자](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -395,7 +395,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션은 약간 수정하거나
 
 +++ [!DNL Target] API에 대한 자세한 내용은 어디에서 확인할 수 있습니까?
 
-[배달 API, NodeJS SDK 및 Recommendations API 설명서](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}는 API에 대한 완전한 설명서를 제공합니다.
+[배달 API, NodeJS SDK 및 Recommendations API 설명서](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=ko){target=_blank}는 API에 대한 완전한 설명서를 제공합니다.
 
 +++
 

@@ -50,7 +50,7 @@ ht-degree: 25%
 
 대상자는 거실 가구를 사는 성향보다 식당 가구를 사는 성향이 더 크다고 정의할 수 있다. 그런 다음 [!DNL Target]은(는) 특정 방문자의 식당 및 거실 성향 점수를 동적으로 비교하여 해당 방문자가 이 대상자에 적합한지 여부를 결정합니다.
 
-자세한 내용은 [데이터를 Target으로 가져오는 방법](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}을 참조하세요.
+자세한 내용은 [데이터를 Target으로 가져오는 방법](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=ko){target=_blank}을 참조하세요.
 
 ## 프로필 속성 비교 대상자 만들기 {#create}
 

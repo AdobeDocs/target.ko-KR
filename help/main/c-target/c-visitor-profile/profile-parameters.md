@@ -47,7 +47,7 @@ ht-degree: 53%
 
 | 매개변수 유형 | 설명 |
 |--- |--- |
-| mbox | mbox를 만들 때 페이지 코드를 통해 직접 전달됩니다. [글로벌 Mbox에 매개 변수 전달](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}을 참조하십시오.<P>**참고**: [!DNL Target]에는 mbox 호출당 50개의 고유 프로필 속성 제한이 있습니다. 50개 이상의 프로필 특성을 [!DNL Target]에 전달해야 하는 경우 **[!UICONTROL 프로필 업데이트 API]** 메서드를 사용하여 전달하십시오. 자세한 내용은 [프로필 업데이트](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html){target=_blank}를 참조하세요. |
+| mbox | mbox를 만들 때 페이지 코드를 통해 직접 전달됩니다. [글로벌 Mbox에 매개 변수 전달](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ko){target=_blank}을 참조하십시오.<P>**참고**: [!DNL Target]에는 mbox 호출당 50개의 고유 프로필 속성 제한이 있습니다. 50개 이상의 프로필 특성을 [!DNL Target]에 전달해야 하는 경우 **[!UICONTROL 프로필 업데이트 API]** 메서드를 사용하여 전달하십시오. 자세한 내용은 [프로필 업데이트](https://experienceleague.adobe.com/docs/target-dev/developer/api/profile-apis/profile-api-overview.html?lang=ko){target=_blank}를 참조하세요. |
 | 프로필 | JavaScript 코드 스니펫으로 바로 정의됩니다. 이들 스니펫은 소비자가 소비한 금액 합계와 같이 실행 중인 합계를 저장할 수 있으며 각 mbox 요청에 대해 실행됩니다. [프로필 스크립트](#profile-scripts)를 참조하세요. |
 
 ## 프로필 스크립트 {#profile-scripts}
@@ -198,7 +198,7 @@ if (mbox.name == 'Track_Interest') {
 
 ## 데이터 레이어에서 데이터 캡처 {#data-layer}
 
-프로필 스크립트는 서버측에서 실행되므로 데이터 레이어에 있는 페이지를 포함하여 페이지를 직접 읽을 수 없습니다. 데이터를 Target으로 가져오는 다른 [방법](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html){target=_blank}이나 mbox 요청을 통해 전달해야 합니다. 데이터가 [!DNL Target]에 있으면 프로필 스크립트는 데이터를 mbox 매개변수 또는 프로필 매개변수로 읽을 수 있습니다.
+프로필 스크립트는 서버측에서 실행되므로 데이터 레이어에 있는 페이지를 포함하여 페이지를 직접 읽을 수 없습니다. 데이터를 Target으로 가져오는 다른 [방법](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/methods-to-get-data-into-target.html?lang=ko){target=_blank}이나 mbox 요청을 통해 전달해야 합니다. 데이터가 [!DNL Target]에 있으면 프로필 스크립트는 데이터를 mbox 매개변수 또는 프로필 매개변수로 읽을 수 있습니다.
 
 ## 스크립트 프로필 매개변수에 대한 JavaScript 참조 {#javascript-reference}
 

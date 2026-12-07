@@ -29,7 +29,7 @@ ht-degree: 11%
 
 >[!ENDSHADEBOX]
 
-사용자 지정 매개 변수는 [!DNL Adobe Target]의 mbox 매개 변수입니다. mbox로 전달되거나 `targetPageParams` 함수와 함께 전달된 모든 mbox 매개 변수가 대상에 사용할 수 있도록 **[!UICONTROL Custom]** 범주에 나타납니다. 자세한 내용은 [글로벌 mbox에 매개 변수 전달](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html){target=_blank}을 참조하세요.
+사용자 지정 매개 변수는 [!DNL Adobe Target]의 mbox 매개 변수입니다. mbox로 전달되거나 `targetPageParams` 함수와 함께 전달된 모든 mbox 매개 변수가 대상에 사용할 수 있도록 **[!UICONTROL Custom]** 범주에 나타납니다. 자세한 내용은 [글로벌 mbox에 매개 변수 전달](https://experienceleague.adobe.com/docs/target-dev/developer/client-side/global-mbox/pass-parameters-to-global-mbox.html?lang=ko){target=_blank}을 참조하세요.
 
 mbox 매개 변수를 기반으로 하여 사용자 지정 대상을 만들 때 `mboxParameter`이(가) 더 이상 `mboxName`을(를) 묻는 메시지를 표시하지 않습니다. 이제 mbox 이름은 선택 사항입니다. 이 변경 사항으로 여러 mbox의 매개 변수를 사용하거나 아직 에지에 기록되지 않은 매개 변수를 참조할 수 있습니다.
 

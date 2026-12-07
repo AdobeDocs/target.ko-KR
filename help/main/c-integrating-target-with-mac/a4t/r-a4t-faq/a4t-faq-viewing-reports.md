@@ -78,7 +78,7 @@ ht-degree: 14%
 
 1. [!DNL Target] UI에서 **[!UICONTROL Analytics에서 보기]**&#x200B;를 클릭합니다.
 
-1. **[!UICONTROL 활동 노출 수]** 열을 [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html){target=_blank} 보고서에 추가합니다.
+1. **[!UICONTROL 활동 노출 수]** 열을 [[!DNL Analytics Workspace]](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/home.html?lang=ko){target=_blank} 보고서에 추가합니다.
 
 1. **[!UICONTROL 활동 노출 수]** 열에서 **[!UICONTROL 톱니바퀴]** 아이콘을 클릭합니다.
 
@@ -113,7 +113,7 @@ A4T 보고에는 지표를 표준화하는 몇 가지 옵션이 있습니다. �
 
 [!DNL Reports & Analytics]은(는) &quot;활동 노출 수&quot; 및 &quot;활동 전환&quot;에 동일한 터치 속성 모델을 적용하지만 [!DNL Analysis Workspace]은(는) [!DNL Target] 차원의 지속성으로 인해 부풀려진 것처럼 보일 수 있는 원시 지표를 표시합니다.
 
-[!DNL Analysis Workspace]에서 정확한 **[!UICONTROL 활동 노출 수]** 및 **[!UICONTROL 활동 전환]** 지표를 평가하려면 두 지표 모두에 **[!UICONTROL Same Touch]** 속성 모델이 적용되어 있는지 확인하십시오. 열 설정 톱니바퀴를 클릭하고 **[!UICONTROL 기본값이 아닌 속성 모델]**&#x200B;을 활성화한 다음 **[!UICONTROL 동일한 터치]**&#x200B;를 선택하여 모델을 적용할 수 있습니다. 속성에 대한 자세한 내용은 [Attribution IQ 개요](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html)를 참조하십시오.
+[!DNL Analysis Workspace]에서 정확한 **[!UICONTROL 활동 노출 수]** 및 **[!UICONTROL 활동 전환]** 지표를 평가하려면 두 지표 모두에 **[!UICONTROL Same Touch]** 속성 모델이 적용되어 있는지 확인하십시오. 열 설정 톱니바퀴를 클릭하고 **[!UICONTROL 기본값이 아닌 속성 모델]**&#x200B;을 활성화한 다음 **[!UICONTROL 동일한 터치]**&#x200B;를 선택하여 모델을 적용할 수 있습니다. 속성에 대한 자세한 내용은 [Attribution IQ 개요](https://experienceleague.adobe.com/docs/analytics/analyze/analysis-workspace/panels/attribution.html?lang=ko)를 참조하십시오.
 
 +++
 
@@ -200,7 +200,7 @@ A4T 보고에는 지표를 표준화하는 몇 가지 옵션이 있습니다. �
 
 두 경험 모두 전환 전에 표시되었으므로 둘 다 주문에 대한 &quot;크레딧&quot;을 받습니다. 다만 시스템 내에서 한 차례 발주가 이뤄졌을 뿐 총계는 이를 반영한다. [!DNL Target] 보고의 경우 [!DNL Target] 활동은 다른 활동과 비교하여 어느 활동이 더 성공적인지 확인하지 않으므로 사용자가 본 모든 활동이 크레딧을 받은 것은 문제가 되지 않습니다. 단일 활동 내에 있는 두 항목의 결과를 비교합니다. 사용자가 동일한 활동에서 다른 경험을 볼 수 없으므로 주문 크레딧의 교차 오염은 우려되지 않습니다.
 
-자세한 내용은 [전환 변수(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html)을 참조하십시오.
+자세한 내용은 [전환 변수(eVar)](https://experienceleague.adobe.com/docs/analytics/admin/admin-tools/conversion-variables/conversion-var-admin.html?lang=ko)을 참조하십시오.
 
 +++
 

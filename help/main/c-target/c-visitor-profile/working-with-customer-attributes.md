@@ -47,7 +47,7 @@ ht-degree: 14%
 
 ## 고객 특성 작동 방식 {#overview}
 
-[고객 특성](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html) 서비스는 [!DNL Adobe Experience Cloud]의 일부이며 엔터프라이즈가 고객 데이터를 [!DNL Experience Cloud] 플랫폼으로 푸시할 수 있는 도구를 제공합니다.
+[고객 특성](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/attributes.html?lang=ko) 서비스는 [!DNL Adobe Experience Cloud]의 일부이며 엔터프라이즈가 고객 데이터를 [!DNL Experience Cloud] 플랫폼으로 푸시할 수 있는 도구를 제공합니다.
 
 [!DNL Experience Cloud]로 온보딩되는 데이터는 모든 [!DNL Experience Cloud] 워크플로에 사용할 수 있습니다. [!DNL Target]은(는) 특성을 기준으로 재방문 고객을 타깃팅하기 위해 이 데이터를 사용합니다. [!DNL Adobe Analytics]은(는) 이러한 특성을 사용하며 분석 및 세그멘테이션에 사용할 수 있습니다.
 
@@ -59,7 +59,7 @@ ht-degree: 14%
 
 ### 사전 요구 사항 및 업로드 {#prerequisites-uploads}
 
-* **[!UICONTROL 고객 특성]** 서비스를 사용하기 전에 일부 전제 조건 요구 사항을 충족해야 합니다. 자세한 내용은 [고객 특성](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html#section_BD38693AFBF34926BA28E964963B4EA0)을 참조하세요.
+* **[!UICONTROL 고객 특성]** 서비스를 사용하기 전에 일부 전제 조건 요구 사항을 충족해야 합니다. 자세한 내용은 [고객 특성](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/attributes.html?lang=ko#section_BD38693AFBF34926BA28E964963B4EA0)을 참조하세요.
 * [고객 특성 데이터 파일 및 원본](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ko-KR)에 설명된 대로 파일 업로드에 대한 제한 사항을 알아 두십시오. 모범 사례:
 
   * 하나의 대용량 파일을 업로드합니다([지정된 제한](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/crs-data-file.html?lang=ko-KR) 내). 작은 여러 파일보다 큰 단일 파일이 선호됩니다.
@@ -86,7 +86,7 @@ ht-degree: 14%
 
 ![crm 워크플로](/help/main/c-target/c-visitor-profile/assets/crm_workflow.png)
 
-다음 각 작업을 완료하는 데 필요한 자세한 지침은 [고객 특성 소스를 만들고 데이터 파일을 업로드](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html)에서 찾을 수 있습니다.
+다음 각 작업을 완료하는 데 필요한 자세한 지침은 [고객 특성 소스를 만들고 데이터 파일을 업로드](https://experienceleague.adobe.com/docs/core-services/interface/services/customer-attributes/t-crs-usecase.html?lang=ko)에서 찾을 수 있습니다.
 
 1. [!DNL Experience Cloud]에서 메뉴 아이콘(![메뉴 아이콘](/help/main/c-target/c-visitor-profile/assets/menu-icon.png))을 클릭한 다음 **[!UICONTROL 고객 특성]**&#x200B;을 클릭합니다.
 
@@ -115,7 +115,7 @@ ht-degree: 14%
    데이터 파일은 파일 업로드 요구 사항을 준수해야 하며 100MB를 초과할 수 없습니다. 파일이 너무 크거나, 데이터를 반복적으로 업로드해야 하는 경우, 대신 FTP를 통해 파일을 업로드할 수 있습니다.
 
    * **HTTPS:** .csv 데이터 파일을 끌어서 놓거나 **[!UICONTROL 찾아보기]**&#x200B;를 클릭하여 파일 시스템에서 업로드합니다.
-   * **FTP:** FTP 링크를 클릭하여 [FTP를 통해 파일을 업로드](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html)합니다. 먼저 Adobe에서 제공한 FTP 서버의 암호를 입력합니다. 암호를 지정한 다음 **[!UICONTROL 완료]**&#x200B;를 클릭합니다.
+   * **FTP:** FTP 링크를 클릭하여 [FTP를 통해 파일을 업로드](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-upload-attributes-ftp.html?lang=ko)합니다. 먼저 Adobe에서 제공한 FTP 서버의 암호를 입력합니다. 암호를 지정한 다음 **[!UICONTROL 완료]**&#x200B;를 클릭합니다.
 
    그런 다음 CSV, ZIP 또는 GZIP 파일을 FTP 서버에 전송합니다. 이 파일이 성공적으로 전송되면 동일한 이름과 `.fin` 확장명을 가진 파일을 만듭니다. 이 빈 파일을 서버로 전송합니다. 전송 종료를 나타내며 [!DNL Experience Cloud]에서 데이터 파일 처리를 시작합니다.
 
@@ -129,7 +129,7 @@ ht-degree: 14%
 
 1. 가입 구성 및 속성 소스 활성화.
 
-   **[!UICONTROL 구독 추가]**&#x200B;를 클릭하고 이러한 속성을 가입할 솔루션을 선택합니다. [구독 구성](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html)은(는) [!DNL Experience Cloud]과(와) 솔루션 간에 데이터 흐름을 설정합니다. 속성 소스를 활성화하면 데이터가 구독 중인 솔루션으로 유입될 수 있습니다. 업로드된 고객 레코드는 웹 사이트 또는 애플리케이션에서 들어오는 ID 신호와 대조됩니다. 이 단계에 적용되는 제한에 대해서는 [제한](#limits)을 참조하십시오.
+   **[!UICONTROL 구독 추가]**&#x200B;를 클릭하고 이러한 속성을 가입할 솔루션을 선택합니다. [구독 구성](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/subscription.html?lang=ko)은(는) [!DNL Experience Cloud]과(와) 솔루션 간에 데이터 흐름을 설정합니다. 속성 소스를 활성화하면 데이터가 구독 중인 솔루션으로 유입될 수 있습니다. 업로드된 고객 레코드는 웹 사이트 또는 애플리케이션에서 들어오는 ID 신호와 대조됩니다. 이 단계에 적용되는 제한에 대해서는 [제한](#limits)을 참조하십시오.
 
 ### 제한 {#limits}
 
@@ -171,9 +171,9 @@ ht-degree: 14%
 
 ### Experience Cloud ID 서비스 사용 {#experience-cloud-id}
 
-Experience Cloud ID 서비스를 사용하는 경우 타깃팅에서 고객 특성을 사용하려면 고객 ID 및 인증 상태를 설정해야 합니다. 자세한 내용은 [고객 ID 및 인증 상태](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html)를 참조하십시오.
+Experience Cloud ID 서비스를 사용하는 경우 타깃팅에서 고객 특성을 사용하려면 고객 ID 및 인증 상태를 설정해야 합니다. 자세한 내용은 [고객 ID 및 인증 상태](https://experienceleague.adobe.com/docs/id-service/using/reference/authenticated-state.html?lang=ko)를 참조하십시오.
 
-[!DNL Target]에서 고객 특성을 사용하는 방법에 대한 자세한 내용은 [고객 특성 데이터 만들기 및 업로드](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html)를 참조하십시오.
+[!DNL Target]에서 고객 특성을 사용하는 방법에 대한 자세한 내용은 [고객 특성 데이터 만들기 및 업로드](https://experienceleague.adobe.com/docs/core-services/interface/customer-attributes/t-crs-usecase.html?lang=ko)를 참조하십시오.
 
 ## 자주 발생하는 문제 {#issues}
 
