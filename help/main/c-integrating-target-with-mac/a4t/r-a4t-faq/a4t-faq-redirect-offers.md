@@ -1,6 +1,6 @@
 ---
 keywords: faq;자주 묻는 질문;analytics for target;a4T;리디렉션;리디렉션 오퍼;adobe-mc-sdid;adobe_mc_ref
-description: Analytics for [!DNL Target] (A4T)을(를) 사용할 때 리디렉션 오퍼 사용에 대한 질문에 대한 답변을 찾아보십시오. A4T를 통해 [!DNL Target]개 활동에 대한 Analytics 보고를 사용할 수 있습니다.
+description: Analytics for [!DNL Target](A4T)을(를) 사용할 때 리디렉션 오퍼 사용에 대한 질문에 대한 답변을 찾아보십시오. A4T를 통해 [!DNL Target]개 활동에 대한 Analytics 보고를 사용할 수 있습니다.
 title: 리디렉션 오퍼 - A4T FAQ
 feature: Analytics for Target (A4T)
 role: Developer, User
@@ -29,7 +29,7 @@ topic_v2:
     internal-label: Measurement
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '1316'
 ht-degree: 14%
@@ -48,7 +48,7 @@ ht-degree: 14%
 
 +++ A4T에서 리디렉션 오퍼 지원
 
-[!DNL Analytics for Adobe Target]&#x200B;(A4T)은(는) 다음 구현으로 [리디렉션 오퍼](/help/main/c-experiences/c-manage-content/offer-redirect.md#task_33C80CD722564303B687948261484F94)를 지원합니다.
+[!DNL Analytics for Adobe Target]&#x200B;(A4T)은(는) 다음 구현으로 [리디렉션 오퍼](/help/main/c-experiences/c-manage-content/offer-redirect.md#create-redirect-offers)를 지원합니다.
 
 | 구현 | 지원 |
 |---|---|

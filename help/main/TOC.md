@@ -3,9 +3,9 @@ user-guide-title: Adobe Target 비즈니스 실무자 안내서
 breadcrumb-title: Target 안내서
 user-guide-description: 웹 사이트, 앱, 소셜 채널에서 고객 경험을 개인화하여 수익을 증대시키는 방법에 대해 알아봅니다.
 feature-set: Target
-source-git-commit: fc950ec2e0a310083200c85bfbfa5a8c977b094a
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
-source-wordcount: '1324'
+source-wordcount: '1321'
 ht-degree: 70%
 ---
 
@@ -189,7 +189,7 @@ ht-degree: 70%
 + 대상자 {#audiences}
   + [대상자 시작하기](c-target/target.md)
   + 대상자 만들기 {#create-audiences}
-    + [대상자 만들기 시작](c-target/c-audiences/audiences.md)
+    + [대상자 목록 시작](c-target/c-audiences/audiences.md)
     + [Target에서 대상자 작성](c-target/c-audiences/create-audience.md)
     + 대상자의 카테고리 {#categories-audiences}
       + [대상자를 위한 카테고리 시작](c-target/c-audiences/c-target-rules/target-rules.md)
@@ -218,8 +218,7 @@ ht-degree: 70%
     + [고객 속성](c-target/c-visitor-profile/working-with-customer-attributes.md)
     + [mbox3rdPartyId에 대한 실시간 프로필 동기화](c-target/c-visitor-profile/3rd-party-id.md)
     + [프로필 및 변수 용어집](c-target/c-visitor-profile/variables-profiles-parameters-methods.md)
-  + Target 및 대상자 FAQ {#faq-audiences}
-    + [Target 및 대상자 FAQ](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
+  + [Target 및 대상자 FAQ](c-target/c-troubleshooting-targets-and-audiences/troubleshooting-targets-and-audiences.md)
 + 경험 및 오퍼 {#experiences}
   + [경험 및 오퍼 시작](c-experiences/experiences.md)
   + 시각적 경험 작성기(VEC) {#vec}

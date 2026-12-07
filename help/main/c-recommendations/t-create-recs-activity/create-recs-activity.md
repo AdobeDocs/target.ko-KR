@@ -1,8 +1,8 @@
 ---
 keywords: 권장 사항 만들기;권장 사항 활동;새 권장 사항;권장 사항 개요
-description: '[!DNL Target] [!UICONTROL 시각적 경험 작성기] (VEC)를 사용하여 [!DNL Recommendations] 활동을 만드는 방법을 알아봅니다.'
+description: '[!DNL Target] [!UICONTROL 시각적 경험 작성기](VEC)를 사용하여 [!DNL Recommendations] 활동을 만드는 방법을 알아봅니다.'
 title: '[!DNL Recommendations] 활동 만들기'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
 role: User
 level: Intermediate
@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 2%
@@ -55,7 +55,7 @@ ht-degree: 2%
 
 1. 활동 URL을 지정한 다음 **[!UICONTROL 만들기]**&#x200B;를 클릭합니다.
 
-   활동 URL은 권장 사항이 표시되는 페이지입니다. [!DNL Target]은(는) URL 프로토콜([!DNL https] 및 [!DNL http])을 구분하지 않으므로 `http://www.adobe.com/kr`과(와) `https://www.adobe.com/kr`이(가) 모두 일치합니다.
+   활동 URL은 권장 사항이 표시되는 페이지입니다. [!DNL Target]은(는) URL 프로토콜([!DNL https] 및 [!DNL http])을 구분하지 않으므로 `http://www.adobe.com`과(와) `https://www.adobe.com`이(가) 모두 일치합니다.
 
    VEC가 열리고 페이지가 표시됩니다.
 
@@ -103,7 +103,7 @@ ht-degree: 2%
 
    >[!NOTE]
    >
-   >모든 기준이 모든 페이지에서 올바르게 실행되는 것은 아닙니다. 현재 항목 또는 현재 범주 권장 사항이 호환되려면 `entity.id` 또는 `entity.categoryId`에서 페이지나 mbox를 전달해야 합니다. 호환 가능한 기준만 표시하는 것이 가장 좋습니다. 활동에 호환되지 않는 기준을 사용할 수 있도록 하려면 **[!UICONTROL 호환]** 확인란의 선택을 취소하십시오. **[!UICONTROL 관리]** > **[!UICONTROL 권장 사항]** > **[!UICONTROL 호환되지 않는 기준 필터링]** 설정에 따라 이 확인란이 표시되지 않을 수 있습니다. 자세한 내용은 [설정](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html?lang=ko){target=_blank}을 참조하십시오.
+   >모든 기준이 모든 페이지에서 올바르게 실행되는 것은 아닙니다. 현재 항목 또는 현재 범주 권장 사항이 호환되려면 `entity.id` 또는 `entity.categoryId`에서 페이지나 mbox를 전달해야 합니다. 호환 가능한 기준만 표시하는 것이 가장 좋습니다. 활동에 호환되지 않는 기준을 사용할 수 있도록 하려면 **[!UICONTROL 호환]** 확인란의 선택을 취소하십시오. **[!UICONTROL 관리]** > **[!UICONTROL 권장 사항]** > **[!UICONTROL 호환되지 않는 기준 필터링]** 설정에 따라 이 확인란이 표시되지 않을 수 있습니다. 자세한 내용은 [설정](https://experienceleague.adobe.com/docs/target-dev/developer/recommendations.html){target=_blank}을 참조하십시오.
 
 1. 기준을 찾거나 생성합니다(선택 사항).
 
@@ -152,7 +152,7 @@ ht-degree: 2%
 
    흐름 다이어그램은 활동, 경험 및 성공 지표에 대한 대상을 포함합니다. 다이어그램에서 다음 사항을 변경할 수 있습니다.
 
-   * **대상**: 모든 방문자에게 기본적으로 권장 사항이 표시되지만, 대신 기존 대상을 선택할 수 있습니다. 새 대상을 만드는 대신 [활동 전용 대상](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)을 만들거나 [여러 대상을 결합](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77)하여 임시 대상을 만들 수 있습니다.
+   * **대상**: 모든 방문자에게 기본적으로 권장 사항이 표시되지만, 대신 기존 대상을 선택할 수 있습니다. 새 대상을 만드는 대신 [활동 전용 대상](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)을 만들거나 [여러 대상을 결합](/help/main/c-target/combining-multiple-audiences.md#combine)하여 임시 대상을 만들 수 있습니다.
    * **기준**: 기준을 보거나 컬렉션을 변경합니다(**[!UICONTROL 기준]** 레이블 옆).
    * **컨트롤 그룹**: 컨트롤 환경을 보는 참여자의 비율을 변경합니다. [!DNL Recommendations] 활동에서 컨트롤 그룹에 권장 사항 없는 페이지가 표시됩니다.
    * **디자인**: 디자인 코드를 보거나 디자인을 변경하거나 제거합니다.
@@ -178,6 +178,6 @@ ht-degree: 2%
 
 ## 교육 비디오: 권장 사항 활동 만들기(7:15) ![튜토리얼 배지](/help/main/assets/tutorial.png)
 
->[!VIDEO](https://video.tv.adobe.com/v/33986?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/27688)
 
 {{$include /help/_includes/do-not-localize/c-recommendations/ai-augmented-t-create-recs-activity-create-recs-activity.md}}

@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -68,7 +68,7 @@ ht-degree: 23%
 
 사용자 인터페이스는 [!DNL Target]을(를) 최대한 활용할 수 있도록 논리적이고 사용자에게 친숙한 형식으로 배열되어 있습니다. 다음 간략한 개요에서는 [!DNL Target] 및 VEC를 소개하고 더 자세한 정보와 단계별 지침을 위한 링크를 제공합니다.
 
-자세한 내용은 [UI 이해 [!DNL Target] 2&rbrace;를 참조하세요.](/help/main/c-intro/understand-the-target-ui.md)
+자세한 내용은 [UI 이해 [!DNL Target] 2}를 참조하세요.](/help/main/c-intro/understand-the-target-ui.md)
 
 +++
 
@@ -90,13 +90,13 @@ ht-degree: 23%
 
 +++ [!DNL Adobe]에게 [!DNL Target]에 대한 답변과 추가 정보를 찾을 수 있는 커뮤니티/포럼이 있습니까?
 
-[Target 커뮤니티 포럼](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=ko){target=_blank}에서 [!DNL Target]명의 전문가를 연결합니다. 구성원은 [!DNL Target]을(를) 사용하여 개인화 및 실험을 추진하는 다른 사용자와 전문성을 공유하고, 질문하고, 공동 작업합니다. 번영하는 커뮤니티는 적극적인 참여에 달려 있으므로 통찰력과 경험을 제공하는 것은 다른 사람이 성공하는 데 도움이 됩니다.
+[Target 커뮤니티 포럼](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community){target=_blank}에서 [!DNL Target]명의 전문가를 연결합니다. 구성원은 [!DNL Target]을(를) 사용하여 개인화 및 실험을 추진하는 다른 사용자와 전문성을 공유하고, 질문하고, 공동 작업합니다. 번영하는 커뮤니티는 적극적인 참여에 달려 있으므로 통찰력과 경험을 제공하는 것은 다른 사람이 성공하는 데 도움이 됩니다.
 
 +++
 
 +++ [!DNL Target]에서 지원하는 브라우저는 무엇입니까?
 
-[지원되는 브라우저](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html?lang=ko){target=_blank} 매트릭스에 자세한 내용이 있습니다. 지원에는 [!DNL Target Standard] 및 [!DNL Target Premium] 인터페이스와 데스크톱 및 장치에 대한 최종 사용자 브라우저 지원의 두 가지 측면이 있습니다.
+[지원되는 브라우저](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/supported-browsers.html){target=_blank} 매트릭스에 자세한 내용이 있습니다. 지원에는 [!DNL Target Standard] 및 [!DNL Target Premium] 인터페이스와 데스크톱 및 장치에 대한 최종 사용자 브라우저 지원의 두 가지 측면이 있습니다.
 
 [!DNL Target] 인터페이스에 대해 [!DNL Safari]이(가) 지원됩니다. [!DNL Safari]에서 지원되지 않는 **[!UICONTROL 시각적 경험 작성기]**(VEC) 및 **[!UICONTROL 고급 경험 작성기]**(EEC)를 제외한 모든 기능을 사용하여 [!DNL Safari]에서 양식 기반 활동을 만들 수 있습니다. VEC 또는 EEC에서 경험을 편집하려면 [!DNL Google Chrome]을(를) 사용합니다.
 
@@ -172,7 +172,7 @@ ht-degree: 23%
 
 +++ 고정된 시간에 활동을 시작 및 종료하도록 예약할 수 있습니까?
 
-시작 및 종료 날짜를 지정하여 3파트 활동 워크플로 중 [!UICONTROL 목표 및 설정]&#x200B;[&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) 단계의 예약 기능을 사용하십시오.
+시작 및 종료 날짜를 지정하여 3파트 활동 워크플로 중 [!UICONTROL 목표 및 설정]](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) 단계의 [예약 기능을 사용하십시오.
 
 라이브 활동만 지정된 일정을 준수하므로 활동을 활성화해야 합니다. 종료 날짜에 도달하면 활동이 **[!UICONTROL 종료됨]** 상태로 전환됩니다.
 
@@ -217,25 +217,25 @@ QA를 수행하려면 [QA 모드 기능](/help/main/c-activities/c-activity-qa/a
 
 +++ 활동에 고유한 대상 세그먼트를 활동에서 만들 수 있습니까? 이러한 대상은 재사용이 없으므로 대상 라이브러리에서 만들면 안 됩니다.
 
-[활동 전용 대상 기능](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)은(는) 활동에 로컬인 대상을 정의합니다.
+[활동 전용 대상 기능](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)은(는) 활동에 로컬인 대상을 정의합니다.
 
 +++
 
 +++ 해당 위치를 기준으로 사용자를 타깃팅하려면 어떻게 해야 합니까?
 
-위치에 따라 [지역 대상](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670) 대상 사용자. 이 페이지에서는 이 기능의 정확도 수준에 대해서도 설명합니다.
+위치에 따라 [지역 대상](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo) 대상 사용자. 이 페이지에서는 이 기능의 정확도 수준에 대해서도 설명합니다.
 
 +++
 
 +++ 세션에서 페이지에 대한 일부 속성을 기준으로 사용자를 타깃팅할 수 있습니까?
 
-최상의 방법은 mbox와 [사용자 지정 대상](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B)을 사용하여 올바른 경험을 전달하는 것입니다.
+최상의 방법은 mbox와 [사용자 지정 대상](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters)을 사용하여 올바른 경험을 전달하는 것입니다.
 
 +++
 
 +++ 여러 방문에 걸친 방문자 속성에 따라 경험을 제공할 수 있습니까? 트래픽을 두 개의 버킷으로 임의로 분할할 수 있습니까?
 
-[프로필 스크립트 기능](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2)은(는) 코드를 작성해야 하지만 경험을 개인화할 수 있는 강력한 방법입니다.
+[프로필 스크립트 기능](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts)은(는) 코드를 작성해야 하지만 경험을 개인화할 수 있는 강력한 방법입니다.
 
 +++
 
@@ -283,7 +283,7 @@ Target의 안내가 있는 3가지 부분 워크플로의 [2단계(타깃팅 페
 
 +++ 제게는 여러 도메인이 있습니다. 한 도메인은 고급 경험 작성기가 활성화되어야 하지만, 다른 도메인은 이 기능이 비활성화되어야 합니다. 이 작업을 어떻게 수행할 수 있습니까?
 
-기본 설정(**[!UICONTROL 관리]** > **[!UICONTROL 시각적 경험 작성기]**)을 재정의하려면 활동 수준[&#128279;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)에서 향상된 경험 작성기 옵션을 사용하십시오.
+기본 설정(**[!UICONTROL 관리]** > **[!UICONTROL 시각적 경험 작성기]**)을 재정의하려면 활동 수준](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)에서 [향상된 경험 작성기 옵션을 사용하십시오.
 
 +++
 
@@ -348,7 +348,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션은 약간 수정하거나
 통합의 다음 측면은 주요 기능을 제공합니다.
 
 * [Analytics for Target (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md#get-started-a4t)
-* [고객 속성](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html?lang=ko)
+* [고객 속성](https://experienceleague.adobe.com/docs/target-dev/developer/implementation/methods/customer-attributes.html)
 * [대상자](/help/main/c-integrating-target-with-mac/mmp.md)
 
 +++
@@ -395,7 +395,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션은 약간 수정하거나
 
 +++ [!DNL Target] API에 대한 자세한 내용은 어디에서 확인할 수 있습니까?
 
-[배달 API, NodeJS SDK 및 Recommendations API 설명서](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html?lang=ko){target=_blank}는 API에 대한 완전한 설명서를 제공합니다.
+[배달 API, NodeJS SDK 및 Recommendations API 설명서](https://experienceleague.adobe.com/docs/target-dev/developer/server-side/server-side-overview.html){target=_blank}는 API에 대한 완전한 설명서를 제공합니다.
 
 +++
 
@@ -403,7 +403,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션은 약간 수정하거나
 
 +++ [!DNL Target]의 사용 가능 상태를 어떻게 알 수 있습니까?
 
-[Adobe 시스템 상태 페이지](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD)에 [!DNL Target]을(를) 포함한 [!DNL Adobe]개 제품 및 [!DNL Experience Cloud]개 솔루션의 상태가 표시됩니다. 이 페이지는 문제가 시스템 업데이트 또는 일상적인 유지 관리로 인한 것인지 확인하는 데 도움이 됩니다.
+[Adobe 시스템 상태 페이지](/help/main/r-release-notes/system-status-updates.md)에 [!DNL Target]을(를) 포함한 [!DNL Adobe]개 제품 및 [!DNL Experience Cloud]개 솔루션의 상태가 표시됩니다. 이 페이지는 문제가 시스템 업데이트 또는 일상적인 유지 관리로 인한 것인지 확인하는 데 도움이 됩니다.
 
 +++
 

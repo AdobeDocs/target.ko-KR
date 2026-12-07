@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Personalization
   - id: e1e0219c-f879-479f-8427-888ed2a6e9c2
     internal-label: Insights
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '1932'
 ht-degree: 14%
@@ -103,7 +103,7 @@ ht-degree: 14%
 | 1 | **[!UICONTROL 사전 설정]** | 드롭다운 목록에서 저장된 사전 설정을 선택합니다. [사전 설정 만들기 및 관리](#create-and-manage-presets)를 참조하십시오. |
 | 2 | **[!UICONTROL 추가 옵션]**( ![추가 옵션 아이콘](/help/main/assets/icons/MoreSmallListVert.svg) ) | **[!UICONTROL 새 이름으로 저장]** 및 **[!UICONTROL 삭제]** 옵션에 액세스합니다. |
 | 3 | **[!UICONTROL 보고서 지표]** | 다른 [성공 지표](/help/main/c-activities/r-success-metrics/success-metrics.md#overview) 또는 여러 지표를 선택하여 그래프 및 차트로 표시합니다. 기본적으로 기본 지표는 활동을 만들 때 성공 지표 설정에서 결정된 지표입니다. 설정을 변경하고 활동을 다시 저장하면 보고에 대한 기본 지표가 업데이트됩니다. 여러 지표를 선택하는 방법에 대한 자세한 내용은 [보고서에서 여러 지표 보기](/help/main/c-reports/c-report-settings/view-multiple-metrics.md#view-multiple-metrics)를 참조하십시오. |
-| 4 | **[!UICONTROL 대상자]** | 보고서에 표시되는 대상자를 변경합니다. 자세한 내용은 [대상자](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)를 참조하십시오. |
+| 4 | **[!UICONTROL 대상자]** | 보고서에 표시되는 대상자를 변경합니다. 자세한 내용은 [대상자](/help/main/c-target/target.md#get-started-audiences)를 참조하십시오. |
 | 5 | **[!UICONTROL 날짜 범위 미리 설정]** | 사전 설정된 날짜 범위를 선택합니다. [날짜 범위](#date-range)를 참조하세요. |
 | 6 | **[!UICONTROL 시작 날짜]** | 보고서의 현재 날짜 범위의 시작 날짜를 표시합니다. |
 | 7 | **[!UICONTROL 종료 날짜]** | 보고서의 현재 날짜 범위의 종료 날짜를 표시합니다. **[!UICONTROL 일정]**( ![일정 아이콘](/help/main/assets/icons/Calendar.svg)) 아이콘을 클릭하여 새 **[!UICONTROL 시작]** 및 **[!UICONTROL 종료]** 날짜를 선택합니다. |
@@ -139,7 +139,7 @@ ht-degree: 14%
 
    다음 주의 사항을 고려하십시오.
 
-   * [**[!UICONTROL 자동 타겟&#x200B;]**&#x200B;활동](/help/main/c-activities/auto-target/auto-target-to-optimize.md)의 경우 계산 방법으로&#x200B;**[!UICONTROL &#x200B;방문자&#x200B;]**&#x200B;를 선택할 수 있는 옵션이 없습니다.**[!UICONTROL &#x200B;자동 타겟&#x200B;]**&#x200B;은(는) 방문자가 플롯할 수 없는 유일한 활동 유형입니다.
+   * [**[!UICONTROL 자동 타겟&#x200B;]**활동](/help/main/c-activities/auto-target/auto-target-to-optimize.md)의 경우 계산 방법으로**[!UICONTROL &#x200B;방문자&#x200B;]**를 선택할 수 있는 옵션이 없습니다.**[!UICONTROL &#x200B;자동 타겟&#x200B;]**은(는) 방문자가 플롯할 수 없는 유일한 활동 유형입니다.
    * [Analytics를 보고 소스로 사용(A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)하는 활동의 경우 방문자, 방문 또는 노출을 누적적으로 플롯할 수 없습니다.
 
    +++
@@ -154,7 +154,7 @@ ht-degree: 14%
 
    보고서에 사용할 환경(호스트 그룹)을 선택하십시오. 자세한 내용은 [호스트](/help/main/administrating-target/hosts.md#hosts)를 참조하십시오.
 
-   조직에서 [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html?lang=ko){target=_blank}(AEP)을 사용하여 지표 데이터를 [!DNL Target]에 보내는 경우 AEP 데이터 스트림의 환경이 [!DNL Target] 보고서 설정의 환경과 일치해야 합니다.
+   조직에서 [Adobe Experience Platform](https://experienceleague.adobe.com/docs/experience-platform/landing/home.html){target=_blank}(AEP)을 사용하여 지표 데이터를 [!DNL Target]에 보내는 경우 AEP 데이터 스트림의 환경이 [!DNL Target] 보고서 설정의 환경과 일치해야 합니다.
 
    +++
 

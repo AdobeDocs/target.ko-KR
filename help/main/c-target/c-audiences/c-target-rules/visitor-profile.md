@@ -1,7 +1,7 @@
 ---
 keywords: 방문자 프로필;대상 방문자 프로필
 description: 새 방문자 또는 재방문자, 카테고리 관심도 등과 같은 특정 프로필 매개 변수를 충족하는 방문자를 타깃팅하기 위해 [!DNL Adobe Target]에서 대상을 만드는 방법을 알아봅니다.
-title: 특정 프로필 매개 변수를 충족하는 방문자를 타깃팅할 수 있습니까?
+title: 방문자 프로필
 feature: Audiences
 role: User
 level: Beginner, Intermediate
@@ -16,24 +16,30 @@ feature_v2:
 topic_v2:
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
-source-wordcount: '251'
-ht-degree: 36%
+source-wordcount: '285'
+ht-degree: 16%
 ---
-# 방문자 프로필
+# 방문자 프로필 {#visitor-profile}
 
-[!DNL Adobe Target]에서 특정 프로필 매개 변수를 충족하는 방문자를 타깃팅할 대상을 만듭니다.
+>[!BEGINSHADEBOX]
+
+**이 페이지에서:** 특정 프로필 매개 변수를 충족하는 방문자를 타깃팅하는 대상을 만드는 방법을 알아봅니다.
+
+>[!ENDSHADEBOX]
+
+[!DNL Adobe Target]에 있는 대상 빌더의 [!UICONTROL 방문자 프로필] 카테고리는 새 방문자 또는 재방문자, 카테고리 관심도 등과 같은 특정 프로필 매개 변수를 충족하는 방문자를 타깃팅합니다. 방문자 프로필 매개 변수는 mbox(프로필)를 통해 전달됩니다.
 
 1. [!DNL Target] 인터페이스에서 **[!UICONTROL 대상]** > **[!UICONTROL 대상 만들기]**&#x200B;를 클릭합니다.
+
 1. 대상자의 이름을 지정하고 선택적 설명을 추가합니다.
+
 1. **[!UICONTROL 방문자 프로필]**&#x200B;을 대상 빌더 창으로 끌어서 놓습니다.
 
-1. **[!UICONTROL 선택]**&#x200B;을 클릭한 후, 다음 선택 사항 중 하나를 선택합니다.
+   대상 빌더의 ![방문자 프로필 범주](assets/target_visitor_profile.png)
 
-   ![target_visitor_profile 이미지](assets/target_visitor_profile.png)
-
-   방문자 프로필 매개 변수는 mbox(프로필)를 통해 전달됩니다. 새 방문자 또는 재방문자를 대상으로 지정하거나 모든 사용자를 포함할 수 있습니다.
+1. **[!UICONTROL 선택]**&#x200B;을 클릭하고 다음 옵션 중 하나를 선택합니다. 신규 또는 재방문자를 타겟팅하거나 모든 사용자를 포함할 수 있습니다.
 
    * **[!UICONTROL 새 방문자]**
    * **[!UICONTROL 재방문자]**
@@ -47,18 +53,24 @@ ht-degree: 36%
 
    사이트 방문자가 세션 중간에 로그인하고 `3rdpartyId`을(를) 얻으면 `3rdPartyId`에 연결된 이전에 로드된 모든 프로필 특성을 즉시 사용할 수 있습니다.
 
-   사용자 지정 프로필 매개 변수와 `user.` 매개 변수를 타깃팅할 수 있습니다. 사용자 활동을 대상으로 지정하는 데 사용할 매개 변수를 선택합니다. 원하는 매개 변수가 표시되지 않으면 mbox에서 매개 변수를 실행하지 않은 것입니다.
+   사용자 지정 프로필 매개 변수와 `user.` 매개 변수도 타깃팅할 수 있습니다. 활동을 타깃팅하는 데 사용할 매개 변수를 선택하십시오. 원하는 매개 변수가 표시되지 않으면 mbox에서 매개 변수를 실행하지 않은 것입니다.
+
+   대상 빌더의 ![방문자 프로필 범주](assets/target_visitor_profile_2.png)
 
 1. (선택 사항) 대상에 대한 추가 규칙을 설정합니다.
 1. **[!UICONTROL 완료를 클릭합니다]**.
 
-## 교육 비디오: 대상 만들기 ![개요 배지](/help/main/assets/overview.png)
+## 교육 비디오 {#training-video}
 
-다음 비디오에는 대상 카테고리 사용에 대한 정보가 포함되어 있습니다.
++++ 대상자 만들기
+
+이 비디오에는 대상 카테고리 사용에 대한 정보가 포함되어 있습니다.
 
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/17392)
+
++++
 
 {{$include /help/_includes/do-not-localize/c-target/ai-augmented-c-audiences-c-target-rules-visitor-profile.md}}
