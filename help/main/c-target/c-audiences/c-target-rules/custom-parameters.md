@@ -87,7 +87,7 @@ mbox 매개 변수를 기반으로 하여 사용자 지정 대상을 만들 때 
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/17392)
+>[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
 
 +++
 

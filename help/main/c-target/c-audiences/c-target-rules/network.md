@@ -104,7 +104,7 @@ ISP 및 도메인 이름 값을 테스트할 수 있습니다. [https://www.whoi
 * 대상자 만들기
 * 대상 카테고리 정의
 
->[!VIDEO](https://video.tv.adobe.com/v/17392)
+>[!VIDEO](https://video.tv.adobe.com/v/3507775?captions=kor)
 
 +++
 

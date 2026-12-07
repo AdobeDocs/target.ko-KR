@@ -89,7 +89,7 @@ ht-degree: 25%
 
 이 기능을 사용할 수 있는 시나리오 및 자세한 내용은 다음 비디오를 시청하십시오.
 
->[!VIDEO](https://video.tv.adobe.com/v/23218/)
+>[!VIDEO](https://video.tv.adobe.com/v/30947?captions=kor)
 
 +++
 
