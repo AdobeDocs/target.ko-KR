@@ -24,7 +24,7 @@ topic_v2:
     internal-label: Customer experience
   - id: c1579802-ddd4-4214-8a91-97b2066abe11
     internal-label: Troubleshooting
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '1169'
 ht-degree: 2%
@@ -152,7 +152,7 @@ ht-degree: 2%
 
    흐름 다이어그램은 활동, 경험 및 성공 지표에 대한 대상을 포함합니다. 다이어그램에서 다음 사항을 변경할 수 있습니다.
 
-   * **대상**: 모든 방문자에게 기본적으로 권장 사항이 표시되지만, 대신 기존 대상을 선택할 수 있습니다. 새 대상을 만드는 대신 [활동 전용 대상](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)을 만들거나 [여러 대상을 결합](/help/main/c-target/combining-multiple-audiences.md#section_2F1CE9434CC04174B4BA2BFC89B85D77)하여 임시 대상을 만들 수 있습니다.
+   * **대상**: 모든 방문자에게 기본적으로 권장 사항이 표시되지만, 대신 기존 대상을 선택할 수 있습니다. 새 대상을 만드는 대신 [활동 전용 대상](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)을 만들거나 [여러 대상을 결합](/help/main/c-target/combining-multiple-audiences.md#combine)하여 임시 대상을 만들 수 있습니다.
    * **기준**: 기준을 보거나 컬렉션을 변경합니다(**[!UICONTROL 기준]** 레이블 옆).
    * **컨트롤 그룹**: 컨트롤 환경을 보는 참여자의 비율을 변경합니다. [!DNL Recommendations] 활동에서 컨트롤 그룹에 권장 사항 없는 페이지가 표시됩니다.
    * **디자인**: 디자인 코드를 보거나 디자인을 변경하거나 제거합니다.

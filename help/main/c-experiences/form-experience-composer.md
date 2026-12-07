@@ -23,7 +23,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: c5ad6ba3da0333592c2fe703780c543ba01aaf84
+source-git-commit: fcc3eaa6fcd6182dba6efeb475fff9b44375b3fd
 workflow-type: tm+mt
 source-wordcount: '891'
 ht-degree: 4%
@@ -78,9 +78,9 @@ ht-degree: 4%
 
    ![](assets/form_2.png)
 
-1. **[!UICONTROL 대상 개선 추가]**&#x200B;를 클릭하고 [대상](/help/main/c-target/target.md#concept_A782F8481A5041EBA75103CB26376522)을 하나 이상 선택한 다음 **[!UICONTROL 완료]**&#x200B;를 클릭합니다.
+1. **[!UICONTROL 대상 개선 추가]**&#x200B;를 클릭하고 [대상](/help/main/c-target/target.md#get-started-audiences)을 하나 이상 선택한 다음 **[!UICONTROL 완료]**&#x200B;를 클릭합니다.
 
-   **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;에서 전체 대상 기능이 세분화를 대체했습니다. 기존 활동의 세분화가 [활동 전용 대상](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)(으)로 마이그레이션되었습니다.
+   **[!UICONTROL 양식 기반 경험 작성기]**&#x200B;에서 전체 대상 기능이 세분화를 대체했습니다. 기존 활동의 세분화가 [활동 전용 대상](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)(으)로 마이그레이션되었습니다.
 
 ## 위치에 콘텐츠 추가 {#add-content}
 

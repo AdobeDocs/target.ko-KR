@@ -47,7 +47,7 @@ topic_v2:
     internal-label: Insights
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 8f73984fe921e25296d5b7d30f186936c127a3ea
 workflow-type: tm+mt
 source-wordcount: '2434'
 ht-degree: 23%
@@ -217,25 +217,25 @@ QA를 수행하려면 [QA 모드 기능](/help/main/c-activities/c-activity-qa/a
 
 +++ 활동에 고유한 대상 세그먼트를 활동에서 만들 수 있습니까? 이러한 대상은 재사용이 없으므로 대상 라이브러리에서 만들면 안 됩니다.
 
-[활동 전용 대상 기능](/help/main/c-target/creating-activity-only-audience.md#concept_A6BADCF530ED4AE1852E677FEBE68483)은(는) 활동에 로컬인 대상을 정의합니다.
+[활동 전용 대상 기능](/help/main/c-target/creating-activity-only-audience.md#activity-only-audience)은(는) 활동에 로컬인 대상을 정의합니다.
 
 +++
 
 +++ 해당 위치를 기준으로 사용자를 타깃팅하려면 어떻게 해야 합니까?
 
-위치에 따라 [지역 대상](/help/main/c-target/c-audiences/c-target-rules/geo.md#concept_5B4D99DE685348FB877929EE0F942670) 대상 사용자. 이 페이지에서는 이 기능의 정확도 수준에 대해서도 설명합니다.
+위치에 따라 [지역 대상](/help/main/c-target/c-audiences/c-target-rules/geo.md#geo) 대상 사용자. 이 페이지에서는 이 기능의 정확도 수준에 대해서도 설명합니다.
 
 +++
 
 +++ 세션에서 페이지에 대한 일부 속성을 기준으로 사용자를 타깃팅할 수 있습니까?
 
-최상의 방법은 mbox와 [사용자 지정 대상](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#concept_C4C6E00D7C5A4BE9B72D471DB2E3027B)을 사용하여 올바른 경험을 전달하는 것입니다.
+최상의 방법은 mbox와 [사용자 지정 대상](/help/main/c-target/c-audiences/c-target-rules/custom-parameters.md#custom-parameters)을 사용하여 올바른 경험을 전달하는 것입니다.
 
 +++
 
 +++ 여러 방문에 걸친 방문자 속성에 따라 경험을 제공할 수 있습니까? 트래픽을 두 개의 버킷으로 임의로 분할할 수 있습니까?
 
-[프로필 스크립트 기능](/help/main/c-target/c-visitor-profile/profile-parameters.md#concept_8C07AEAB0A144FECA8B4FEB091AED4D2)은(는) 코드를 작성해야 하지만 경험을 개인화할 수 있는 강력한 방법입니다.
+[프로필 스크립트 기능](/help/main/c-target/c-visitor-profile/profile-parameters.md#profile-scripts)은(는) 코드를 작성해야 하지만 경험을 개인화할 수 있는 강력한 방법입니다.
 
 +++
 
@@ -403,7 +403,7 @@ CSS 선택기는 Sizzle 선택기입니다. 이 섹션은 약간 수정하거나
 
 +++ [!DNL Target]의 사용 가능 상태를 어떻게 알 수 있습니까?
 
-[Adobe 시스템 상태 페이지](/help/main/r-release-notes/system-status-updates.md#concept_5CBDF506BEFA40E483CC7DE0DA915EAD)에 [!DNL Target]을(를) 포함한 [!DNL Adobe]개 제품 및 [!DNL Experience Cloud]개 솔루션의 상태가 표시됩니다. 이 페이지는 문제가 시스템 업데이트 또는 일상적인 유지 관리로 인한 것인지 확인하는 데 도움이 됩니다.
+[Adobe 시스템 상태 페이지](/help/main/r-release-notes/system-status-updates.md)에 [!DNL Target]을(를) 포함한 [!DNL Adobe]개 제품 및 [!DNL Experience Cloud]개 솔루션의 상태가 표시됩니다. 이 페이지는 문제가 시스템 업데이트 또는 일상적인 유지 관리로 인한 것인지 확인하는 데 도움이 됩니다.
 
 +++
 

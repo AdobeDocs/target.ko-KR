@@ -21,7 +21,7 @@ topic_v2:
     internal-label: Customer experience
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
+source-git-commit: 696be0b630b9d9519623ea6198ca15b98ccfba0f
 workflow-type: tm+mt
 source-wordcount: '230'
 ht-degree: 10%
@@ -53,3 +53,5 @@ ht-degree: 10%
 시작 키트에는 Microsoft PowerPoint의 [실행 요약 결과 템플릿](/help/main/assets/executive-summary.zip)이 포함되어 있습니다. 조직의 색상 구성표 및 로고로 템플릿을 다시 브랜딩하고 첫 번째 테스트 또는 개인화 활동의 결과를 표시하는 데 사용합니다. Activity Planner와 마찬가지로 템플릿은 시작 키트에 독립 실행형 파일로 포함됩니다. 다음 이미지는 각 영역에 포함할 정보 유형의 예와 함께 템플릿을 보여 줍니다.
 
 ![실행 요약 보고서](/help/main/c-intro/assets/executive-summary-report.png)
+
+{{$include /help/_includes/do-not-localize/c-intro/ai-augmented-target-welcome-kit-8.md}}

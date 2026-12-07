@@ -25,7 +25,7 @@ topic_v2:
     internal-label: Reporting
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 77951e45ea54ba2e76a0aa87b026feec5fffe2e4
+source-git-commit: 640fcacb1a78002325b19664d5c104b15f8f9028
 workflow-type: tm+mt
 source-wordcount: '2627'
 ht-degree: 14%
@@ -140,7 +140,7 @@ A4T 보고에는 지표를 표준화하는 몇 가지 옵션이 있습니다. �
 다음과 같은 이유로 [!DNL Analytics]의 여러 경험에서 동일한 방문자를 계산할 수 있습니다.
 
 * [!DNL Target] 프로필이 만료되었지만 [!DNL Analytics] 쿠키가 남아 있습니다. 이 경우 [!DNL Target]은(는) 사용자를 다시 평가하지만 [!DNL Analytics]은(는) 방문자를 동일한 사람으로 간주합니다.
-* 방문자가 `mbox3rdPartyId`을(를) 사용하는 경우 익명의 방문자가 타사 ID 프로필과 병합되면 [!DNL Target]에서 방문자를 타사 ID에 해당하는 다른 경험으로 분류할 수 있습니다. 자세한 내용은 [mbox3rdPartyID에 대한 실시간 프로필 동기화](/help/main/c-target/c-visitor-profile/3rd-party-id.md#concept_BF4113593F614987B1D3E359AE1C5732)를 참조하십시오.
+* 방문자가 `mbox3rdPartyId`을(를) 사용하는 경우 익명의 방문자가 타사 ID 프로필과 병합되면 [!DNL Target]에서 방문자를 타사 ID에 해당하는 다른 경험으로 분류할 수 있습니다. 자세한 내용은 [mbox3rdPartyID에 대한 실시간 프로필 동기화](/help/main/c-target/c-visitor-profile/3rd-party-id.md#real-time-profile-syncing)를 참조하십시오.
 * [!DNL Analytics]은(는) [!DNL Target]이(가) 장치를 추적하는 것과 다른 방식으로 다른 장치를 동일한 방문자로 추적할 수 있습니다. [!DNL Target]의 타사 ID 설정이 [!DNL Analytics]과(와) 다릅니다.
 
 +++
