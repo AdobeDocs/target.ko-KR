@@ -139,7 +139,7 @@ ht-degree: 14%
 
    다음 주의 사항을 고려하십시오.
 
-   * [**[!UICONTROL 자동 타겟&#x200B;]**활동](/help/main/c-activities/auto-target/auto-target-to-optimize.md)의 경우 계산 방법으로**[!UICONTROL &#x200B;방문자&#x200B;]**를 선택할 수 있는 옵션이 없습니다.**[!UICONTROL &#x200B;자동 타겟&#x200B;]**은(는) 방문자가 플롯할 수 없는 유일한 활동 유형입니다.
+   * [**[!UICONTROL 자동 타겟&#x200B;]**&#x200B;활동](/help/main/c-activities/auto-target/auto-target-to-optimize.md)의 경우 계산 방법으로&#x200B;**[!UICONTROL &#x200B;방문자&#x200B;]**&#x200B;를 선택할 수 있는 옵션이 없습니다.**[!UICONTROL &#x200B;자동 타겟&#x200B;]**&#x200B;은(는) 방문자가 플롯할 수 없는 유일한 활동 유형입니다.
    * [Analytics를 보고 소스로 사용(A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)하는 활동의 경우 방문자, 방문 또는 노출을 누적적으로 플롯할 수 없습니다.
 
    +++

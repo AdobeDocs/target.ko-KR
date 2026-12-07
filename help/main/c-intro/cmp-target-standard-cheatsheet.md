@@ -68,7 +68,7 @@ ht-degree: 23%
 
 사용자 인터페이스는 [!DNL Target]을(를) 최대한 활용할 수 있도록 논리적이고 사용자에게 친숙한 형식으로 배열되어 있습니다. 다음 간략한 개요에서는 [!DNL Target] 및 VEC를 소개하고 더 자세한 정보와 단계별 지침을 위한 링크를 제공합니다.
 
-자세한 내용은 [UI 이해 [!DNL Target] 2}를 참조하세요.](/help/main/c-intro/understand-the-target-ui.md)
+자세한 내용은 [UI 이해 [!DNL Target] 2&rbrace;를 참조하세요.](/help/main/c-intro/understand-the-target-ui.md)
 
 +++
 
@@ -172,7 +172,7 @@ ht-degree: 23%
 
 +++ 고정된 시간에 활동을 시작 및 종료하도록 예약할 수 있습니까?
 
-시작 및 종료 날짜를 지정하여 3파트 활동 워크플로 중 [!UICONTROL 목표 및 설정]](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) 단계의 [예약 기능을 사용하십시오.
+시작 및 종료 날짜를 지정하여 3파트 활동 워크플로 중 [!UICONTROL 목표 및 설정]&#x200B;[&#128279;](/help/main/c-activities/t-test-ab/t-test-create-ab/ab-goals-and-settings.md#section_DCBDC354261F420EBD4B43EA34947BAC) 단계의 예약 기능을 사용하십시오.
 
 라이브 활동만 지정된 일정을 준수하므로 활동을 활성화해야 합니다. 종료 날짜에 도달하면 활동이 **[!UICONTROL 종료됨]** 상태로 전환됩니다.
 
@@ -283,7 +283,7 @@ Target의 안내가 있는 3가지 부분 워크플로의 [2단계(타깃팅 페
 
 +++ 제게는 여러 도메인이 있습니다. 한 도메인은 고급 경험 작성기가 활성화되어야 하지만, 다른 도메인은 이 기능이 비활성화되어야 합니다. 이 작업을 어떻게 수행할 수 있습니까?
 
-기본 설정(**[!UICONTROL 관리]** > **[!UICONTROL 시각적 경험 작성기]**)을 재정의하려면 활동 수준](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)에서 [향상된 경험 작성기 옵션을 사용하십시오.
+기본 설정(**[!UICONTROL 관리]** > **[!UICONTROL 시각적 경험 작성기]**)을 재정의하려면 활동 수준[&#128279;](/help/main/c-experiences/c-visual-experience-composer/experience-composer-best-practices.md#enable-eec)에서 향상된 경험 작성기 옵션을 사용하십시오.
 
 +++
 

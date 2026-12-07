@@ -86,7 +86,7 @@ ht-degree: 9%
 
 +++ 사용 가능한 HTTP 헤더
 
-**[!UICONTROL Accept]**, **[!UICONTROL Accept-Charset]**, **[!UICONTROL Accept-Encoding]**, **[!UICONTROL Accept-Language]**, **[!UICONTROL Authorization]**, **[!UICONTROL Cache-Control]**, **[!UICONTROL Connection]**, **[!UICONTROL Content-Length]**, **[!UICONTROL Content-MDS]**, **[!UICONTROL Content-Type]**, **[!UICONTROL Date]**, **[!UICONTROL Expect]**, **[!UICONTROL From]**, **[!UICONTROL Host]**, **[!UICONTROL If-If match]**, **[!UICONTROL If-Modified-Since]**, **[!UICONTROL If-None-Match]**, **[!UICONTROL If-Range]**, **[!UICONTROL If-Unmodified-Since]**, **[!UICONTROL Max-Forwards]**, **[!UICONTROL Pragma]**, **[!UICONTROL Proxy-Authorization]**, **[!UICONTROL Range]**, **[!UICONTROL Referrer]**, **[!UICONTROL TE]**, **[!UICONTROL Upgrade]**, via ]**및**[!UICONTROL &#x200B;경고&#x200B;]********[!UICONTROL 
+**[!UICONTROL Accept]**, **[!UICONTROL Accept-Charset]**, **[!UICONTROL Accept-Encoding]**, **[!UICONTROL Accept-Language]**, **[!UICONTROL Authorization]**, **[!UICONTROL Cache-Control]**, **[!UICONTROL Connection]**, **[!UICONTROL Content-Length]**, **[!UICONTROL Content-MDS]**, **[!UICONTROL Content-Type]**, **[!UICONTROL Date]**, **[!UICONTROL Expect]**, **[!UICONTROL From]**, **[!UICONTROL Host]**, **[!UICONTROL If-If match]**, **[!UICONTROL If-Modified-Since]**, **[!UICONTROL If-None-Match]**, **[!UICONTROL If-Range]**, **[!UICONTROL If-Unmodified-Since]**, **[!UICONTROL Max-Forwards]**, **[!UICONTROL Pragma]**, **[!UICONTROL Proxy-Authorization]**, **[!UICONTROL Range]**, **[!UICONTROL Referrer]**, **[!UICONTROL TE]**, **[!UICONTROL Upgrade]**, via **및**&#x200B;[!UICONTROL &#x200B;경고&#x200B;]&#x200B;**&#x200B;**&#x200B;**&#x200B;**
 
 +++
 
