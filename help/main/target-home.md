@@ -80,7 +80,7 @@ ht-degree: 20%
 
 ::::landing-cards-container
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/circle-play.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/circle-play.svg?lang=ko)
 
 Target 소개
 
@@ -90,7 +90,7 @@ Target 소개
 :::
 
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/list-check.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/list-check.svg?lang=ko)
 
 Target UI 이해
 
@@ -100,7 +100,7 @@ Target UI 이해
 :::
 
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/vial.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/vial.svg?lang=ko)
 
 활동
 
@@ -110,7 +110,7 @@ Target UI 이해
 :::
 
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/bullhorn.svg?lang=ko)
 
 경험 및 오퍼
 
@@ -125,7 +125,7 @@ Target UI 이해
 
 ::::landing-cards-container
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/users.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/users.svg?lang=ko)
 
 대상자
 
@@ -135,7 +135,7 @@ Target UI 이해
 :::
 
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/bullseye.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/bullseye.svg?lang=ko)
 
 추천
 
@@ -150,7 +150,7 @@ Target UI 이해
 
 ::::landing-cards-container
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/chart-line.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/chart-line.svg?lang=ko)
 
 보고서
 
@@ -160,7 +160,7 @@ Target UI 이해
 :::
 
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/puzzle-piece.svg?lang=ko)
 
 Experience Cloud와 통합
 
@@ -175,7 +175,7 @@ Experience Cloud와 통합
 
 ::::landing-cards-container
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/gear.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/gear.svg?lang=ko)
 
 Target 관리
 
@@ -185,17 +185,17 @@ Target 관리
 :::
 
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/code-branch.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/code-branch.svg?lang=ko)
 
 Adobe Target 개발자 안내서
 
 [!DNL Target]을(를) 구현하기 위한 API 및 SDK 설명서를 포함하여 [!DNL Adobe Target] 개발자를 위한 리소스 및 안내서를 제공합니다.
 
-[개발자 안내서 살펴보기](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html){target=_blank}
+[개발자 안내서 살펴보기](https://experienceleague.adobe.com/docs/target-dev/developer/overview.html?lang=ko){target=_blank}
 :::
 
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/screwdriver-wrench.svg?lang=ko)
 
 Target 문제 해결
 
@@ -205,7 +205,7 @@ Target 문제 해결
 :::
 
 :::
-![아이콘](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg)
+![아이콘](https://cdn.experienceleague.adobe.com/icons/comment-dots.svg?lang=ko)
 
 리소스 및 연락처 정보
 
@@ -220,4 +220,4 @@ Target 문제 해결
 
 | Adobe [!DNL Target] 솔루션 도움말 | [!DNL Adobe Experience Cloud] 리소스 |
 |--- |--- |
-| <ul><li>[[!DNL Adobe Target] 학습 및 지원](https://helpx.adobe.com/kr/support/target.html)</li><li>[Premium [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API 설명서](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html?lang=ko-KR){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target 커뮤니티 포럼]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community)</li><li>[[!DNL Experience Cloud] 릴리스 정보](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ko-KR)</li><li>[[!DNL Experience Cloud] 도움말 홈](https://helpx.adobe.com/kr/support/experience-cloud.html)</li><li>[[!DNL Adobe] 교육 및 튜토리얼](https://helpx.adobe.com/kr/learning.html?promoid=KAUDK)</li></ul> |
+| <ul><li>[[!DNL Adobe Target] 학습 및 지원](https://helpx.adobe.com/kr/support/target.html)</li><li>[Premium [!DNL Recommendations]](c-recommendations/recommendations.md)</li><li>[[!DNL Adobe Recommendations Classic]](/help/main/assets/adobe-recommendations-classic.pdf)</li><li>[[!DNL Target] API 설명서](https://experienceleague.adobe.com/docs/target-dev/developer/api/target-api-overview.html?lang=ko-KR){target=_blank}</li></ul> | <ul><li>[[!UICONTROL Target 커뮤니티 포럼]](https://experienceleaguecommunities.adobe.com/t5/adobe-target/ct-p/adobe-target-community?profile.language=ko)</li><li>[[!DNL Experience Cloud] 릴리스 정보](https://experienceleague.adobe.com/docs/release-notes/experience-cloud/current.html?lang=ko-KR)</li><li>[[!DNL Experience Cloud] 도움말 홈](https://helpx.adobe.com/kr/support/experience-cloud.html)</li><li>[[!DNL Adobe] 교육 및 튜토리얼](https://helpx.adobe.com/kr/learning.html?promoid=KAUDK)</li></ul> |
