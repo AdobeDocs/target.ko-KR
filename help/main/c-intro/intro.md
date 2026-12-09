@@ -198,6 +198,6 @@ Beta 기능을 설명하는 [!DNL Target] 가이드의 문서에는 각 페이�
 * 목표를 달성하기 위해 적절한 활동 유형을 선택합니다.
 * 모든 활동 유형에 적용되는 3단계 안내가 있는 워크플로우에 대해 설명합니다.
 
->[!VIDEO](https://video.tv.adobe.com/v/17386)
+>[!VIDEO](https://video.tv.adobe.com/v/30520?captions=kor)
 
 {{$include /help/_includes/do-not-localize/c-intro/ai-augmented-intro.md}}
