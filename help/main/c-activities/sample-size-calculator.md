@@ -75,7 +75,7 @@ ht-degree: 34%
 >[!CONTEXTUALHELP]
 >id="target_sample_size_baseline_conversion_rate"
 >title="베이스라인 전환율"
->abstract="실험이 시작되기 전의 현재 전환율을 나타내며 통제군의 평균값을 의미합니다. 이 값은 항상 필요합니다. 백분율 지표의 경우 5%를 나타내려면 5와 같이 백분율을 입력하십시오. 수 지표의 경우 원시 십진 값을 입력하십시오."
+>abstract="실험이 시작되기 전의 현재 전환율을 나타내며 통제군의 평균값을 의미합니다. 이 값은 항상 필요합니다. 백분율 지표의 경우 5%를 나타내려면 5와 같이 백분율을 입력하십시오. 개수 지표의 경우 원시 소수 값을 입력하세요."
 
 A/B 테스트를 계획하고 실행하는 데 필요한 입력 예측 이러한 값은 필요한 트래픽의 양, 테스트를 실행해야 하는 시간, 그리고 실제로 감지할 수 있는 효과 크기를 결정하는 데 도움이 됩니다.
 
@@ -165,7 +165,7 @@ Adobe Analytics 또는 Customer Journey Analytics 데이터에 의존하는 A/B 
 
    * **[!UICONTROL 분산]**: 지표 값의 분산 정도. 클릭스루 비율은 일반적으로 변량이 적으므로 사용자당 매출이 훨씬 높을 수 있습니다. 확실하지 않은 경우 기본값인 1을 그대로 두십시오.
 
-     [Analytics 설명서](https://experienceleague.adobe.com/ko/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)에서 **[!UICONTROL 분산]**&#x200B;을 계산하는 방법을 알아봅니다.
+     [Analytics 설명서](https://experienceleague.adobe.com/en/docs/analytics/components/calculated-metrics/calcmetrics-reference/cm-functions#variance)에서 **[!UICONTROL 분산]**&#x200B;을 계산하는 방법을 알아봅니다.
 
      ![](assets/calculator-cja-analytics-2.png)
 
