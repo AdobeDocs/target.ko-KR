@@ -4,7 +4,7 @@ description: Adobe Target의 이전 릴리스에 포함된 기능, 개선 사항
 title: 2025년 이전 릴리스에는 어떤 기능이 포함됩니까?
 feature: Release Notes
 TQID: 'https://experienceleague.adobe.com/cjheajZKokzwCNspfQckh6PHh5ecetdj7vZrrq9IqXw'
-source-git-commit: 7f111df77c4b368dbe000a699ee19f5ff1ea266f
+source-git-commit: 1473fbcce7782f67fadaf6190ad39cfbce3e60d7
 workflow-type: tm+mt
 source-wordcount: '25402'
 ht-degree: 5%
@@ -1053,7 +1053,7 @@ ht-degree: 5%
 
 +++세부 정보 보기
 
-* 새 [!DNL Recommendations] 피드 [상태](/help/main/c-recommendations/c-products/feeds.md#status)를 추가했습니다. [!UICONTROL 부분 가져오기 실패]. (KB-2215)
+* 새 [!DNL Recommendations] 피드 [상태](/help/main/c-recommendations/c-products/feed-statuses.md#status)를 추가했습니다. [!UICONTROL 부분 가져오기 실패]. (KB-2215)
 * [!UICONTROL 프로모션]을(를) 사용하여 [!DNL Recommendations]을(를) 추가할 때 활동 만들기 워크플로에 영향을 주는 문제를 해결했습니다. 사용자가 &quot;[!UICONTROL 속성별 승격]&quot;을(를) 선택하고 필터링 규칙을 추가한 경우(예: [!UICONTROL 매개 변수 일치]) 활동을 저장하고 다시 편집한 후 선택한 규칙 유형 및 피연산자 값이 유지되지 않았습니다. 다시 열면 필터링 규칙 유형이 예기치 않게 변경되고 피연산자 값이 누락됩니다. (TGT-53059)
 * 단일 규칙으로 만든 프로모션이 규칙의 논리에 관계없이 &quot;항목 목록&quot; 프로모션 유형으로 잘못 해석되어 표시되는 [!DNL Recommendations] UI의 문제가 해결되었습니다. (TGT-53063)
 * 업데이트된 [!UICONTROL 개요]UI를 사용할 때 [!DNL Recommendations]이(가) 포함된 [!UICONTROL 경험 타깃팅]&#x200B;(XT) 활동에 대해 &quot;[!UICONTROL 권장 사항 데이터 다운로드]&quot; 단추가 누락되는 문제를 해결했습니다. (TGT-52730 및 TGT-52756)
