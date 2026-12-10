@@ -3,7 +3,7 @@ user-guide-title: Adobe Target 비즈니스 실무자 안내서
 breadcrumb-title: Target 안내서
 user-guide-description: 웹 사이트, 앱, 소셜 채널에서 고객 경험을 개인화하여 수익을 증대시키는 방법에 대해 알아봅니다.
 feature-set: Target
-source-git-commit: ca9a0f01ffff5c8a32c2a9d8d36c18042587c3fa
+source-git-commit: 2f17b1fc725015754ad1b9eb07e5b9afc98c1fbe
 workflow-type: tm+mt
 source-wordcount: '1328'
 ht-degree: 69%
@@ -291,7 +291,7 @@ ht-degree: 69%
     + [사용자 지정 엔티티 속성](c-recommendations/c-products/custom-entity-attributes.md)
     + 피드 {#feeds}
       + [피드 만들기](c-recommendations/c-products/feeds.md)
-      + {hide-from-toc}[피드 상태 및 업로드 오류](c-recommendations/c-products/feed-statuses.md)
+      + [피드 상태 및 업로드 오류](c-recommendations/c-products/feed-statuses.md)
     + [카탈로그 검색](c-recommendations/c-products/catalog-search.md)
     + [컬렉션](c-recommendations/c-products/collections.md)
     + [제외](c-recommendations/c-products/exclusions.md)

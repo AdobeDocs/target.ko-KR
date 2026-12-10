@@ -1,8 +1,8 @@
 ---
 keywords: 권장 사항 피드, 피드, SAINT, ftp, sftp, csv, 분류, 분석 분류
-description: 피드가 CSV 파일, [!DNL Google Product Search] 피드 형식 및 [!DNL Analytics] 제품 분류를 사용하여 [!DNL Adobe Target] [!DNL Recommendations] (으)로 엔터티를 가져오는 방법을 알아봅니다.
+description: 피드가 CSV 파일, [!DNL Google Product Search] 피드 형식 및 [!DNL Analytics] 제품 분류를 사용하여 [!DNL Adobe Target] [!DNL Recommendations](으)로 엔터티를 가져오는 방법을 알아봅니다.
 title: '[!DNL Target Recommendations]에서 [!UICONTROL 피드]를 사용하려면 어떻게 해야 합니까?'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
+source-git-commit: d2246e4786da71ba6369bdc07fc90ea9d9361ea3
 workflow-type: tm+mt
-source-wordcount: '1996'
-ht-degree: 24%
+source-wordcount: '2141'
+ht-degree: 23%
 ---
 # 피드 {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** 피드가 엔터티를 [!DNL Adobe Target Recommendations]&#x200B;(으)로 가져오는 방법과 사용 가능한 소스 형식, 피드를 만들고 테스트하는 방법을 알아봅니다.
+**이 페이지에서:** 피드가 엔터티를 [!DNL Adobe Target Recommendations]&#x200B;(으)로 가져오는 방법과 사용 가능한 소스 형식, 피드를 만들고 테스트하고 진단하거나 문제를 해결하는 방법에 대해 알아봅니다.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ ht-degree: 24%
 | 열 | 설명 |
 |---|---|
 | **이름** | 만드는 동안 지정된 피드의 이름입니다. 피드의 이름을 편집하려면 피드 자체를 편집해야 합니다. 피드를 새 이름으로 저장하면 피드가 새로 고쳐집니다. |
-| **상태** | 피드의 현재 상태입니다. 문제가 있는 피드는 **[!UICONTROL 업로드 실패]** 또는 **[!UICONTROL 부분적으로 가져옴]**&#x200B;을 표시합니다. 피드를 선택하여 세부 정보 대화 상자를 엽니다. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
+| **상태** | 피드의 현재 [상태](/help/main/c-recommendations/c-products/feed-statuses.md). 문제가 있는 피드는 **[!UICONTROL 업로드 실패]** 또는 **[!UICONTROL 부분적으로 가져옴]**&#x200B;을 표시합니다. 피드를 선택하여 세부 정보 대화 상자를 엽니다. [피드가 실패한 이유 확인](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors)을 참조하세요. |
 | **유형** | 유형에는 [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) 및 [Analytics 분류](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A)가 있습니다. |
 | **항목** | 피드의 항목 수를 표시합니다. |
 | **일정** | 피드에 대한 업데이트 일정을 표시합니다. **[!UICONTROL 매일]**, **[!UICONTROL 주별]**, **[!DNL Every 2 Weeks]** 또는 **[!UICONTROL 절대 안 함]**. |
@@ -233,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics] 제품 분류 {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-[!DNL Adobe Analytics] 제품 분류는 권장 사항에 사용할 수 있는 분류입니다. 이 분류 파일에 대한 자세한 내용은 [분류 정보](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=ko)를 참조하십시오. 권장 사항에 필요한 일부 정보는 현재 구현에서 사용하지 못할 수 있으므로, 분류 파일에 추가할 경우 이 사용 안내서를 따르십시오.
+[!DNL Adobe Analytics] 제품 분류는 권장 사항에 사용할 수 있는 분류입니다. 이 분류 파일에 대한 자세한 내용은 [분류 정보](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html)를 참조하십시오. 권장 사항에 필요한 일부 정보는 현재 구현에서 사용하지 못할 수 있으므로, 분류 파일에 추가할 경우 이 사용 안내서를 따르십시오.
 
 >[!IMPORTANT]
 >
@@ -297,13 +297,11 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. (조건부) **[!UICONTROL Analytics 분류]**&#x200B;를 선택한 경우 드롭다운 목록에서 보고서 세트를 선택합니다.
 
-<!--
-1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+1. 피드에 대한 연결을 테스트합니다. 기본적으로 [!DNL Target]은(는) 계속하기 전에 URL, FTP 또는 SFTP를 통해 피드에 대한 연결을 테스트합니다. 피드 구성이 올바르지 않으면 다음 단계로 이동할 수 없으므로 잘못된 피드를 만들 수 없습니다. **[!UICONTROL 연결 테스트]**&#x200B;를 클릭하여 직접 테스트를 실행할 수도 있습니다.
 
-    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+   테스트에서는 피드를 저장하지 않으므로 피드가 실패하기 전에 URL 또는 자격 증명에 대한 문제를 찾아 해결할 수 있습니다.
 
-    ![Create Feed page](../assets/feeds_9.png)
--->
+   ![피드 페이지 만들기](../assets/feeds_9.png)
 
 1. **[!UICONTROL 다음]** 화살표를 클릭하여 **[!UICONTROL 예약]** 옵션을 표시하고 업데이트 옵션을 선택합니다.
 
@@ -328,9 +326,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. **[!UICONTROL 저장]**&#x200B;을 클릭합니다.
 
-<!--
-After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
--->
+피드를 만들거나 편집한 후 즉시 실행된 다음 설정에 따라 업데이트됩니다. 데이터를 사용하려면 피드가 동기화, 처리 및 색인화되어야 합니다. [!DNL Target]을(를) 닫아도 처리가 계속되며 [피드 상태](/help/main/c-recommendations/c-products/feed-statuses.md#status)의 **[!UICONTROL 피드]** 목록에서 진행 상황을 따를 수 있습니다.
 
 색인화하는 동안 제품 및 피드 헤더가 개별 값 앞에 표시되므로 이미 제품을 검색하고 컬렉션, 제외, 디자인 및 활동을 만들 수 있습니다.
 
@@ -347,7 +343,7 @@ After you create or edit a feed, it runs immediately, then updates according to 
 * 피드의 목적 이해
 * 피드 값 이해
 
->[!VIDEO](https://video.tv.adobe.com/v/33985?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/27695)
 
 +++
 
@@ -358,7 +354,7 @@ After you create or edit a feed, it runs immediately, then updates according to 
 * 피드 설정
 * 사용할 피드 유형 파악
 
->[!VIDEO](https://video.tv.adobe.com/v/33984?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/27696)
 
 +++
 
