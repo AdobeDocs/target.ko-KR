@@ -1,8 +1,8 @@
 ---
 keywords: 권장 사항 피드, 피드, SAINT, ftp, sftp, csv, 분류, 분석 분류
-description: 피드가 CSV 파일, [!DNL Google Product Search] 피드 형식 및 [!DNL Analytics] 제품 분류를 사용하여 [!DNL Adobe Target] [!DNL Recommendations] (으)로 엔터티를 가져오는 방법을 알아봅니다.
+description: 피드가 CSV 파일, [!DNL Google Product Search] 피드 형식 및 [!DNL Analytics] 제품 분류를 사용하여 [!DNL Adobe Target] [!DNL Recommendations](으)로 엔터티를 가져오는 방법을 알아봅니다.
 title: '[!DNL Target Recommendations]에서 [!UICONTROL 피드]를 사용하려면 어떻게 해야 합니까?'
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 feature: Recommendations
 role: User, Developer
 level: Intermediate, Experienced
@@ -24,16 +24,16 @@ topic_v2:
     internal-label: Implementation
   - id: bce87dde-a4ab-44c9-8a18-ad66e4ddb377
     internal-label: Customer experience
-source-git-commit: 60553a251a16f32ddc57cdbfb6d53a5d9e5e06b7
+source-git-commit: 54b57ef19de22df37ca3c04c0c07bca25e097e98
 workflow-type: tm+mt
-source-wordcount: '2805'
-ht-degree: 25%
+source-wordcount: '1996'
+ht-degree: 24%
 ---
 # 피드 {#feeds}
 
 >[!BEGINSHADEBOX]
 
-**이 페이지에서:** 피드가 엔터티를 [!DNL Adobe Target Recommendations]&#x200B;(으)로 가져오는 방법과 사용 가능한 소스 형식, 피드를 만들고 모니터링하는 방법을 알아봅니다.
+**이 페이지에서:** 피드가 엔터티를 [!DNL Adobe Target Recommendations]&#x200B;(으)로 가져오는 방법과 사용 가능한 소스 형식, 피드를 만들고 테스트하는 방법을 알아봅니다.
 
 >[!ENDSHADEBOX]
 
@@ -69,7 +69,7 @@ ht-degree: 25%
 | 열 | 설명 |
 |---|---|
 | **이름** | 만드는 동안 지정된 피드의 이름입니다. 피드의 이름을 편집하려면 피드 자체를 편집해야 합니다. 피드를 새 이름으로 저장하면 피드가 새로 고쳐집니다. |
-| **상태** | 피드의 현재 [상태](/help/main/c-recommendations/c-products/feeds.md#concept_E475986720D1400999868B3DFD14A7A0). |
+| **상태** | 피드의 현재 상태입니다. 문제가 있는 피드는 **[!UICONTROL 업로드 실패]** 또는 **[!UICONTROL 부분적으로 가져옴]**&#x200B;을 표시합니다. 피드를 선택하여 세부 정보 대화 상자를 엽니다. <!--Links to restore when feed-statuses.md is visible: [status](/help/main/c-recommendations/c-products/feed-statuses.md) and [Find out why a feed failed](/help/main/c-recommendations/c-products/feed-statuses.md#upload-errors).--> |
 | **유형** | 유형에는 [CSV](/help/main/c-recommendations/c-products/feeds.md#section_65CC1148C7DD448FB213FDF499D35FCA), [[!DNL Google Product Feed]](/help/main/c-recommendations/c-products/feeds.md#section_8EFA98B5BC064140B3F74534AA93AFFF) 및 [Analytics 분류](/help/main/c-recommendations/c-products/feeds.md#section_79E430D2C75443BEBC9AA0916A337E0A)가 있습니다. |
 | **항목** | 피드의 항목 수를 표시합니다. |
 | **일정** | 피드에 대한 업데이트 일정을 표시합니다. **[!UICONTROL 매일]**, **[!UICONTROL 주별]**, **[!DNL Every 2 Weeks]** 또는 **[!UICONTROL 절대 안 함]**. |
@@ -77,7 +77,7 @@ ht-degree: 25%
 
 * **[!UICONTROL 표 사용자 지정]** 아이콘( ![표 사용자 지정 아이콘](/help/main/assets/icons/ColumnSetting.svg))을 클릭하여 표시할 열을 선택하거나 선택 취소합니다.
 * **[!UICONTROL 정보]** 아이콘( ![정보 아이콘](/help/main/assets/icons/InfoOutline.svg) )을 클릭하여 마지막 업로드 날짜와 피드의 URL을 표시하는 카드를 표시합니다.
-* **[!UICONTROL 추가 작업]** 아이콘( ![추가 작업 아이콘](/help/main/assets/icons/MoreSmallList.svg) )을 클릭하여 **[!UICONTROL 비활성화]**, **[!DNL Edit]**, **[!UICONTROL 복사]** 및 **[!UICONTROL 삭제]** 작업에 액세스합니다.
+* **[!UICONTROL 추가 작업]** 아이콘( ![추가 작업 아이콘](/help/main/assets/icons/MoreSmallList.svg) )을 클릭하여 **[!UICONTROL 비활성화]**, **[!DNL Edit]**, **[!UICONTROL 업로드 기록 보기]**, **[!UICONTROL 복사]** 및 **[!UICONTROL 삭제]** 작업에 액세스합니다.
 
 ## Source 유형 {#source-types}
 
@@ -233,7 +233,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 ### [!DNL Analytics] 제품 분류 {#section_79E430D2C75443BEBC9AA0916A337E0A}
 
-[!DNL Adobe Analytics] 제품 분류는 권장 사항에 사용할 수 있는 분류입니다. 이 분류 파일에 대한 자세한 내용은 [분류 정보](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html?lang=ko)를 참조하십시오. 권장 사항에 필요한 일부 정보는 현재 구현에서 사용하지 못할 수 있으므로, 분류 파일에 추가할 경우 이 사용 안내서를 따르십시오.
+[!DNL Adobe Analytics] 제품 분류는 권장 사항에 사용할 수 있는 분류입니다. 이 분류 파일에 대한 자세한 내용은 [분류 정보](https://experienceleague.adobe.com/docs/analytics/components/classifications/c-classifications.html)를 참조하십시오. 권장 사항에 필요한 일부 정보는 현재 구현에서 사용하지 못할 수 있으므로, 분류 파일에 추가할 경우 이 사용 안내서를 따르십시오.
 
 >[!IMPORTANT]
 >
@@ -297,6 +297,14 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. (조건부) **[!UICONTROL Analytics 분류]**&#x200B;를 선택한 경우 드롭다운 목록에서 보고서 세트를 선택합니다.
 
+<!--
+1. Before you save the feed, you can click **[!UICONTROL Test Connection]** to check that [!DNL Target] can reach your feed over URL, FTP, or SFTP. 
+
+    Note that the test does not save the feed, so you can find and fix problems with the URL or the credentials before the feed starts to fail.
+
+    ![Create Feed page](../assets/feeds_9.png)
+-->
+
 1. **[!UICONTROL 다음]** 화살표를 클릭하여 **[!UICONTROL 예약]** 옵션을 표시하고 업데이트 옵션을 선택합니다.
 
    * **[!UICONTROL 매일]**
@@ -320,74 +328,13 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 
 1. **[!UICONTROL 저장]**&#x200B;을 클릭합니다.
 
-피드를 만들거나 편집한 후 즉시 실행된 다음 설정에 따라 업데이트됩니다. 데이터를 사용하려면 피드가 동기화, 처리 및 색인화되어야 합니다. [!DNL Target]을(를) 닫아도 처리가 계속되며 [피드 상태](/help/main/c-recommendations/c-products/feeds.md#status)의 **[!UICONTROL 피드]** 목록에서 진행 상황을 따를 수 있습니다.
+<!--
+After you create or edit a feed, it runs immediately, then updates according to your settings. The feed must sync, process, and index before its data is available. Processing continues even if you close [!DNL Target], and you can follow the progress in the **[!UICONTROL Feeds]** list with the [feed status](/help/main/c-recommendations/c-products/feed-statuses.md#status).
+-->
 
 색인화하는 동안 제품 및 피드 헤더가 개별 값 앞에 표시되므로 이미 제품을 검색하고 컬렉션, 제외, 디자인 및 활동을 만들 수 있습니다.
 
 &quot;성공&quot; 상태는 파일을 찾아서 올바로 구문 분석했음을 의미합니다. 색인 지정 후에만 데이터를 사용할 수 있으며 파일이 큰 경우 더 오래 걸립니다. 오류는 잘못된 URL 또는 FTP 정보, 누락된 파일 또는 구문 분석 오류로 인해 발생할 수 있습니다.
-
-## 피드 상태 및 표시기 {#concept_E475986720D1400999868B3DFD14A7A0}
-
-이 섹션에서는 가능한 피드 상태 및 해당 표시기에 대해 설명합니다.
-
-### 피드 상태 {#status}
-
-다음은 피드의 가능한 상태입니다.
-
-| 상태 | 설명 |
-|--- |--- |
-| **[!UICONTROL 동기화 중]** | 피드 설정 세부 정보가 [!DNL Target]에 저장되고 있습니다. |
-| **[!UICONTROL 동기화 실패]** | 피드 설정 세부 정보를 [!DNL Target]에 저장할 수 없습니다. 다시 시도하십시오. |
-| **[!UICONTROL 피드 실행 안 함]** | 피드를 만들었지만 예약하지 않았습니다(빈도가 사용 안 함으로 설정됨). |
-| 예약 일시: *날짜 및 시간* | 피드가 실행되지 않았지만 지정된 날짜 및 시간에 실행되도록 예약되었습니다. |
-| **[!UICONTROL 다운로드 대기 중]** | [!DNL Target]이(가) 피드 파일 다운로드를 준비하는 중입니다. |
-| **[!UICONTROL 피드 파일 다운로드]** | [!DNL Target]이(가) 피드 파일을 다운로드하고 있습니다. |
-| **[!UICONTROL 항목 가져오기]** | [!DNL Target]이(가) 피드 파일에서 항목을 가져오는 중입니다. |
-| 피드를 *시간 내에* 성공적으로 가져옴 | [!DNL Target]이(가) 피드 파일을 콘텐츠 전달 시스템으로 가져왔습니다. 항목 속성에 대한 변경 사항은 콘텐츠 전달 시스템에서 만들어졌으며, 곧 전달된 권장 사항에 반영될 예정입니다. 예상 변경 사항이 표시되지 않으면 다시 시도하여 권장 사항이 포함된 페이지를 새로 고치십시오.<br>참고:<ul><li>항목의 속성에 대한 변경 사항으로 인해 항목이 권장 사항에서 제외되는 경우 제외 사항이 즉시 반영됩니다. 항목이 새로 추가되거나 특성을 변경하면 해당 항목이 권장 사항에서 더 이상 제외되지 *않습니다*. 이 경우 24시간 내에 다음 알고리즘 업데이트가 발생할 때까지 반영되지 않습니다.</li><li>이 상태가 표시되면 업데이트가 **[!UICONTROL 카탈로그 검색]** UI에 아직 반영되지 않았을 수 있습니다. 검색 가능한 카탈로그가 마지막으로 업데이트된 시간을 나타내는 별도의 상태가 **[!UICONTROL 카탈로그 검색]**&#x200B;에 나열됩니다.</li></ul> |
-| 부분 가져오기 실패 | 피드 파일의 일부 행이 업로드되지 않았습니다. [부분 가져오기 실패](#partial-import-failed)를 참조하십시오. |
-| **[!UICONTROL 색인화 실패]** | 색인 작업에 실패했습니다. 다시 시도하십시오. |
-| **[!UICONTROL 서버를 찾을 수 없음]** | FTP, SFTP 또는 URL 위치가 잘못되었거나 연결할 수 없습니다. |
-
-#### 부분 가져오기 실패 {#partial-import-failed}
-
-이전에는 일부 행이 업로드되지 않은 경우에도 피드가 성공으로 표시되었습니다. 이로 인해 모든 행이 업로드되었다는 잘못된 인상을 주었습니다. 이제 메시지에 무슨 일이 발생했는지 표시됩니다. 피드가 성공 대신 부분 가져오기에 실패한 것으로 표시됩니다.
-
-다음 시나리오는 부분 피드 가져오기가 발생할 수 있는 이유를 보여 줍니다.
-
-* 프로덕션 환경에 대한 피드 파일(예: 100개 행)을 업로드했습니다.
-* 피드가 실행되어 해당 행 중 80개를 업로드하고 잘못된 형식, 필드 초과 문자 등으로 인해 20개의 행을 삭제했습니다.
-* UI에서 피드가 성공으로 표시되어 100개의 행이 모두 업로드된 것처럼 보입니다.
-* 활동 전달에 20개 제품 중 일부가 예상되지만 발생하지 않습니다.
-* 업로드한 피드에 해당 제품에 대한 제품 세부 정보가 있지만 엔티티 API를 통해 쿼리할 때 백엔드에 표시되지 않는데, 이 API가 백엔드에 있지 않음을 보여 줍니다.
-
-피드를 업데이트하려면(예를 들어, 피드 구성이나 피드 파일 변경) 피드를 열고 원하는 대로 변경하고 **[!UICONTROL 저장]**&#x200B;을 클릭하십시오. 업로드된 엔티티는 61일 후에 만료됩니다. 업로드 빈도는 [피드 개요](#concept_D1E9C7347C5D4583AA69B02E79607890)에서 참고 사항을 참조하세요.
-
-### 피드 상태 표시기 {#section_3C8A236C5CB84C769A9E9E36B8BFABA4}
-
-**[!UICONTROL 상태]** 열에 다음 피드 상태 표시기가 표시됩니다.
-
-| 상태 표시기 | 설명 |
-|--- |--- |
-| 녹색 상태 표시기 | 피드가 색인화를 성공적으로 완료하면 녹색 상태 점이 피드가 성공 상태임을 표시합니다. |
-| 노란색 상태 표시기 | 피드 또는 피드 색인이 피드 주기의 25%만큼 지연되면 노란색 상태 점이 표시됩니다. 예를 들어 예약된 시간으로부터 6시간 후에도 색인이 완료되지 않으면 매일 실행되도록 설정된 피드에 대해 노란색 점이 표시됩니다. 참고: 피드 상태가 &quot;색인 큐 대기 중&quot;이면 새로 업데이트된 값을 전달 및 기준 처리에서 사용할 수 있습니다. |
-| 흰색 상태 표시기 | 피드를 예약하지 않으면 흰색 상태 점이 피드가 아직 실행되지 않았음을 표시합니다. |
-| 빨간색 상태 표시기 | 피드가 서버에 데이터를 업로드하지 못하면 빨간색 상태 표시기가 표시됩니다. |
-
-다음 예를 생각해 보십시오.
-
-**예제 1:**
-
-* 1일: 매일 오전 9시(PST)에 피드 처리
-* 둘째 날: 오후 3시 30분인데 어제부터 피드가 오전 9시에 실행되지 않았습니다.
-
-약 6.5시간 전에 색인이 실행되어야 했는데 그렇지 않으므로 상태는 노란색이어야 합니다. 6.5시간 +24는 피드 창의 127%입니다.
-
-**예제 2:**
-
-* 1월 1일: 매월 피드 프로세스는 오전 9시(PST)입니다.
-* 2월 3일: 오전 10시이며 피드가 한 달, 하루, 한 시간 전에 실행되지 않았습니다.
-
-약 1일 1시간 전에 색인이 실행되어야 했는데 그렇지 않으므로 상태는 노란색이어야 합니다. 이것은 빈도 설정의 (31+(1/25))/30 = 1.03%에 불과하지만 하루 지연의 최대값을 초과했습니다.
 
 ## 교육 비디오
 
@@ -400,7 +347,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 * 피드의 목적 이해
 * 피드 값 이해
 
->[!VIDEO](https://video.tv.adobe.com/v/33985?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/27695)
 
 +++
 
@@ -411,7 +358,7 @@ na3455    RipCurl Watch with Black Dial    Cutting edge matte black with round c
 * 피드 설정
 * 사용할 피드 유형 파악
 
->[!VIDEO](https://video.tv.adobe.com/v/33984?captions=kor)
+>[!VIDEO](https://video.tv.adobe.com/v/27696)
 
 +++
 
