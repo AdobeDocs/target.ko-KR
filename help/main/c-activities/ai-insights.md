@@ -6,10 +6,10 @@ feature: Activities
 role: User
 level: Intermediate
 badge: label="Beta" type="Informative"
-source-git-commit: 6ed3522b6a25faa04f28ac3e12bb2b24ce601766
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '788'
-ht-degree: 35%
+source-wordcount: '881'
+ht-degree: 31%
 ---
 # AI 인사이트 {#ai-insights}
 
@@ -26,6 +26,16 @@ ht-degree: 35%
 >**[!UICONTROL AI 인사이트]** 섹션은 **[!UICONTROL 수동]** 트래픽 할당이 있는 **[!UICONTROL A/B 테스트]** 활동에만 사용할 수 있습니다.
 
 **[!UICONTROL 활동 개요]**&#x200B;의 **[!UICONTROL AI 인사이트]** 메뉴를 통해 인사이트 및 최적화 기회에 액세스할 수 있습니다. 이 탭을 사용하여 실험 학습을 검토하고, 처리를 비교하고, 전환율을 향상시킬 수 있는 변경 사항을 식별합니다.
+
+**[!UICONTROL AI 인사이트]** 탭의 **[!UICONTROL 활동 상태]** 배너에는 다음 단계를 결정하는 데 도움이 되는 활동 상태, 권장 사항 및 경고가 표시됩니다.
+
+* **상태**: 통계적 중요도, 선행 경험 및 예상 중요도 시간입니다.
+* **[!UICONTROL 권장 사항]**: 권장 다음 단계입니다. 예를 들어 활동을 중지하고 우승 경험을 배포하거나 중요도에 도달할 가능성이 낮은 활동을 중지하는 것이 좋습니다.
+* **경고**: 보기 또는 결과 누락, 트래픽 둔화 또는 높은 음수 상승도와 같은 문제.
+
+권장 사항은 정보 제공용입니다. [!DNL Target]은(는) 활동을 중지하거나 환경을 자동으로 배포하지 않습니다.
+
+![](assets/ai-insights-activity-status.png)
 
 ## AI 인사이트 및 기회 설정
 
