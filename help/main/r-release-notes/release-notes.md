@@ -56,7 +56,7 @@ TGT-12345과 같은 문제 번호는 내부 [!DNL Adobe]용입니다.
 <li><strong>주의 필요</strong> 탭은 결정을 위한 준비, 승자의 트렌드 또는 결정적인 결과를 생성할 가능성이 없는 라이브 테스트를 식별합니다.</li>
 <li><strong>테스트 후보</strong> 탭은 활동이 사용하지 않는 트래픽이 많은 위치와 아직 계정이 사용하지 않는 개인화 기능을 식별합니다.</li>
 <li><strong>정리</strong> 탭에는 더 이상 수정되거나 사용되지 않는 저장된 대상이 나열되어 있으므로 다시 사용하거나 삭제할 수 있습니다.</li>
-<li>카드에서 테스트를 진단하거나, 테스트를 디자인하거나, [!DNL Coworker](으)로 사용하지 않는 대상을 검토할 수 있습니다.</li>
+<li>카드에서 테스트를 진단하거나, 테스트를 디자인하거나, [!DNL Coworker] (으)로 사용하지 않는 대상을 검토할 수 있습니다.</li>
 </ul>
 <p>이 페이지에 액세스하려면 <strong>활동</strong> &gt; <strong>실행 가능한 우선 순위</strong>를 선택하십시오.</p>
 <p>자세한 내용은 <a href="../c-activities/actionable-priorities.md">실행 가능한 우선 순위 페이지</a>를 참조하세요.</p>
@@ -169,7 +169,7 @@ TGT-12345과 같은 문제 번호는 내부 [!DNL Adobe]용입니다.
 <tr>
 <td>
 <!-- Image placeholder: add a screenshot or GIF of the Safari overlay in the VEC here, for example <p><img src="assets/do-not-localize/safari-support.gif"></p> -->
-<p>[!DNL Target] 은(는) 이제 [!DNL Safari] 브라우저에서 지원됩니다. 시각적 경험 작성기 및 [!DNL Enhanced Experience Composer]은(는) [!DNL Safari]에서 지원되지 않습니다. 따라서 이제 [!DNL VEC]에 오버레이가 표시되어 사용자에게 편집기를 사용하려면 [!DNL Chrome](으)로 전환해야 함을 알립니다.</p>
+<p>[!DNL Target] 은(는) 이제 [!DNL Safari] 브라우저에서 지원됩니다. 시각적 경험 작성기 및 [!DNL Enhanced Experience Composer]은(는) [!DNL Safari]에서 지원되지 않습니다. 따라서 이제 [!DNL VEC]에 오버레이가 표시되어 사용자에게 편집기를 사용하려면 [!DNL Chrome] (으)로 전환해야 함을 알립니다.</p>
 <p>자세한 내용은 <a href="../c-experiences/c-visual-experience-composer/visual-experience-composer.md#browser-requirements">브라우저 요구 사항</a>을 참조하세요.</p>
 <p>문제 참조: TGT-55853</p>
 </td>
