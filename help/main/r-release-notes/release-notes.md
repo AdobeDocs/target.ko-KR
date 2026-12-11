@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: af21c863c43314dab2c3c7f03e72b5c28d2f017d
+source-git-commit: 7e6fdc08939caf6dfa19d5d414bfa555ac56749c
 workflow-type: tm+mt
-source-wordcount: '835'
-ht-degree: 20%
+source-wordcount: '1165'
+ht-degree: 14%
 ---
 # [!DNL Target] 릴리스 정보 (현재)
 
@@ -40,7 +40,84 @@ ht-degree: 20%
 
 TGT-12345과 같은 문제 번호는 내부 [!DNL Adobe]용입니다.
 
-## [!DNL Target Standard/Premium] 26.12.1(2026년 12월 10일)
+## [!DNL Target Standard/Premium] 26.12.2(2026년 12월 11일)
+
+<table>
+<thead>
+<tr>
+<th><strong>활동 메뉴에 조치 가능한 우선순위 추가됨</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>새 <strong>실행 가능한 우선 순위</strong> 페이지는 각 활동을 개별적으로 검토할 필요가 없도록 결정 또는 작업이 필요한 [!DNL Target] 계정의 상황을 중앙 집중화합니다. [!DNL Target]은(는) 매일 계정의 데이터를 분석하고 감지된 각 상황을 설명하는 카드로 표시하며 다음 단계를 권장합니다.</p>
+<ul>
+<li><strong>주의 필요</strong> 탭은 결정을 위한 준비, 승자의 트렌드 또는 결정적인 결과를 생성할 가능성이 없는 라이브 테스트를 식별합니다.</li>
+<li><strong>테스트 후보</strong> 탭은 활동이 사용하지 않는 트래픽이 많은 위치와 아직 계정이 사용하지 않는 개인화 기능을 식별합니다.</li>
+<li><strong>정리</strong> 탭에는 더 이상 수정되거나 사용되지 않는 저장된 대상이 나열되어 있으므로 다시 사용하거나 삭제할 수 있습니다.</li>
+<li>카드에서 테스트를 진단하거나, 테스트를 디자인하거나, [!DNL Coworker] (으)로 사용하지 않는 대상을 검토할 수 있습니다.</li>
+</ul>
+<p>이 페이지에 액세스하려면 <strong>활동</strong> &gt; <strong>실행 가능한 우선 순위</strong>를 선택하십시오.</p>
+<p>자세한 내용은 <a href="../c-activities/actionable-priorities.md">실행 가능한 우선 순위 페이지</a>를 참조하세요.</p>
+<p>문제 참조: TGT-56868</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+<!--
+<table>
+<thead>
+<tr>
+<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
+<ul>
+<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
+<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
+<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
+</ul>
+<p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
+<p>Issue reference: TOP-6063</p>
+</td>
+</tr>
+</tbody>
+</table>
+-->
+
+<table>
+<thead>
+<tr>
+<th><strong>연결 테스트 및 업로드 오류 메시지가 권장 사항 피드에 추가되었습니다.</strong><br/></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+<!-- Image placeholder: add a screenshot of the Test Connection button and the feed details panel here -->
+<p>[!DNL Target] 이제 [!DNL Recommendations] 피드 업로드에 대한 자세한 피드백을 제공합니다. 업로드가 실패하거나 일부만 가져오는 경우 [!DNL Target] UI는 문제의 원인과 권장 사항에 영향을 주기 전에 피드 문제를 해결하는 데 도움이 되는 권장 다음 단계를 나타냅니다.</p>
+<ul>
+<li><strong>연결 테스트</strong> 단추를 사용하여 [!DNL Target]이(가) 피드에 연결할 수 있는지 확인한 후 저장합니다.</li>
+<li>피드 세부 사항에는 마지막 업로드 시도, 각 실패의 원인이 되는 부분 가져오기의 실패한 항목 및 피드의 업로드 내역이 표시됩니다.</li>
+<li>조직에 [!DNL Coworker]에 대한 액세스 권한이 있는 경우 <strong>동료에게 도움을 요청하세요</strong>. 오류를 해결하는 데 도움이 됩니다.</li>
+</ul>
+<p>자세한 내용은 <a href="../c-recommendations/c-products/feed-statuses.md#upload-errors">피드가 실패한 이유 확인</a>을 참조하세요.</p>
+<p>문제 참조: TAPER-8762</p>
+</td>
+</tr>
+</tbody>
+</table>
+
+| 영역 | 변경 | 문제 |
+|---|---|---|
+| [!UICONTROL 보고서] | **자동화된 세그먼트 보고서의 사이드 패널에서 세그먼트가 겹칩니다**<br>&#x200B;자동화된 세그먼트 보고서의 사이드 패널에서 세그먼트 세부 사항이 겹쳐서 읽을 수 없는 문제가 해결되었습니다. | TGT-56780 |
+
+## [!DNL Target Standard/Premium] 26.12.1(2026년 12월 3일)
 
 <table>
 <thead>
