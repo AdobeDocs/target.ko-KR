@@ -3,9 +3,9 @@ user-guide-title: Adobe Target 비즈니스 실무자 안내서
 breadcrumb-title: Target 안내서
 user-guide-description: 웹 사이트, 앱, 소셜 채널에서 고객 경험을 개인화하여 수익을 증대시키는 방법에 대해 알아봅니다.
 feature-set: Target
-source-git-commit: 2f17b1fc725015754ad1b9eb07e5b9afc98c1fbe
+source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
 workflow-type: tm+mt
-source-wordcount: '1328'
+source-wordcount: '1330'
 ht-degree: 69%
 ---
 
@@ -117,6 +117,7 @@ ht-degree: 69%
 + 활동 {#activities}
   + [활동 시작](c-activities/activities.md)
   + [Insights 대시보드](c-activities/insights-dashboard.md)
+  + [실행 가능한 우선 순위](c-activities/actionable-priorities.md)
   + [샘플 크기 계산기](c-activities/sample-size-calculator.md)
   + [Target 활동 유형](c-activities/target-activities-guide.md)
   + [활동 편집](c-activities/edit-activity.md)
