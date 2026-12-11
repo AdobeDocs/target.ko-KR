@@ -29,10 +29,10 @@ topic_v2:
     internal-label: Customer experience
   - id: eddd9b14-83bd-4ff4-9072-54a4a484abb7
     internal-label: Administration
-source-git-commit: 7e6fdc08939caf6dfa19d5d414bfa555ac56749c
+source-git-commit: 5c3a0070479fafcf7a8f7591c1afba29adbf6449
 workflow-type: tm+mt
-source-wordcount: '1165'
-ht-degree: 14%
+source-wordcount: '1231'
+ht-degree: 13%
 ---
 # [!DNL Target] 릴리스 정보 (현재)
 
@@ -61,34 +61,31 @@ TGT-12345과 같은 문제 번호는 내부 [!DNL Adobe]용입니다.
 <p>이 페이지에 액세스하려면 <strong>활동</strong> &gt; <strong>실행 가능한 우선 순위</strong>를 선택하십시오.</p>
 <p>자세한 내용은 <a href="../c-activities/actionable-priorities.md">실행 가능한 우선 순위 페이지</a>를 참조하세요.</p>
 <p>문제 참조: TGT-56868</p>
+<img src="../r-release-notes/assets/actionable.gif">
 </td>
 </tr>
 </tbody>
 </table>
 
-<!--
+
 <table>
 <thead>
 <tr>
-<th><strong>Recommendations added to the Experiment Status Banner</strong><br/></th>
+<th><strong>AI 인사이트 배너에 추가된 권장 사항</strong><br/></th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>
-<p>The Experiment Status Banner on the <strong>AI Insights</strong> tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next. It replaces the previous conclusiveness and estimated time banner.</p>
-<ul>
-<li>The status shows the statistical significance, the leading experience, and the estimated time to significance.</li>
-<li>Recommendations suggest, for example, deploying the winning experience or stopping an activity that is unlikely to reach significance.</li>
-<li>Warnings flag issues such as missing views or outcomes, slowed traffic, or high negative lift.</li>
-</ul>
-<p>The advice is informational only. [!DNL Target] does not stop an activity or deploy an experience automatically.</p>
-<p>Issue reference: TOP-6063</p>
+<p>이제 적격한 수동 A/B 활동의 <strong>AI 인사이트</strong> 탭에 있는 <strong>활동 상태</strong> 배너에는 다음에 수행할 작업을 결정하는 데 도움이 되는 활동 상태, 권장 사항 및 경고가 표시됩니다. </p>
+<p>이 조언은 정보 제공용입니다. [!DNL Target]은(는) 활동을 중지하거나 환경을 자동으로 배포하지 않습니다.</p>
+<p>자세한 내용은 <a href="../c-activities/ai-insights.md">AI 인사이트 페이지</a>를 참조하세요.</p>
+<img src="../r-release-notes/assets/activity-status-banner.png">
+<p>문제 참조: TOP-6063</p>
 </td>
 </tr>
 </tbody>
 </table>
--->
 
 <table>
 <thead>
