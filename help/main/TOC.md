@@ -36,7 +36,7 @@ ht-degree: 68%
     + Coworker {#coworker}
       + [Adobe Target에서 Coworker 사용](c-intro/coworker-skills.md)
       + {hide-from-toc}[Adobe Target에서 Coworker 사용](c-intro/coworker-skills-gs.md)
-      + Adobe Target용 {hide-from-toc}[동료](c-intro/coworker-target-plugin-skills.md)
+      + {hide-from-toc}[Adobe Target용 동료](c-intro/coworker-target-plugin-skills.md)
       + {hide-from-toc}[경험 최적화를 위한 동료](c-intro/coworker-experience-optimization-skills.md)
     + Adobe Target 시작 키트 {#welcome}
       + [Target 시작 키트 시작](/help/main/c-intro/target-welcome-kit.md)
