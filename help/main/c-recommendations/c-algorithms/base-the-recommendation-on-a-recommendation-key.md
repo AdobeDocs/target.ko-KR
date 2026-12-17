@@ -28,7 +28,7 @@ topic_v2:
     internal-label: Behavioral data
   - id: e0eb8757-182f-49f3-94a4-1587d16f5094
     internal-label: Personalization
-source-git-commit: 1a728b8cbedd47b1ecd6f3030d4853b444f5791b
+source-git-commit: 9278d86974eaa7ae441b4a2f8da62d22f93f1e39
 workflow-type: tm+mt
 source-wordcount: '3740'
 ht-degree: 12%
@@ -128,15 +128,21 @@ ht-degree: 12%
 예를 들어, `recsAttributeRegion` 스크립트는 방문자의 영역에 권장 사항을 기반으로 합니다.
 
 ```
-var region = mbox.param('userRegion');
-if (region) return region;
+var region = user.get('recsAttributeRegion');
+if (!region) {
+    region = mbox.param('userRegion');
+}
+return region;
 ```
 
 마찬가지로 `recsAttributeLoyaltyTier` 스크립트는 방문자의 충성도 계층을 기반으로 하는 권장 사항입니다.
 
 ```
-var tier = mbox.param('visitorLoyaltyTier');
-if (tier) return tier;
+var tier = user.get('recsAttributeLoyaltyTier');
+if (!tier) {
+    tier = mbox.param('visitorLoyaltyTier');
+}
+return tier;
 ```
 
 스크립트를 만들고 활성화하면 기준 만들기 창의 프로필 특성 드롭다운에서 해당 **[!UICONTROL 지역]** 또는 **[!UICONTROL 충성도 계층]** 항목을 사용할 수 있습니다. `recsAttribute` 접두사 자체는 드롭다운에 표시되지 않습니다.
