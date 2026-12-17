@@ -3,10 +3,10 @@ user-guide-title: Adobe Target 비즈니스 실무자 안내서
 breadcrumb-title: Target 안내서
 user-guide-description: 웹 사이트, 앱, 소셜 채널에서 고객 경험을 개인화하여 수익을 증대시키는 방법에 대해 알아봅니다.
 feature-set: Target
-source-git-commit: 1c078ae7ebfac713ecc79579b93a468b00f9c888
+source-git-commit: 4aa71bce89324a399e57298fc8362a3792ba1fb2
 workflow-type: tm+mt
-source-wordcount: '1330'
-ht-degree: 69%
+source-wordcount: '1348'
+ht-degree: 68%
 ---
 
 # Adobe Target 비즈니스 실무자 안내서 {#using}
@@ -33,7 +33,11 @@ ht-degree: 69%
     + [용어 설명](c-intro/glossary.md)
   + 시작하기 {#get-started}
     + [Adobe Experience Cloud에서 Target에 액세스](c-intro/target-access-from-mac.md)
-    + [Adobe Target을 위한 동료 기술](c-intro/coworker-skills.md)
+    + Coworker {#coworker}
+      + [Adobe Target에서 Coworker 사용](c-intro/coworker-skills.md)
+      + {hide-from-toc}[Adobe Target에서 Coworker 사용](c-intro/coworker-skills-gs.md)
+      + Adobe Target용 {hide-from-toc}[동료](c-intro/coworker-target-plugin-skills.md)
+      + {hide-from-toc}[경험 최적화를 위한 동료](c-intro/coworker-experience-optimization-skills.md)
     + Adobe Target 시작 키트 {#welcome}
       + [Target 시작 키트 시작](/help/main/c-intro/target-welcome-kit.md)
       + [1장: 소개](/help/main/c-intro/target-welcome-kit-1.md)
@@ -323,6 +327,7 @@ ht-degree: 69%
     + [권장 사항 활동 설정](c-recommendations/t-create-recs-activity/recs-activity-settings.md)
     + {hide-from-toc}[권장 사항 활동 미리보기 및 시작](/help/main/c-recommendations/t-create-recs-activity/previewing-and-launching-your-recommendations-activity.md)
   + [오퍼로서의 추천](c-recommendations/recommendations-as-an-offer.md)
+  + {hide-from-toc}[시장별 권장 사항 제공](c-recommendations/deliver-market-specific-recommendations.md)
   + FAQ {#recommendations-faq}
     + [권장 사항 FAQ](c-recommendations/c-recommendations-faq/recommendations-faq.md)
     + [이메일에 권장 사항 통합](c-recommendations/c-recommendations-faq/integrating-recs-email.md)
