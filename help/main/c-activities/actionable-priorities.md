@@ -5,9 +5,9 @@ title: 실행 가능한 우선 순위
 feature: Activities
 role: User
 level: Beginner
-source-git-commit: 91c48fd0d121dae107bf3e278118363cfc9be304
+source-git-commit: 1380dfccf4f09fe66e5ff00072d43a6cc24cf69f
 workflow-type: tm+mt
-source-wordcount: '1801'
+source-wordcount: '1803'
 ht-degree: 0%
 ---
 # 실행 가능한 우선 순위 {#actionable-priorities}
@@ -43,7 +43,8 @@ ht-degree: 0%
 * 라이브 상태이고, 최소 14일 전에 처음 활성화되었으며, 종료 날짜 또는 향후 종료 날짜가 없는 수동 A/B 테스트.
 * 표준 [!DNL Target] 통계 메서드를 사용하는 테스트입니다. 베이지안 보고를 사용하는 테스트는 제외됩니다.
 * 전환 또는 매출 목표 지표로 테스트합니다.
-* [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)을(를) 보고 소스로 사용하는 테스트는 [!DNL Analytics] 데이터에 대해 평가됩니다. [!DNL Customer Journey Analytics]을(를) 보고 소스로 사용하는 테스트는 제외됩니다.
+* [[!DNL Analytics for Target] (A4T)](/help/main/c-integrating-target-with-mac/a4t/a4t.md)을(를) 보고 소스로 사용하는 테스트는 [!DNL Analytics] 데이터에 대해 평가됩니다.
+* [[!DNL Customer Journey Analytics]](../c-integrating-target-with-mac/cja/target-reporting-in-cja.md)을(를) 보고 소스로 사용하는 테스트는 [!DNL Customer Journey Analytics] 데이터에 대해 평가됩니다.
 
 경험은 최소 1,000명의 방문자를 받은 경우에만 통제와 비교됩니다.
 
