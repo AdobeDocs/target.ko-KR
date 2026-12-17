@@ -2,7 +2,7 @@
 keywords: 권장 사항;시장;다중 시장;지역;지역;환경;컬렉션;항목 속성;프로필 속성;백업
 description: Adobe Target Recommendations에서 해당 시장과 일치하는 방문자 추천을 표시하는 방법을 알아봅니다.
 title: 시장별 권장 사항 제공
-badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=en#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
+badgePremium: label="Premium" type="Positive" url="https://experienceleague.adobe.com/docs/target/using/introduction/intro.html?lang=ko#premium newtab=true" tooltip="Target Premium에 포함된 내용을 확인합니다."
 hide: hide-from-toc
 feature: Recommendations
 product_v2:
@@ -146,7 +146,7 @@ ht-degree: 0%
 
 * 사이트가 호스트 대신 게재 API 호출에서 ID가 있는 환경을 선택하는 경우 해당 라우팅의 유효성을 직접 확인합니다.
 
-카탈로그 및 미리 보기 동작에 대해서는 [권장 사항에 대한 설정 구성](https://experienceleague.adobe.com/en/docs/target-dev/developer/recommendations#configure-recommendations-settings)을 참조하세요.
+카탈로그 및 미리 보기 동작에 대해서는 [권장 사항에 대한 설정 구성](https://experienceleague.adobe.com/ko/docs/target-dev/developer/recommendations#configure-recommendations-settings)을 참조하세요.
 
 ## 옵션 3: 대상자와 함께 컬렉션 사용 {#collections}
 
