@@ -8,9 +8,9 @@ level: Beginner, Intermediate
 product_v2:
   - id: e43347a8-f2c5-4aa4-8623-6f13875d7e3a
     internal-label: Target
-source-git-commit: 5563eeda339546c60472e8edcb3e719f5c51f0b6
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
-source-wordcount: '786'
+source-wordcount: '848'
 ht-degree: 2%
 ---
 
@@ -39,6 +39,7 @@ ht-degree: 2%
 | Target VEC 활동, 경험 타깃팅 활동 또는 A/B 테스트 만들기 | 예 | 예 |
 | Target Recommendations 활동 만들기 | 예 | 예 |
 | Target에서 HTML 또는 JSON 오퍼 만들기 | 예 | 예 |
+| 일반 언어로 설명된 페이지 요소를 찾고 저장하기 전에 변경 사항을 미리 봅니다 | 아니오 | 예 |
 | Target 활동에서 AEM 컨텐츠 조각 사용 | 아니오 | 예 |
 | 작동 중인 항목과 다음에 테스트할 항목 추천 | 일반 조언 없음 | 예 |
 
@@ -51,7 +52,8 @@ ht-degree: 2%
 | **대상 엔터티 찾아보기** | 활동, 대상, 오퍼 및 관련 구성을 포함하여 Target 엔터티에 대한 읽기 전용 검색, 검사 및 계산을 제공합니다. | &quot;내 활성 활동을 나열합니다.&quot;<br>&quot;현재 실행 중인 활동은 몇 개입니까?&quot;<br>&quot;이 활동에서 사용하는 대상과 오퍼를 표시합니다.&quot; |
 | **Target 활동 평결** | 중요도 계산 및 구성 검사를 사용하여 활동을 전송할 준비가 되었는지, 더 많은 데이터를 기다려야 하는지, 중지해야 하는지 또는 수정이 필요한지 여부를 결정합니다. | &quot;이 테스트를 발송해야 합니까?&quot;<br>&quot;이 활동을 중지할 준비가 되었습니까?&quot;<br>&quot;현재 활동 구성에 문제가 있습니까?&quot; |
 | **대상 엔터티 관리** | 활동 및 오퍼를 만들고 구성하고, QA URL을 생성하고, 오퍼 컨텐츠를 작성하거나 최적화합니다. | &quot;홈 페이지에 대한 A/B 테스트를 만듭니다.&quot;<br>&quot;재방문자 경험에 대한 오퍼를 만듭니다.&quot;<br>&quot;이 활동에 대한 QA URL을 만듭니다.&quot; |
-| **Target 시각적 경험 작성기** | 시각적 경험 작성기 활동 및 해당 페이지 전달 대상을 만들고 편집합니다. | &quot;홈 페이지에 대한 VEC A/B 테스트를 만듭니다.&quot;<br>&quot;내 VEC 활동에서 주인공 헤드라인을 편집합니다.&quot;<br>&quot;이 VEC 활동에 대한 페이지 전달 대상을 만듭니다.&quot; |
+| **Target 시각적 경험 작성기** | 미리 보기 전후에 사용하여 시각적 경험 작성기 활동 및 해당 페이지 전달 대상을 만들고 편집합니다. | &quot;홈 페이지에 대한 VEC A/B 테스트를 만듭니다.&quot;<br>&quot;내 VEC 활동에서 주인공 헤드라인을 편집합니다.&quot;<br>&quot;이 VEC 활동에 대한 페이지 전달 대상을 만듭니다.&quot; |
+| **대상 페이지** | 웹 페이지를 읽고, 설명한 요소를 찾고, 저장하기 전에 미리 보기 및 승인 전후 변경을 계획합니다. | &quot;`<URL>`에 표시되는 내용은 무엇입니까?&quot;<br>&quot;기본 홈 페이지 CTA을 찾습니다.&quot;<br>&quot;Shop Summer로 대표 CTA 텍스트를 변경합니다.&quot; |
 | **Target 활동 설정** | 안내서는 사전 요구 사항, 예약, QA 및 활성화를 포함하여 A/B, 경험 타기팅 또는 시각적 경험 작성기 활동 생성을 완료합니다. | &quot;첫 번째 테스트를 만드는 데 도움을 주세요.&quot;<br>&quot;경험 타기팅 활동을 만들기 전에 필요한 사항은 무엇입니까?&quot;<br>&quot;이 활동을 예약, QA 및 활성화하는 방법을 안내합니다.&quot; |
 | **Target 인텔리전스** | 위험, 충돌, 잘못된 구성, 위생 문제 및 빠른 승리에 대해 Target 프로그램을 감사합니다. | &quot;내 Target 활동을 감사하십시오.&quot;<br>&quot;활동 전반에서 충돌 또는 구성 위험을 찾으십시오.&quot;<br>&quot;Target 프로그램의 위생을 개선할 수 있는 빠른 승리는 무엇입니까?&quot; |
 | **타겟 전략** | 우승 패턴에 대한 이전 Target 데이터를 분석하고 향후 테스트를 권장합니다. | &quot;과거 결과를 기준으로 다음에 무엇을 테스트해야 합니까?&quot;<br>&quot;성과가 가장 높은 테스트에 어떤 패턴이 표시됩니까?&quot;<br>&quot;이 활동의 결과를 기준으로 후속 테스트를 권장합니다.&quot; |

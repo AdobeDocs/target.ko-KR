@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '1848'
 ht-degree: 2%
@@ -26,7 +26,7 @@ ht-degree: 2%
 * [경험 최적화를 위한 동료](/help/main/c-intro/coworker-experience-optimization-skills.md)
 * Adobe Target용 **동료**
 
-**Adobe Target** 플러그인의 기술을 사용하여 Target 리소스를 검색하고 활동 보고서를 검색하며 활동, 대상, 오퍼 및 권장 사항을 관리합니다. 동료 채팅에서 작업을 설명한 다음, 작업을 수행하기 전에 반환된 권장 사항, 구성 또는 분석을 검토하십시오. 이전 스킬을 대체할 스킬을 찾으려면 [이전 스킬 및 해당 대체 스킬을 참조하십시오](/help/main/c-intro/coworker-skills.md#previous-skills).
+**Adobe Target** 플러그인의 기술을 사용하여 Target 리소스를 검색하고 활동 보고서를 검색하며 활동, 대상, 오퍼 및 권장 사항을 관리합니다. 동료 채팅에서 작업을 설명한 다음, 작업을 수행하기 전에 반환된 권장 사항, 구성 또는 분석을 검토하십시오. 이전 스킬을 대체할 스킬을 찾으려면 [이전 스킬 및 해당 대체 스킬을 참조하십시오](/help/main/c-intro/coworker-skills-gs.md#previous-skills).
 
 | 스킬 | 기능 |
 | --- | --- |

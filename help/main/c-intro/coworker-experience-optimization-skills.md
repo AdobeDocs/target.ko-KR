@@ -6,7 +6,7 @@ feature: Overview
 role: User
 level: Beginner, Intermediate
 hide: true
-source-git-commit: 654832fddd8037b8d0cab5e275a40aceec5d8ef8
+source-git-commit: becb999cbae913fa02a5dc3b72e7fc3a8306f049
 workflow-type: tm+mt
 source-wordcount: '2361'
 ht-degree: 0%
@@ -28,7 +28,7 @@ ht-degree: 0%
 
 >[!IMPORTANT]
 >
->여러 스킬의 이름이 바뀌거나, 병합되거나, 분할되었습니다. 이전 스킬을 대체할 스킬을 찾으려면 [이전 스킬 및 해당 대체 스킬을 참조하십시오](/help/main/c-intro/coworker-skills.md#previous-skills).
+>여러 스킬의 이름이 바뀌거나, 병합되거나, 분할되었습니다. 이전 스킬을 대체할 스킬을 찾으려면 [이전 스킬 및 해당 대체 스킬을 참조하십시오](/help/main/c-intro/coworker-skills-gs.md#previous-skills).
 
 **경험 최적화** 플러그인의 기술을 사용하여 Adobe Target 및 Experimentation Accelerator(Adobe Journey Optimizer 실험)에서 테스트를 계획, 평가 및 개선합니다. 동료 채팅에서 작업을 설명한 다음, 조치를 취하기 전에 반환된 권장 사항 또는 분석을 검토하십시오.
 
